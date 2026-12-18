@@ -192,9 +192,16 @@ def apply_approved_rules(
         candidate_alerts = run_guardrails(user_text, offer, candidate_texts)
         new_alerts = {(a.type, a.message, a.evidence) for a in candidate_alerts} - baseline_signatures
         if deterministic != "safe" or new_alerts:
+            reasons = []
+            if deterministic == "changed":
+                reasons.append("fact_check_changed")
+            elif deterministic != "safe":
+                reasons.append("fact_check_uncertain")
+            if new_alerts:
+                reasons.append("new_guardrail_alert")
             for match in selected:
                 records.append({**match, "language": language, "outcome": "reverted",
-                                "pre_rule_text": original_text})
+                                "revert_reason": ",".join(reasons), "pre_rule_text": original_text})
             continue
 
         setattr(output, language, proposed)

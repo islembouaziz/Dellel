@@ -15,10 +15,11 @@ import { LanguageProvider, useI18n } from "../i18n";
 import type { TranslationKey } from "../i18n/translations";
 import { GenerateScreen } from "../screens/GenerateScreen";
 import { HistoryScreen } from "../screens/HistoryScreen";
+import { AnalyticsScreen } from "../screens/AnalyticsScreen";
 import { api } from "../services/api";
 import type { Commerce, Offer, OfferUpdatePayload } from "../services/types";
 
-type Tab = "generate" | "detail" | "history";
+type Tab = "generate" | "detail" | "history" | "analytics";
 
 function errorMessage(error: unknown, fallback: string): string {
   return error instanceof Error ? error.message : fallback;
@@ -28,6 +29,7 @@ const NAV_ITEMS: { key: Tab; label: TranslationKey; short: string }[] = [
   { key: "generate", label: "nav.generate", short: "+" },
   { key: "detail", label: "nav.detail", short: "✓" },
   { key: "history", label: "nav.history", short: "≡" },
+  { key: "analytics", label: "nav.analytics", short: "A" },
 ];
 
 export default function AppRoot() {
@@ -325,6 +327,7 @@ function AppContent() {
               {tab === "history" && (
                 <HistoryScreen history={history} onSelectOffer={(item) => { setActiveOffer(item); setTab("detail"); }} onDeleteOffer={setPendingDelete} />
               )}
+              {tab === "analytics" && <AnalyticsScreen />}
             </View>
           </ScrollView>
         </View>

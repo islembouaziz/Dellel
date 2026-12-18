@@ -41,3 +41,17 @@ def ensure_feedback_columns() -> None:
                 connection.exec_driver_sql(
                     f"ALTER TABLE {table} ADD COLUMN {name} {sql_type}"
                 )
+
+
+def ensure_rule_application_columns() -> None:
+    """Add Phase 5 analytics metadata to pre-existing application logs safely."""
+    table = "rule_applications"
+    inspector = inspect(engine)
+    if not inspector.has_table(table):
+        return
+    existing = {column["name"] for column in inspector.get_columns(table)}
+    if "revert_reason" not in existing:
+        with engine.begin() as connection:
+            connection.exec_driver_sql(
+                f"ALTER TABLE {table} ADD COLUMN revert_reason VARCHAR(100)"
+            )

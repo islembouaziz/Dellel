@@ -1,3 +1,3 @@
-from . import commerces, health, offers, rules
+from . import analytics, commerces, health, offers, rules
 
-__all__ = ["health", "commerces", "offers", "rules"]
+__all__ = ["health", "commerces", "offers", "rules", "analytics"]

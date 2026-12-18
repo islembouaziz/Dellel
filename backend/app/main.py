@@ -2,14 +2,15 @@ from contextlib import asynccontextmanager
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 
-from .database import Base, engine, ensure_feedback_columns
-from .routes import commerces, health, offers, rules
+from .database import Base, engine, ensure_feedback_columns, ensure_rule_application_columns
+from .routes import analytics, commerces, health, offers, rules
 
 
 @asynccontextmanager
 async def lifespan(_app: FastAPI):
     Base.metadata.create_all(bind=engine)
     ensure_feedback_columns()
+    ensure_rule_application_columns()
     yield
 
 
@@ -32,3 +33,4 @@ app.include_router(health.router)
 app.include_router(commerces.router)
 app.include_router(offers.router)
 app.include_router(rules.router)
+app.include_router(analytics.router)

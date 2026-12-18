@@ -249,6 +249,7 @@ class RuleApplication(Base):
     before_text = Column(Text, nullable=False)
     after_text = Column(Text, nullable=False)
     outcome = Column(String(30), nullable=False)  # kept | reverted | skipped_protected
+    revert_reason = Column(String(100), nullable=True)
     pre_rule_text = Column(Text, nullable=False)
     created_at = Column(DateTime(timezone=True), nullable=False, default=_utcnow)
 

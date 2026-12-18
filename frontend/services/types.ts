@@ -120,3 +120,50 @@ export interface Offer {
   latest_generation: GenerationInfo | null;
   validation_logs: ValidationLog[];
 }
+
+export interface CorrectionRateRow {
+  language: "fr" | "ar" | "derja";
+  derja_script?: "arabic" | "latin" | "mixed" | "unknown";
+  category?: string;
+  merchant_id?: number;
+  total_generations: number;
+  corrected_generations: number;
+  correction_rate: number;
+}
+
+export interface CorrectionAnalytics {
+  definition: string;
+  correction_rate: {
+    by_language: CorrectionRateRow[];
+    by_derja_script: CorrectionRateRow[];
+    by_category: CorrectionRateRow[];
+    by_merchant: CorrectionRateRow[];
+  };
+  fact_status_share: {
+    overall: Array<{ fact_status: "safe" | "changed" | "uncertain"; count: number; share: number }>;
+    by_language: Array<{ language: string; fact_status: string; count: number; share: number }>;
+    total_corrections: number;
+  };
+  most_corrected_expressions: Array<{
+    language: string; derja_script: string | null; original_expr: string; corrected_expr: string; count: number;
+  }>;
+  fact_change_flags_over_time: Array<{
+    date: string; safe: number; changed: number; uncertain: number; fact_change_flags: number;
+  }>;
+}
+
+export interface RuleAnalytics {
+  candidate_funnel: Array<{ status: string; count: number }>;
+  thresholds: { merchant_occurrences: number; global_occurrences: number; global_merchants: number };
+  candidates: Array<{
+    id: number; language: string; derja_script: string | null; category: string;
+    scope: "merchant" | "global"; merchant_id: number | null;
+    original_expr: string; corrected_expr: string; occurrence_count: number;
+    distinct_merchants: number; confidence: number; status: string; below_threshold: boolean;
+  }>;
+  rule_applications: {
+    record_count: number; kept: number; reverted: number; skipped_protected: number;
+    hit_rate: number; revert_rate: number; hit_rate_definition: string;
+    revert_rate_definition: string; revert_reasons: Array<{ reason: string; count: number }>;
+  };
+}

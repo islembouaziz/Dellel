@@ -362,6 +362,7 @@ def generate_offer_pipeline(
                 before_text=record["before"],
                 after_text=record["after"],
                 outcome=record["outcome"],
+                revert_reason=record.get("revert_reason"),
                 pre_rule_text=record["pre_rule_text"],
             ))
 

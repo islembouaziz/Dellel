@@ -223,6 +223,7 @@ class RuleApplicationOut(BaseModel):
     before_text: str
     after_text: str
     outcome: Literal["kept", "reverted", "skipped_protected"]
+    revert_reason: Optional[str] = None
     pre_rule_text: str
     created_at: datetime
 

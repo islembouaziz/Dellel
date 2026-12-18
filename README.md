@@ -225,9 +225,19 @@ python scripts/evaluate.py --power-watts 80 --electricity-price-tnd-kwh 0.414
 
 Run with Qwen2.5 3B Instruct Q4 through Ollama on the local GPU. Cost is an estimate using 65 W and 0.414 TND/kWh, not a wall-power measurement. The 7 numeric alerts are a known weakness and require case-by-case review; the score is not evidence that outputs are ready to publish without human approval. Full per-case results are in [evaluation/results.json](evaluation/results.json).
 
-## Limites connues
+## Analytics des corrections et des règles
+
+Les métriques agrégées sont accessibles en lecture via `GET /analytics/corrections` et `GET /analytics/rules`. Les réponses n'incluent pas les noms des commerces ni l'identité des réviseurs ; elles utilisent les identifiants numériques existants.
+
+Le taux de correction est défini comme le nombre de générations distinctes ayant une correction validée, divisé par le nombre total de générations, par langue et dimension demandée. Une correction n'est enregistrée qu'après l'action explicite de validation et si le texte diffère de la génération. Les sauvegardes ordinaires ne sont pas comptées. Pour le découpage Derja, l'écriture est détectée depuis le texte généré.
+
+Le taux de succès des règles rapporte les substitutions conservées ou annulées aux correspondances consignées ; le taux d'annulation rapporte les annulations aux substitutions non ignorées pour fait protégé. Les réponses indiquent les motifs d'annulation et les seuils globaux/commerce. La file affiche les candidates sous le seuil ; leur approbation reste bloquée par le backend.
+
+L'évaluateur peut répéter les cas avec une graine fixe et afficher moyenne/dispersion (`--repeats 3 --seed 42`). Pour comparer les règles de façon appariée, utilisez `--paired-rule-application` : le jeu et la graine restent les mêmes pour OFF et ON. Un abort Ollama « token repeat limit reached » est réessayé une fois par défaut (configurable de 0 à 2 avec `--token-repeat-retries`) ; après épuisement, l'évaluateur indique clairement que le cas a été ignoré.
 
 Les règles de formulation approuvées restent désactivées par défaut. Pour activer leur application après la génération, définissez `BYMAP_RULE_APPLICATION_ENABLED=true`. Configurez aussi `BYMAP_RULE_ADMIN_TOKEN` avec un secret privé pour autoriser les actions approuver, rejeter et désactiver via l’en-tête `X-ByMap-Admin-Token`. Sans cette variable, les écritures de revue sont refusées ; la liste des candidates reste accessible. Ce jeton partagé protège uniquement ces actions, sans créer un système complet d’authentification.
+
+## Limites connues
 
 - La qualité de la derja dépend fortement du modèle et doit être relue par un locuteur.
 - Les garde-fous détectent surtout des motifs déterministes et des nombres absents ; ils ne prouvent pas la véracité commerciale d’une offre.
