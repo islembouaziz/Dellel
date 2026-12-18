@@ -15,9 +15,12 @@ ROOT_DIR = BACKEND_DIR.parent
 sys.path.insert(0, str(BACKEND_DIR))
 
 from app.schemas import AlertSchema, missing_fields  # noqa: E402
+from app.database import Base, SessionLocal, engine  # noqa: E402
+from app.models import Commerce  # noqa: E402
 from app.services import llm_service  # noqa: E402
 from app.services.date_resolver import resolve_relative_dates  # noqa: E402
 from app.services.guardrails import run_guardrails  # noqa: E402
+from app.services import rule_application_service  # noqa: E402
 
 EVALUATED_FIELDS = ("products", "price", "discount", "start_date", "end_date")
 
@@ -104,6 +107,11 @@ def evaluate(
 
     if repeats < 1:
         raise ValueError("repeats must be at least 1")
+    rule_db = None
+    if rule_application_service.enabled():
+        # The application path is additive and uses the same approved-rule table.
+        Base.metadata.create_all(bind=engine)
+        rule_db = SessionLocal()
     for test_case in cases:
       for repeat_index in range(repeats):
         case_result: dict[str, Any] = {"id": test_case["id"], "repeat": repeat_index + 1, "status": "error"}
@@ -121,6 +129,26 @@ def evaluate(
             texts, _raw_texts, generation_s = llm_service.generate_texts(
                 resolved, test_case["commerce"]
             )
+            rule_application_s = 0.0
+            rule_records: list[dict[str, Any]] = []
+            if rule_db is not None:
+                rule_started = time.perf_counter()
+                commerce_row = (
+                    rule_db.query(Commerce)
+                    .filter(Commerce.name == test_case["commerce"].get("name"),
+                            Commerce.category == test_case["commerce"].get("category"))
+                    .first()
+                )
+                facts = llm_service.build_immutable_facts(resolved, test_case["commerce"])
+                facts["reference_date"] = test_case["ref_date"]
+                rule_result = rule_application_service.apply_approved_rules(
+                    rule_db, texts, resolved, facts, test_case["user_text"],
+                    test_case["commerce"].get("category", ""),
+                    commerce_row.id if commerce_row else -1,
+                )
+                texts = rule_result.texts
+                rule_records = rule_result.records
+                rule_application_s = time.perf_counter() - rule_started
             alerts = run_guardrails(test_case["user_text"], resolved, texts)
             validation_started = time.perf_counter()
             validation = None
@@ -148,7 +176,7 @@ def evaluate(
                     message="Relative date could not be resolved.",
                     evidence=date_result.matched_phrase or "",
                 ))
-            duration_s = extraction_s + generation_s + validation_s
+            duration_s = extraction_s + generation_s + rule_application_s + validation_s
             expected = test_case["expected"]
             actual = resolved.model_dump()
 
@@ -187,6 +215,11 @@ def evaluate(
                 "expected_alert_types": sorted(expected_alert_types),
                 "actual_alert_types": sorted(alert_types),
                 "unsupported_numbers": unsupported_numbers,
+                "rule_applications": [
+                    {"rule_id": item["rule"].id, "language": item["language"],
+                     "start": item["start"], "end": item["end"], "outcome": item["outcome"]}
+                    for item in rule_records
+                ],
                 "duration_s": round(duration_s, 4),
             }
             print(
@@ -198,6 +231,9 @@ def evaluate(
             case_result["error"] = str(exc)
             print(f"[{test_case['id']}] ERROR: {ascii(str(exc))}")
         results.append(case_result)
+
+    if rule_db is not None:
+        rule_db.close()
 
     average_duration = total_duration / successful if successful else 0.0
     energy_wh = power_watts * average_duration / 3600

@@ -78,6 +78,10 @@ class Generation(Base):
         cascade="all, delete-orphan",
     )
     corrections = relationship("OfferCorrection", back_populates="generation")
+    rule_applications = relationship(
+        "RuleApplication", back_populates="generation", cascade="all, delete-orphan",
+        order_by="RuleApplication.id.asc()",
+    )
 
 
 class OfferValidationResult(Base):
@@ -229,3 +233,24 @@ class RuleReviewLog(Base):
     created_at = Column(DateTime(timezone=True), nullable=False, default=_utcnow)
 
     candidate = relationship("RuleCandidate")
+
+
+class RuleApplication(Base):
+    """Audit record for an approved phrase rule considered after generation."""
+
+    __tablename__ = "rule_applications"
+
+    id = Column(Integer, primary_key=True, index=True)
+    generation_id = Column(Integer, ForeignKey("generation.id"), nullable=False, index=True)
+    rule_candidate_id = Column(Integer, ForeignKey("rule_candidates.id"), nullable=False, index=True)
+    language = Column(String(10), nullable=False)
+    start = Column(Integer, nullable=False)
+    end = Column(Integer, nullable=False)
+    before_text = Column(Text, nullable=False)
+    after_text = Column(Text, nullable=False)
+    outcome = Column(String(30), nullable=False)  # kept | reverted | skipped_protected
+    pre_rule_text = Column(Text, nullable=False)
+    created_at = Column(DateTime(timezone=True), nullable=False, default=_utcnow)
+
+    generation = relationship("Generation", back_populates="rule_applications")
+    rule_candidate = relationship("RuleCandidate")

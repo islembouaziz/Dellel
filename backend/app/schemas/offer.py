@@ -214,6 +214,21 @@ class OfferTextOut(BaseModel):
     model_config = {"from_attributes": True}
 
 
+class RuleApplicationOut(BaseModel):
+    id: int
+    rule_candidate_id: int
+    language: Literal["fr", "ar", "derja"]
+    start: int
+    end: int
+    before_text: str
+    after_text: str
+    outcome: Literal["kept", "reverted", "skipped_protected"]
+    pre_rule_text: str
+    created_at: datetime
+
+    model_config = {"from_attributes": True}
+
+
 class GenerationOut(BaseModel):
     id: int
     original_input: str
@@ -224,6 +239,7 @@ class GenerationOut(BaseModel):
     created_at: datetime
     texts: list[OfferTextOut] = Field(default_factory=list)
     alerts: list[AlertOut] = Field(default_factory=list)
+    rule_applications: list[RuleApplicationOut] = Field(default_factory=list)
 
     model_config = {"from_attributes": True}
 

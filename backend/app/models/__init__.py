@@ -1,6 +1,6 @@
 from .entities import (
     Alert, Commerce, DerjaFeedbackExample, Generation, Offer, OfferCorrection, OfferText,
-    OfferValidationResult, RuleCandidate, RuleReviewLog, ValidationLog,
+    OfferValidationResult, RuleApplication, RuleCandidate, RuleReviewLog, ValidationLog,
 )
 
-__all__ = ["Commerce", "Offer", "Generation", "OfferText", "Alert", "ValidationLog", "DerjaFeedbackExample", "OfferValidationResult", "OfferCorrection", "RuleCandidate", "RuleReviewLog"]
+__all__ = ["Commerce", "Offer", "Generation", "OfferText", "Alert", "ValidationLog", "DerjaFeedbackExample", "OfferValidationResult", "OfferCorrection", "RuleCandidate", "RuleReviewLog", "RuleApplication"]

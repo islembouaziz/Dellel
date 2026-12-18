@@ -316,6 +316,11 @@ def _deterministic_fact_status(text: str, facts: dict[str, Any]) -> str:
     return _date_fact_status(text, facts)
 
 
+def deterministic_fact_status(text: str, facts: dict[str, Any]) -> str:
+    """Public deterministic-only check used by post-generation rule safeguards."""
+    return _deterministic_fact_status(text, facts)
+
+
 def assess_correction_fact_status(
     text: str,
     original_facts: dict[str, Any] | None,

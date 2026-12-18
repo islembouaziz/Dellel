@@ -9,6 +9,7 @@ from sqlalchemy.orm import Session
 from . import llm_service
 from .date_resolver import resolve_relative_dates
 from .guardrails import run_guardrails, validation_outcome
+from . import rule_application_service
 from .correction_service import (
     assess_correction_fact_status,
     derja_script,
@@ -16,7 +17,7 @@ from .correction_service import (
     tokenize,
 )
 from ..models import (Alert, Commerce, DerjaFeedbackExample, Generation, Offer,
-                      OfferCorrection, OfferText, OfferValidationResult, ValidationLog)
+                      OfferCorrection, OfferText, OfferValidationResult, RuleApplication, ValidationLog)
 from ..schemas import (
     AlertOut,
     AlertSchema,
@@ -134,6 +135,21 @@ def serialize_offer(offer: Offer) -> OfferOut:
             created_at=latest_gen.created_at,
             texts=[OfferTextOut.model_validate(t) for t in latest_gen.texts],
             alerts=[AlertOut.model_validate(a) for a in latest_gen.alerts],
+            rule_applications=[
+                {
+                    "id": application.id,
+                    "rule_candidate_id": application.rule_candidate_id,
+                    "language": application.language,
+                    "start": application.start,
+                    "end": application.end,
+                    "before_text": application.before_text,
+                    "after_text": application.after_text,
+                    "outcome": application.outcome,
+                    "pre_rule_text": application.pre_rule_text,
+                    "created_at": application.created_at,
+                }
+                for application in latest_gen.rule_applications
+            ],
         )
 
     return OfferOut(
@@ -265,6 +281,19 @@ def generate_offer_pipeline(
         source_text=user_text,
     )
 
+    rule_application_result = None
+    if rule_application_service.enabled():
+        rule_application_result = rule_application_service.apply_approved_rules(
+            db=db,
+            texts=texts,
+            offer=resolved,
+            fact_snapshot=immutable_facts,
+            user_text=user_text,
+            category=commerce.category,
+            merchant_id=commerce.id,
+        )
+        texts = rule_application_result.texts
+
     llm_alerts = (
         llm_service.detect_misleading(user_text, resolved, texts)
         if enable_llm_guardrail
@@ -321,6 +350,20 @@ def generate_offer_pipeline(
     )
     db.add(generation)
     db.flush()
+
+    if rule_application_result is not None:
+        for record in rule_application_result.records:
+            db.add(RuleApplication(
+                generation_id=generation.id,
+                rule_candidate_id=record["rule"].id,
+                language=record["language"],
+                start=record["start"],
+                end=record["end"],
+                before_text=record["before"],
+                after_text=record["after"],
+                outcome=record["outcome"],
+                pre_rule_text=record["pre_rule_text"],
+            ))
 
     db.add(OfferValidationResult(
         generation_id=generation.id,

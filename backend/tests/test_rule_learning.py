@@ -114,7 +114,7 @@ def test_contradictory_and_reverse_feedback_is_flagged(db):
     assert all(row.confidence < 1 for row in rows)
 
 
-def test_review_endpoints_and_global_approval_warning(db):
+def test_review_endpoints_and_global_approval_warning(db, monkeypatch):
     candidate = RuleCandidate(candidate_key="x", language="fr", category="General", scope="global",
         original_expr="bon", corrected_expr="excellent", left_context_json="[]", right_context_json="[]",
         occurrence_count=5, distinct_merchants=1, confidence=.5, status="candidate",
@@ -138,19 +138,41 @@ def test_review_endpoints_and_global_approval_warning(db):
         finally:
             session.close()
     app.dependency_overrides[get_db] = override_get_db
+    monkeypatch.setenv("BYMAP_RULE_ADMIN_TOKEN", "test-admin-secret")
     try:
         with TestClient(app) as client:
             response = client.get("/rules/candidates", params={"language": "fr", "scope": "global"})
             assert response.status_code == 200 and len(response.json()) == 1
-            blocked = client.post(f"/rules/candidates/{candidate.id}/approve", json={"reviewer": "reviewer"})
+            unauthorized = client.post(f"/rules/candidates/{candidate.id}/reject", json={}, headers={"X-ByMap-Admin-Token": "wrong"})
+            assert unauthorized.status_code == 403
+            blocked = client.post(f"/rules/candidates/{candidate.id}/approve", json={"reviewer": "reviewer"}, headers={"X-ByMap-Admin-Token": "test-admin-secret"})
             assert blocked.status_code == 409 and "warning" in blocked.json()["detail"]
-            assert client.post(f"/rules/candidates/{contradicted.id}/approve", json={}).status_code == 409
-            approved = client.post(f"/rules/candidates/{approveable.id}/approve", json={"reviewer": "Ada"})
+            assert client.post(f"/rules/candidates/{contradicted.id}/approve", json={}, headers={"X-ByMap-Admin-Token": "test-admin-secret"}).status_code == 409
+            approved = client.post(f"/rules/candidates/{approveable.id}/approve", json={"reviewer": "Ada"}, headers={"X-ByMap-Admin-Token": "test-admin-secret"})
             assert approved.status_code == 200 and approved.json()["candidate"]["status"] == "approved"
-            assert client.post(f"/rules/candidates/{candidate.id}/reject", json={"reviewer": "Ada"}).status_code == 200
-            assert client.post(f"/rules/candidates/{candidate.id}/disable", json={"reviewer": "Ada"}).status_code == 200
+            assert client.post(f"/rules/candidates/{candidate.id}/reject", json={"reviewer": "Ada"}, headers={"X-ByMap-Admin-Token": "test-admin-secret"}).status_code == 200
+            assert client.post(f"/rules/candidates/{candidate.id}/disable", json={"reviewer": "Ada"}, headers={"X-ByMap-Admin-Token": "test-admin-secret"}).status_code == 200
         db.expire_all()
         assert db.query(RuleReviewLog).count() == 3
         assert db.query(RuleCandidate).filter_by(id=candidate.id).one().status == "disabled"
+    finally:
+        app.dependency_overrides.clear()
+
+
+def test_review_writes_fail_when_admin_token_is_unset(db, monkeypatch):
+    monkeypatch.delenv("BYMAP_RULE_ADMIN_TOKEN", raising=False)
+    maker = sessionmaker(bind=db.get_bind())
+    def override_get_db():
+        session = maker()
+        try:
+            yield session
+        finally:
+            session.close()
+    app.dependency_overrides[get_db] = override_get_db
+    try:
+        with TestClient(app) as client:
+            assert client.get("/rules/candidates").status_code == 200
+            response = client.post("/rules/candidates/123/approve", json={}, headers={"X-ByMap-Admin-Token": "anything"})
+            assert response.status_code == 503
     finally:
         app.dependency_overrides.clear()

@@ -227,6 +227,8 @@ Run with Qwen2.5 3B Instruct Q4 through Ollama on the local GPU. Cost is an esti
 
 ## Limites connues
 
+Les règles de formulation approuvées restent désactivées par défaut. Pour activer leur application après la génération, définissez `BYMAP_RULE_APPLICATION_ENABLED=true`. Configurez aussi `BYMAP_RULE_ADMIN_TOKEN` avec un secret privé pour autoriser les actions approuver, rejeter et désactiver via l’en-tête `X-ByMap-Admin-Token`. Sans cette variable, les écritures de revue sont refusées ; la liste des candidates reste accessible. Ce jeton partagé protège uniquement ces actions, sans créer un système complet d’authentification.
+
 - La qualité de la derja dépend fortement du modèle et doit être relue par un locuteur.
 - Les garde-fous détectent surtout des motifs déterministes et des nombres absents ; ils ne prouvent pas la véracité commerciale d’une offre.
 - Les expressions de date prises en charge sont limitées à aujourd’hui, demain, après-demain, ce week-end, cette semaine et la semaine prochaine.

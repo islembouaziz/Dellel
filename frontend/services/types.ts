@@ -84,6 +84,20 @@ export interface GenerationInfo {
   prompt_version: string;
   duration_s: number;
   created_at: string;
+  rule_applications: RuleApplicationInfo[];
+}
+
+export interface RuleApplicationInfo {
+  id: number;
+  rule_candidate_id: number;
+  language: "fr" | "ar" | "derja";
+  start: number;
+  end: number;
+  before_text: string;
+  after_text: string;
+  outcome: "kept" | "reverted" | "skipped_protected";
+  pre_rule_text: string;
+  created_at: string;
 }
 
 export interface Offer {

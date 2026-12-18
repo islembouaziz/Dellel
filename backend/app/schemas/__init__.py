@@ -5,6 +5,7 @@ from .guardrail import (
 )
 from .offer import (
     REQUIRED,
+    RuleApplicationOut,
     TO_COMPLETE,
     CorrectionDiffOut,
     CorrectionTokenOut,
@@ -50,4 +51,5 @@ __all__ = [
     "OfferCorrectionOut",
     "CorrectionTokenOut",
     "CorrectionDiffOut",
+    "RuleApplicationOut",
 ]

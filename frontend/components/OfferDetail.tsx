@@ -59,6 +59,7 @@ export const OfferDetail: React.FC<Props> = ({ offer, onSave, onApprove, onDelet
   const [textAr, setTextAr] = useState(offer.texts?.ar ?? "");
   const [textDerja, setTextDerja] = useState(offer.texts?.derja ?? "");
   const [language, setLanguage] = useState<Language>("fr");
+  const [showOriginalRuleText, setShowOriginalRuleText] = useState(false);
   const [savedDiff, setSavedDiff] = useState<Array<CorrectionChange & { language: Language }> | null>(null);
 
   useEffect(() => {
@@ -72,6 +73,7 @@ export const OfferDetail: React.FC<Props> = ({ offer, onSave, onApprove, onDelet
     setTextFr(offer.texts?.fr ?? "");
     setTextAr(offer.texts?.ar ?? "");
     setTextDerja(offer.texts?.derja ?? "");
+    setShowOriginalRuleText(false);
   }, [offer]);
 
   const isApproved = offer.status === "approved";
@@ -80,6 +82,11 @@ export const OfferDetail: React.FC<Props> = ({ offer, onSave, onApprove, onDelet
   const completion = Math.round(((5 - offer.missing_fields.length) / 5) * 100);
 
   const activeText = language === "fr" ? textFr : language === "ar" ? textAr : textDerja;
+  const activeRuleApplications = (offer.latest_generation?.rule_applications ?? [])
+    .filter((application) => application.language === language);
+  const activeRuleAdjusted = activeRuleApplications.some((application) => application.outcome === "kept");
+  const originalRuleText = activeRuleApplications.find((application) => application.outcome === "kept")?.pre_rule_text;
+  const displayedText = showOriginalRuleText && originalRuleText ? originalRuleText : activeText;
   const activeDirection = textDirection(language, activeText);
   const textDirectionProps = Platform.OS === "web"
     ? { dir: language === "derja" ? "auto" as const : activeDirection }
@@ -212,15 +219,23 @@ export const OfferDetail: React.FC<Props> = ({ offer, onSave, onApprove, onDelet
               <TextInput
                 {...textDirectionProps}
                 style={[styles.publicationInput, activeDirection === "rtl" ? styles.rtlInput : styles.ltrInput, isApproved && styles.inputLocked]}
-                value={activeText}
+                value={displayedText}
                 onChangeText={updateActiveText}
                 multiline
-                editable={!isApproved}
+                editable={!isApproved && !showOriginalRuleText}
                 textAlignVertical="top"
               />
+              {activeRuleAdjusted && originalRuleText && (
+                <View style={styles.ruleNotice}>
+                  <Text style={styles.ruleNoticeText}>{t("det.ruleAdjusted")}</Text>
+                  <TouchableOpacity onPress={() => setShowOriginalRuleText((visible) => !visible)}>
+                    <Text style={styles.ruleNoticeAction}>{t(showOriginalRuleText ? "det.hideOriginal" : "det.showOriginal")}</Text>
+                  </TouchableOpacity>
+                </View>
+              )}
               <View style={styles.publicationFooter}>
                 <Text style={styles.publicationHelp}>{t("det.version", { name: LANGUAGES.find((item) => item.key === language)?.name ?? "" })}</Text>
-                <Text style={styles.publicationCount}>{t("det.chars", { n: activeText.length })}</Text>
+                <Text style={styles.publicationCount}>{t("det.chars", { n: displayedText.length })}</Text>
               </View>
               {!isApproved && (
                 <TouchableOpacity style={styles.correctionButton} onPress={handleValidateCorrection} disabled={busy}>
@@ -416,6 +431,9 @@ const styles = StyleSheet.create({
   publicationCount: { color: "#899591", fontSize: 8, fontWeight: "700" },
   correctionButton: { minHeight: 40, borderRadius: 10, backgroundColor: "#EAF5F1", borderWidth: 1, borderColor: "#8AB9AA", alignItems: "center", justifyContent: "center", marginTop: 12, paddingHorizontal: 12 },
   correctionButtonText: { color: "#246B59", fontSize: 10, fontWeight: "800" },
+  ruleNotice: { borderRadius: 9, backgroundColor: "#F0F6E9", padding: 9, marginTop: 8, flexDirection: "row", justifyContent: "space-between", alignItems: "center", gap: 8 },
+  ruleNoticeText: { color: "#52683D", fontSize: 9, flex: 1 },
+  ruleNoticeAction: { color: "#356A53", fontSize: 9, fontWeight: "800" },
   correctionResult: { borderRadius: 10, backgroundColor: "#F5F8F6", padding: 10, marginTop: 10, gap: 5 },
   correctionResultTitle: { color: "#315C4F", fontSize: 9, fontWeight: "800" },
   correctionResultText: { color: "#52645E", fontSize: 9, lineHeight: 14 },

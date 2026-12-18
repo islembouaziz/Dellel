@@ -1,7 +1,9 @@
 import json
+import os
+import secrets
 from datetime import datetime, timezone
 
-from fastapi import APIRouter, Depends, HTTPException, Query
+from fastapi import APIRouter, Depends, Header, HTTPException, Query
 from sqlalchemy.orm import Session
 
 from ..database import get_db
@@ -10,6 +12,15 @@ from ..schemas.rules import RuleCandidateOut, RuleReviewRequest, RuleReviewResul
 from ..services.rule_learning import RuleThresholds
 
 router = APIRouter(prefix="/rules/candidates", tags=["rule review"])
+
+
+def require_rule_admin(x_bymap_admin_token: str | None = Header(default=None)) -> None:
+    """Protect rule-review writes with a shared admin token; listing remains public."""
+    configured = os.getenv("BYMAP_RULE_ADMIN_TOKEN")
+    if not configured:
+        raise HTTPException(503, "Rule review writes are disabled: BYMAP_RULE_ADMIN_TOKEN is unset")
+    if not x_bymap_admin_token or not secrets.compare_digest(x_bymap_admin_token, configured):
+        raise HTTPException(403, "Invalid or missing rule admin token")
 
 
 def _serialize(row: RuleCandidate) -> dict:
@@ -74,16 +85,16 @@ def _review(candidate_id: int, action: str, body: RuleReviewRequest, db: Session
     return {"candidate": _serialize(row), "warning": warning}
 
 
-@router.post("/{candidate_id}/approve", response_model=RuleReviewResult)
+@router.post("/{candidate_id}/approve", response_model=RuleReviewResult, dependencies=[Depends(require_rule_admin)])
 def approve_candidate(candidate_id: int, body: RuleReviewRequest = RuleReviewRequest(), db: Session = Depends(get_db)):
     return _review(candidate_id, "approved", body, db)
 
 
-@router.post("/{candidate_id}/reject", response_model=RuleReviewResult)
+@router.post("/{candidate_id}/reject", response_model=RuleReviewResult, dependencies=[Depends(require_rule_admin)])
 def reject_candidate(candidate_id: int, body: RuleReviewRequest = RuleReviewRequest(), db: Session = Depends(get_db)):
     return _review(candidate_id, "rejected", body, db)
 
 
-@router.post("/{candidate_id}/disable", response_model=RuleReviewResult)
+@router.post("/{candidate_id}/disable", response_model=RuleReviewResult, dependencies=[Depends(require_rule_admin)])
 def disable_candidate(candidate_id: int, body: RuleReviewRequest = RuleReviewRequest(), db: Session = Depends(get_db)):
     return _review(candidate_id, "disabled", body, db)
