@@ -9,8 +9,14 @@ from sqlalchemy.orm import Session
 from . import llm_service
 from .date_resolver import resolve_relative_dates
 from .guardrails import run_guardrails, validation_outcome
+from .correction_service import (
+    assess_correction_fact_status,
+    derja_script,
+    diff_tokens,
+    tokenize,
+)
 from ..models import (Alert, Commerce, DerjaFeedbackExample, Generation, Offer,
-                      OfferText, OfferValidationResult, ValidationLog)
+                      OfferCorrection, OfferText, OfferValidationResult, ValidationLog)
 from ..schemas import (
     AlertOut,
     AlertSchema,
@@ -152,6 +158,29 @@ def serialize_offer(offer: Offer) -> OfferOut:
     )
 
 
+def _generation_original_texts(generation: Generation) -> dict[str, str] | None:
+    try:
+        output = json.loads(generation.raw_llm_output or "{}")
+        texts = output.get("texts")
+        if isinstance(texts, str):
+            texts = json.loads(texts)
+        if isinstance(texts, dict) and all(
+            isinstance(texts.get(language), str) for language in ("fr", "ar", "derja")
+        ):
+            return {language: texts[language] for language in ("fr", "ar", "derja")}
+    except (TypeError, ValueError, AttributeError):
+        return None
+    return None
+
+
+def _promotion_type(original_facts: dict | None, current: ExtractedOffer) -> str | None:
+    facts = original_facts.get("facts", {}) if isinstance(original_facts, dict) else {}
+    mechanic = facts.get("promotion_mechanic")
+    if isinstance(mechanic, dict) and mechanic.get("kind") not in {None, "none"}:
+        return str(mechanic["kind"])
+    return "other" if current.discount else None
+
+
 def _normalized_feedback_input(text: str) -> str:
     normalized = unicodedata.normalize("NFKC", text).casefold()
     return " ".join(re.sub(r"[^\w]+", " ", normalized).split())
@@ -228,6 +257,7 @@ def generate_offer_pipeline(
     })
     miss = missing_fields(resolved)
     immutable_facts = llm_service.build_immutable_facts(resolved, commerce_dict)
+    immutable_facts["reference_date"] = effective_ref_date.isoformat()
     # Until the claim validator can certify cached corrections, do not reuse
     # prior text as current-offer content. Human corrections remain stored.
     texts, raw_texts, dt_texts = llm_service.generate_texts(
@@ -298,6 +328,10 @@ def generate_offer_pipeline(
         findings_json=json.dumps(validation_findings, ensure_ascii=False),
         evidence_json=json.dumps({
             "original_facts": immutable_facts,
+            "llm_statuses": {
+                "original_generation": semantic_validation.status if semantic_validation else "uncertain",
+                "current_offer": semantic_validation.status if semantic_validation else "uncertain",
+            },
             "validation_evidence": [finding.get("evidence", "") for finding in validation_findings],
         }, ensure_ascii=False),
         validator_version="llm-claims-v1",
@@ -331,6 +365,9 @@ def generate_offer_pipeline(
 def update_offer_pipeline(db: Session, offer: Offer, payload: OfferUpdateRequest) -> Offer:
     data = payload.model_dump(exclude_unset=True)
     texts_payload = data.pop("texts", None)
+    correction_submission = bool(data.pop("correction_submission", False))
+    latest_gen = offer.generations[0] if offer.generations else None
+    generated_texts = _generation_original_texts(latest_gen) if latest_gen else None
 
     for field, new_val in data.items():
         if field == "products":
@@ -383,8 +420,7 @@ def update_offer_pipeline(db: Session, offer: Offer, payload: OfferUpdateRequest
     miss = missing_fields(extracted)
     offer.missing_fields_json = json.dumps(miss, ensure_ascii=False)
 
-    if offer.generations:
-        latest_gen = offer.generations[0]
+    if latest_gen is not None:
         current = {row.language: row.content for row in latest_gen.texts}
         if {"fr", "ar", "derja"}.issubset(current):
             commerce = offer.commerce
@@ -394,12 +430,16 @@ def update_offer_pipeline(db: Session, offer: Offer, payload: OfferUpdateRequest
             original_semantic = None
             original_offer = None
             original_facts = None
+            llm_statuses = {"original_generation": "uncertain", "current_offer": "uncertain"}
             result = latest_gen.validation_result
             if result is not None:
                 try:
                     evidence = json.loads(result.evidence_json or "{}")
                     if isinstance(evidence, dict):
                         original_facts = evidence.get("original_facts")
+                        stored_statuses = evidence.get("llm_statuses")
+                        if isinstance(stored_statuses, dict):
+                            llm_statuses.update(stored_statuses)
                 except (TypeError, ValueError):
                     original_facts = None
             if original_facts is None:
@@ -408,6 +448,7 @@ def update_offer_pipeline(db: Session, offer: Offer, payload: OfferUpdateRequest
                 semantic = llm_service.validate_offer_texts(extracted, commerce_dict, current_texts)
             except Exception as exc:
                 semantic, validator_error = None, str(exc)
+            llm_statuses["current_offer"] = semantic.status if semantic else "uncertain"
             current_status, current_findings = validation_outcome(
                 latest_gen.original_input, extracted, current_texts, semantic, validator_error
             )
@@ -423,6 +464,7 @@ def update_offer_pipeline(db: Session, offer: Offer, payload: OfferUpdateRequest
                     original_semantic = llm_service.validate_offer_texts_against_facts(
                         original_facts, current_texts
                     )
+                    llm_statuses["original_generation"] = original_semantic.status
                     original_offer = _offer_from_facts_snapshot(original_facts)
                     deterministic = [
                         alert for alert in run_guardrails(
@@ -443,12 +485,15 @@ def update_offer_pipeline(db: Session, offer: Offer, payload: OfferUpdateRequest
                     )
                 except Exception as exc:
                     original_status = "uncertain"
+                    llm_statuses["original_generation"] = "uncertain"
                     original_findings = [{
                         "type": "validator_unavailable",
                         "message": "Original fact validation could not be completed.",
                         "evidence": str(exc)[:300],
                         "scope": "original_generation",
                     }]
+            else:
+                llm_statuses["original_generation"] = "uncertain"
             current_findings = [
                 {**finding, "scope": "current_offer"} for finding in current_findings
             ]
@@ -466,8 +511,65 @@ def update_offer_pipeline(db: Session, offer: Offer, payload: OfferUpdateRequest
             result.findings_json = json.dumps(findings, ensure_ascii=False)
             result.evidence_json = json.dumps({
                 "original_facts": original_facts,
+                "llm_statuses": llm_statuses,
                 "validation_evidence": [f.get("evidence", "") for f in findings],
             }, ensure_ascii=False)
+
+            if correction_submission and texts_payload and generated_texts:
+                db.flush()
+                original_snapshot = original_facts
+                current_snapshot = llm_service.build_immutable_facts(
+                    extracted, commerce_dict
+                )
+                reference_date = (
+                    original_snapshot.get("reference_date")
+                    if isinstance(original_snapshot, dict) else None
+                )
+                if reference_date:
+                    current_snapshot["reference_date"] = reference_date
+                validation_findings = json.loads(result.findings_json or "[]")
+                feedback = db.query(DerjaFeedbackExample).filter_by(
+                    generation_id=latest_gen.id
+                ).first()
+                promotion_type = _promotion_type(original_snapshot, extracted)
+                for lang in ("fr", "ar", "derja"):
+                    original_text = generated_texts.get(lang)
+                    corrected_text = (
+                        texts_payload.get(lang) if isinstance(texts_payload, dict)
+                        else getattr(texts_payload, lang, None)
+                    )
+                    if original_text is None or corrected_text is None or corrected_text == original_text:
+                        continue
+                    original_tokens = tokenize(original_text)
+                    corrected_tokens = tokenize(corrected_text)
+                    fact_status = assess_correction_fact_status(
+                        corrected_text,
+                        original_snapshot,
+                        current_snapshot,
+                        result.status,
+                        validation_findings,
+                        lang,
+                        llm_statuses,
+                    )
+                    db.add(OfferCorrection(
+                        generation_id=latest_gen.id,
+                        offer_id=offer.id,
+                        feedback_example_id=feedback.id if feedback else None,
+                        merchant_id=offer.commerce_id,
+                        validation_result_id=result.id,
+                        language=lang,
+                        derja_script=derja_script(corrected_text) if lang == "derja" else None,
+                        original_text=original_text,
+                        corrected_text=corrected_text,
+                        original_tokens_json=json.dumps(original_tokens, ensure_ascii=False),
+                        corrected_tokens_json=json.dumps(corrected_tokens, ensure_ascii=False),
+                        token_diff_json=json.dumps(
+                            diff_tokens(original_tokens, corrected_tokens), ensure_ascii=False
+                        ),
+                        category=offer.commerce.category,
+                        promotion_type=promotion_type,
+                        fact_status=fact_status,
+                    ))
 
     db.commit()
     db.refresh(offer)
@@ -559,3 +661,10 @@ def _store_derja_feedback(db: Session, offer: Offer) -> None:
             prompt_version=generation.prompt_version,
         )
     )
+    db.flush()
+    feedback = db.query(DerjaFeedbackExample).filter_by(generation_id=generation.id).first()
+    if feedback is not None:
+        db.query(OfferCorrection).filter(
+            OfferCorrection.generation_id == generation.id,
+            OfferCorrection.feedback_example_id.is_(None),
+        ).update({OfferCorrection.feedback_example_id: feedback.id}, synchronize_session=False)

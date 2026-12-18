@@ -3,8 +3,8 @@ from fastapi import APIRouter, Depends, HTTPException, Query, Response
 from sqlalchemy.orm import Session
 
 from ..database import get_db
-from ..models import Commerce, DerjaFeedbackExample, Offer
-from ..schemas import OfferGenerateRequest, OfferOut, OfferUpdateRequest
+from ..models import Commerce, DerjaFeedbackExample, Offer, OfferCorrection
+from ..schemas import OfferCorrectionOut, OfferGenerateRequest, OfferOut, OfferUpdateRequest
 from ..services import offer_service
 
 router = APIRouter(prefix="/offers", tags=["offers"])
@@ -107,6 +107,42 @@ def get_offer(offer_id: int, db: Session = Depends(get_db)):
     if not offer:
         raise HTTPException(status_code=404, detail="Offre introuvable")
     return offer_service.serialize_offer(offer)
+
+
+@router.get("/{offer_id}/corrections", response_model=list[OfferCorrectionOut])
+def get_offer_corrections(offer_id: int, db: Session = Depends(get_db)):
+    """Read correction history scoped to an existing offer."""
+    offer = db.query(Offer).filter(Offer.id == offer_id).first()
+    if not offer:
+        raise HTTPException(status_code=404, detail="Offre introuvable")
+    rows = (
+        db.query(OfferCorrection)
+        .filter(OfferCorrection.offer_id == offer_id)
+        .order_by(OfferCorrection.created_at.asc(), OfferCorrection.id.asc())
+        .all()
+    )
+    return [
+        {
+            "id": row.id,
+            "generation_id": row.generation_id,
+            "offer_id": row.offer_id,
+            "feedback_example_id": row.feedback_example_id,
+            "merchant_id": row.merchant_id,
+            "validation_result_id": row.validation_result_id,
+            "language": row.language,
+            "derja_script": row.derja_script,
+            "original_text": row.original_text,
+            "corrected_text": row.corrected_text,
+            "original_tokens": json.loads(row.original_tokens_json),
+            "corrected_tokens": json.loads(row.corrected_tokens_json),
+            "token_diff": json.loads(row.token_diff_json),
+            "category": row.category,
+            "promotion_type": row.promotion_type,
+            "created_at": row.created_at,
+            "fact_status": row.fact_status,
+        }
+        for row in rows
+    ]
 
 
 @router.put("/{offer_id}", response_model=OfferOut)

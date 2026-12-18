@@ -418,3 +418,73 @@ def test_correction_save_checks_original_and_current_facts_without_blocking_save
         finding.get("scope") == "original_generation"
         for finding in saved.json()["validation_result"]["findings"]
     )
+
+
+def test_correction_history_requires_explicit_action_and_is_offer_scoped(client):
+    commerce_id = client.post(
+        "/commerces", json={"name": "Mode", "category": "Clothing", "city": "Tunis"}
+    ).json()["id"]
+    source = "3 robes b 50.0 DT vendredi du 2026-12-18 au 2026-12-18"
+    extraction = json.dumps({
+        "title": "robes", "products": ["robes"], "price": None,
+        "discount": "3 robes b 50.0 DT", "start_date": "2026-12-18",
+        "end_date": "2026-12-18", "conditions": None,
+    })
+    original_texts = {
+        "fr": "3 robes à 50 DT, vendredi",
+        "ar": "3 فساتين بـ 50 DT، الجمعة",
+        "derja": "3 robes b 50 DT nhar jem3a",
+    }
+    calls = iter([
+        {"response": extraction},
+        {"response": json.dumps(original_texts, ensure_ascii=False)},
+        VALIDATION_PASSED,
+    ])
+    with patch("app.services.llm_service.ollama.generate", side_effect=lambda **_kw: next(calls)):
+        generated = client.post("/offers/generate", json={
+            "commerce_id": commerce_id, "user_text": source, "ref_date": "2026-12-17",
+        })
+    assert generated.status_code == 201
+    offer_id = generated.json()["id"]
+
+    validation_passed = OfferTextValidation(status="passed")
+    first_edit = {**original_texts, "fr": "3 robes à 50 DT le vendredi"}
+    with (
+        patch("app.services.llm_service.validate_offer_texts", return_value=validation_passed),
+        patch("app.services.llm_service.validate_offer_texts_against_facts", return_value=validation_passed),
+    ):
+        plain_save = client.put(f"/offers/{offer_id}", json={"texts": first_edit})
+    assert plain_save.status_code == 200
+    assert client.get(f"/offers/{offer_id}/corrections").json() == []
+
+    corrected = {
+        "fr": "Offre mode : 3 robes à 50 DT, vendredi",
+        "ar": "تخفيض على 3 فساتين بـ 50 DT يوم الجمعة",
+        "derja": "3 robes b 50 DT jem3a bark",
+    }
+    with (
+        patch("app.services.llm_service.validate_offer_texts", return_value=validation_passed),
+        patch("app.services.llm_service.validate_offer_texts_against_facts", return_value=validation_passed),
+    ):
+        explicit = client.put(f"/offers/{offer_id}", json={
+            "texts": corrected, "correction_submission": True,
+        })
+    assert explicit.status_code == 200
+    history = client.get(f"/offers/{offer_id}/corrections")
+    assert history.status_code == 200
+    rows = history.json()
+    assert [row["language"] for row in rows] == ["fr", "ar", "derja"]
+    assert all(row["fact_status"] == "safe" for row in rows), [
+        (row["language"], row["fact_status"]) for row in rows
+    ]
+    assert rows[0]["original_text"] == original_texts["fr"]
+    assert rows[0]["corrected_text"] == corrected["fr"]
+    assert rows[0]["token_diff"]
+    assert rows[1]["derja_script"] is None
+    assert rows[2]["derja_script"] == "latin"
+    assert all(row["validation_result_id"] for row in rows)
+    approved = client.put(f"/offers/{offer_id}/approve")
+    assert approved.status_code == 200
+    linked_rows = client.get(f"/offers/{offer_id}/corrections").json()
+    assert all(row["feedback_example_id"] for row in linked_rows)
+    assert client.get("/offers/999999/corrections").status_code == 404

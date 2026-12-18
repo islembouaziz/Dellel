@@ -13,7 +13,6 @@ SUPERLATIVES = [
 ]
 FREE = [r"gratuit", r"مجاني", r"free", r"offert"]
 
-# Arabic-Indic and Persian digits -> ASCII, so "٣" and "3" are the same number.
 _DIGITS = str.maketrans("٠١٢٣٤٥٦٧٨٩۰۱۲۳۴۵۶۷۸۹", "01234567890123456789")
 
 

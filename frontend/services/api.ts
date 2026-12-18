@@ -1,5 +1,5 @@
 import { Platform } from "react-native";
-import type { Commerce, Offer, OfferUpdatePayload } from "./types";
+import type { Commerce, Offer, OfferCorrection, OfferUpdatePayload } from "./types";
 
 const DEFAULT_BASE_URL =
   Platform.OS === "android" ? "http://10.0.2.2:8000" : "http://localhost:8000";
@@ -68,6 +68,9 @@ export const api = {
   },
 
   getOffer: (id: number) => request<Offer>(`/offers/${id}`),
+
+  getOfferCorrections: (id: number) =>
+    request<OfferCorrection[]>(`/offers/${id}/corrections`),
 
   updateOffer: (id: number, payload: OfferUpdatePayload) =>
     request<Offer>(`/offers/${id}`, {

@@ -20,7 +20,40 @@ export type OfferUpdatePayload = {
   end_date?: string | null;
   conditions?: string | null;
   texts?: OfferTexts;
+  correction_submission?: boolean;
 };
+
+export interface CorrectionToken {
+  token: string;
+  start: number;
+  end: number;
+}
+
+export interface CorrectionDiff {
+  kind: "added" | "deleted" | "replaced" | "reordered";
+  before: string;
+  after: string;
+}
+
+export interface OfferCorrection {
+  id: number;
+  generation_id: number;
+  offer_id: number;
+  feedback_example_id: number | null;
+  merchant_id: number;
+  validation_result_id: number;
+  language: "fr" | "ar" | "derja";
+  derja_script: "arabic" | "latin" | "mixed" | null;
+  original_text: string;
+  corrected_text: string;
+  original_tokens: CorrectionToken[];
+  corrected_tokens: CorrectionToken[];
+  token_diff: CorrectionDiff[];
+  category: string;
+  promotion_type: string | null;
+  created_at: string;
+  fact_status: "safe" | "changed" | "uncertain";
+}
 
 export interface OfferValidationResult {
   status: "passed" | "failed" | "uncertain" | "pending";

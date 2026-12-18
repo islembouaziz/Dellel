@@ -112,7 +112,7 @@ export const OfferDetail: React.FC<Props> = ({ offer, onSave, onApprove, onDelet
         language: key,
       })),
     );
-    const updated = await onSave({ texts: corrected });
+    const updated = await onSave({ texts: corrected, correction_submission: true });
     if (updated) setSavedDiff(changes);
   };
 

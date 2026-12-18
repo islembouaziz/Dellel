@@ -123,7 +123,8 @@ def derja_script(text: str) -> str | None:
 _DIGITS = str.maketrans(
     "٠١٢٣٤٥٦٧٨٩۰۱۲۳۴۵۶۷۸۹", "01234567890123456789"
 )
-_NUMBER_RE = re.compile(r"\d+(?:[.,]\d+)?")
+_NUMBER_RE = re.compile(r"(?<!\w)\d+(?:[.,]\d+)?(?!\w)")
+_ORDINAL_RE = re.compile(r"(?<!\w)(\d+)(?:er|e|eme|ème|º|ª)(?!\w)", re.IGNORECASE)
 _DATE_RE = re.compile(
     r"(?<!\d)(?:\d{4}[-/.]\d{1,2}[-/.]\d{1,2}|"
     r"\d{1,2}[-/.]\d{1,2}[-/.]\d{4})(?!\d)"
@@ -152,6 +153,14 @@ _RELATIVE_DATES: dict[str, tuple[str, ...]] = {
     "weekend": ("weekend", "week end", "ويكاند", "wikend"),
 }
 _NEXT_MARKERS = ("next", "prochain", "prochaine", "القادم", "القادمة", "الجاي", "jeya", "jey")
+_MONTH_WORDS = (
+    "january", "janvier", "جانفي", "يناير", "february", "février", "فبراير",
+    "march", "mars", "مارس", "april", "avril", "أفريل", "أبريل", "may", "mai", "ماي",
+    "june", "juin", "جوان", "يونيو", "july", "juillet", "جويلية", "يوليو",
+    "august", "août", "أوت", "أغسطس", "september", "septembre", "سبتمبر",
+    "october", "octobre", "أكتوبر", "november", "novembre", "نوفمبر",
+    "december", "décembre", "ديسمبر",
+)
 
 
 def _mentions(normalized_text: str, phrase: str) -> bool:
@@ -177,7 +186,7 @@ def _commercial_numbers(facts: dict[str, Any]) -> set[str]:
         values.get("promotion_mechanic"), values.get("conditions"),
     ]
     number_sets = [
-        {_canonical_number(match) for match in _NUMBER_RE.findall(_flatten(value).translate(_DIGITS))}
+        _number_values(_flatten(value))
         for value in selected
     ]
     allowed = set().union(*number_sets)
@@ -205,6 +214,13 @@ def _canonical_number(value: str) -> str:
         return format(Decimal(value.replace(",", ".")).normalize(), "f")
     except InvalidOperation:
         return value.replace(",", ".")
+
+
+def _number_values(text: str) -> set[str]:
+    normalized = text.translate(_DIGITS)
+    values = {_canonical_number(match) for match in _NUMBER_RE.findall(normalized)}
+    values.update(_canonical_number(match) for match in _ORDINAL_RE.findall(normalized))
+    return values
 
 
 def _parse_date_literal(value: str) -> date | None:
@@ -245,6 +261,10 @@ def _date_fact_status(text: str, facts: dict[str, Any]) -> str:
         weekday for weekday, aliases in _WEEKDAYS.items()
         if any(_mentions(normalized, alias) for alias in aliases)
     }
+    if any(_mentions(normalized, month) for month in _MONTH_WORDS) and not spans:
+        # Month-name formats vary across French, Arabic, and Derja; do not call
+        # them safe until a parser can bind their day and year to the fact range.
+        return "uncertain"
     if not relative_types and not weekdays:
         return "safe"
     if interval is None:
@@ -290,7 +310,7 @@ def _deterministic_fact_status(text: str, facts: dict[str, Any]) -> str:
     text_without_dates = list(numeric_text)
     for match in date_spans:
         text_without_dates[match.start():match.end()] = " " * (match.end() - match.start())
-    output_numbers = {_canonical_number(match) for match in _NUMBER_RE.findall("".join(text_without_dates))}
+    output_numbers = _number_values("".join(text_without_dates))
     if not output_numbers.issubset(_commercial_numbers(facts)):
         return "changed"
     return _date_fact_status(text, facts)
@@ -303,6 +323,7 @@ def assess_correction_fact_status(
     validation_status: str,
     validation_findings: list[dict[str, Any]],
     language: str,
+    llm_statuses: dict[str, str] | None = None,
 ) -> str:
     """Safe requires deterministic checks against both baselines and an LLM pass."""
     if original_facts is None:
@@ -315,13 +336,17 @@ def assess_correction_fact_status(
         return "changed"
     relevant = [
         finding for finding in validation_findings
-        if not finding.get("language") or finding.get("language") == language
+        if finding.get("language") == language
     ]
     if any(finding.get("type") in {"invented", "omitted", "changed", "unsupported", "misleading"}
            for finding in relevant):
         return "changed"
     if any(status != "safe" for status in deterministic):
         return "uncertain"
-    if validation_status != "passed":
+    if llm_statuses is not None:
+        components = (llm_statuses.get("original_generation"), llm_statuses.get("current_offer"))
+        if components != ("passed", "passed"):
+            return "uncertain"
+    elif validation_status != "passed":
         return "uncertain"
     return "safe"

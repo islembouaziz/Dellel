@@ -8,7 +8,6 @@ Projet réalisé pour le test PFE IA-02 de ByMap. Toutes les données de démons
 
 - [Présentation de 10 minutes](docs/PRESENTATION.md)
 - [Interactive technical presentation (English, 12 slides)](docs/PRESENTATION_TECHNIQUE.html)
-- [Questions probables et réponses](docs/INTERVIEW_QA.md)
 - Vérification complète sur la machine Ollama : scripts/verify_ai.ps1
 
 ## Parcours
