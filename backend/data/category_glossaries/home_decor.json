@@ -1,0 +1,10 @@
+[
+  {"aliases":["meuble","furniture","أثاث","موبليا"],"fr":"meuble","ar":"أثاث","derja":"موبليا"},
+  {"aliases":["canapé","canape","sofa","كنبة","صالون"],"fr":"canapé","ar":"أريكة","derja":"صالون"},
+  {"aliases":["table","طاولة","طاوله"],"fr":"table","ar":"طاولة","derja":"طاولة"},
+  {"aliases":["chaise","chair","كرسي"],"fr":"chaise","ar":"كرسي","derja":"كرسي"},
+  {"aliases":["lampe","lamp","مصباح","لامبة"],"fr":"lampe","ar":"مصباح","derja":"لامبة"},
+  {"aliases":["rideau","curtain","ستارة"],"fr":"rideau","ar":"ستارة","derja":"ستارة"},
+  {"aliases":["tapis","carpet","rug","زربية","بساط"],"fr":"tapis","ar":"سجادة","derja":"زربية"},
+  {"aliases":["décoration","decoration","decor","ديكور"],"fr":"décoration","ar":"ديكور","derja":"ديكور"}
+]

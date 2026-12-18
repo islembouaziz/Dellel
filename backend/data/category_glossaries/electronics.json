@@ -1,0 +1,9 @@
+[
+  {"aliases":["téléphone","telephone","phone","smartphone","هاتف","تليفون"],"fr":"téléphone","ar":"هاتف","derja":"تليفون"},
+  {"aliases":["ordinateur","computer","laptop","حاسوب","كمبيوتر"],"fr":"ordinateur","ar":"حاسوب","derja":"كمبيوتر"},
+  {"aliases":["écouteurs","ecouteurs","headphones","earbuds","سماعات"],"fr":"écouteurs","ar":"سماعات","derja":"سماعات"},
+  {"aliases":["chargeur","charger","شاحن"],"fr":"chargeur","ar":"شاحن","derja":"شارجور"},
+  {"aliases":["télévision","television","TV","تلفاز","تلفزة"],"fr":"télévision","ar":"تلفاز","derja":"تلفزة"},
+  {"aliases":["tablette","tablet","تابلت"],"fr":"tablette","ar":"جهاز لوحي","derja":"تابلت"},
+  {"aliases":["appareil photo","camera","كاميرا"],"fr":"appareil photo","ar":"كاميرا","derja":"كاميرا"}
+]

@@ -1,0 +1,765 @@
+{
+  "schema_version": "1.0",
+  "scope": "promotion",
+  "entries": [
+    {
+      "id": "legacy.translation_glossary.058",
+      "kind": "promotion",
+      "aliases": [
+        {
+          "text": "promo",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "promotion",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "ترويج",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "عرض",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "عرض",
+        "latin": null
+      },
+      "ar": "عرض",
+      "fr": "promotion",
+      "en": null,
+      "category": "promotion",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/translation_glossary.json",
+        "entry_index": 58
+      }
+    },
+    {
+      "id": "legacy.translation_glossary.059",
+      "kind": "promotion",
+      "aliases": [
+        {
+          "text": "remise",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "reduction",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "réduction",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "discount",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "خصم",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "تخفيض",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "تخفيض",
+        "latin": null
+      },
+      "ar": "خصم",
+      "fr": "réduction",
+      "en": null,
+      "category": "promotion",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/translation_glossary.json",
+        "entry_index": 59
+      }
+    },
+    {
+      "id": "legacy.translation_glossary.060",
+      "kind": "promotion",
+      "aliases": [
+        {
+          "text": "gratuit",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "free",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "مجاني",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "بلاش",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "par gratuit",
+          "language": "und",
+          "script": "latin"
+        }
+      ],
+      "derja": {
+        "arabic": "بلاش",
+        "latin": null
+      },
+      "ar": "مجاني",
+      "fr": "gratuit",
+      "en": null,
+      "category": "promotion",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/translation_glossary.json",
+        "entry_index": 60
+      }
+    },
+    {
+      "id": "legacy.translation_glossary.061",
+      "kind": "promotion",
+      "aliases": [
+        {
+          "text": "offert",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "cadeau",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "freebie",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "هدية",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "مهدي",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "مصوّر",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "هدية",
+        "latin": null
+      },
+      "ar": "هدية",
+      "fr": "offert",
+      "en": null,
+      "category": "promotion",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/translation_glossary.json",
+        "entry_index": 61
+      }
+    },
+    {
+      "id": "legacy.translation_glossary.062",
+      "kind": "promotion",
+      "aliases": [
+        {
+          "text": "solde",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "soldes",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "sale",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "تصفية",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "سولد",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "تخفيضات",
+        "latin": null
+      },
+      "ar": "تخفيضات",
+      "fr": "soldes",
+      "en": null,
+      "category": "promotion",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/translation_glossary.json",
+        "entry_index": 62
+      }
+    },
+    {
+      "id": "legacy.translation_glossary.064",
+      "kind": "promotion",
+      "aliases": [
+        {
+          "text": "2 pour 1",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "deux pour un",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "buy one get one",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "bogo",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "اثنين بواحد",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "واحد على واحد",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "زوز بواحد",
+        "latin": null
+      },
+      "ar": "اثنان مقابل واحد",
+      "fr": "deux pour un",
+      "en": null,
+      "category": "promotion",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/translation_glossary.json",
+        "entry_index": 64
+      }
+    },
+    {
+      "id": "legacy.translation_glossary.065",
+      "kind": "promotion",
+      "aliases": [
+        {
+          "text": "pack",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "package",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "باك",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "طقم",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "باك",
+        "latin": null
+      },
+      "ar": "باقة",
+      "fr": "pack",
+      "en": null,
+      "category": "promotion",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/translation_glossary.json",
+        "entry_index": 65
+      }
+    },
+    {
+      "id": "legacy.translation_glossary.071",
+      "kind": "promotion",
+      "aliases": [
+        {
+          "text": "special",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "spécial",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "special offer",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "خاص",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "سبسيال",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "سبسيال",
+        "latin": null
+      },
+      "ar": "خاص",
+      "fr": "spécial",
+      "en": null,
+      "category": "promotion",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/translation_glossary.json",
+        "entry_index": 71
+      }
+    },
+    {
+      "id": "legacy.clothes_glossary.035",
+      "kind": "promotion",
+      "aliases": [
+        {
+          "text": "promotion",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "promo",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "soldes",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "sale",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "تخفيض",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "تخفيضات",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "solde",
+          "language": "und",
+          "script": "latin"
+        }
+      ],
+      "derja": {
+        "arabic": "تخفيضات",
+        "latin": null
+      },
+      "ar": "تخفيضات",
+      "fr": "promotion",
+      "en": null,
+      "category": "promotion",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/clothes_glossary.json",
+        "entry_index": 35
+      }
+    },
+    {
+      "id": "legacy.fashion_glossary.000",
+      "kind": "clothing_product_or_phrase",
+      "aliases": [
+        {
+          "text": "بمناسبة افتتاح المحل الجديد",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "افتتاح المحل الجديد",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "بمناسبة افتتاح الحانوت الجديد",
+        "latin": null
+      },
+      "ar": "بمناسبة افتتاح المحل الجديد",
+      "fr": "à l’occasion de l’ouverture du nouveau magasin",
+      "en": null,
+      "category": "promotion",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "frontend/data/fashion_glossary.json",
+        "entry_index": 0
+      }
+    },
+    {
+      "id": "legacy.fashion_glossary.003",
+      "kind": "promotion_or_condition",
+      "aliases": [
+        {
+          "text": "توصيل مجاني للطلبات اللي تفوت 100 دينار",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "توصيل مجاني عند تجاوز 100 دينار",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "توصيل مجاني",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "توصيل ببلاش",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "التوصيل ببلاش",
+        "latin": null
+      },
+      "ar": "توصيل مجاني",
+      "fr": "livraison gratuite",
+      "en": null,
+      "category": "promotion",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "frontend/data/fashion_glossary.json",
+        "entry_index": 3
+      }
+    },
+    {
+      "id": "legacy.fashion_glossary.004",
+      "kind": "promotion_or_condition",
+      "aliases": [
+        {
+          "text": "الطلبات اللي تفوت 100 دينار",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "الطلبات التي تتجاوز 100 دينار",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "الطلبات اللي تفوت 100 دينار",
+        "latin": null
+      },
+      "ar": "الطلبات التي تتجاوز 100 دينار",
+      "fr": "les commandes de plus de 100 dinars",
+      "en": null,
+      "category": "promotion",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "frontend/data/fashion_glossary.json",
+        "entry_index": 4
+      }
+    },
+    {
+      "id": "legacy.fashion_glossary.015",
+      "kind": "promotion_or_condition",
+      "aliases": [
+        {
+          "text": "promotion",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "promo",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "soldes",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "تخفيضات",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "تخفيضات",
+        "latin": null
+      },
+      "ar": "تخفيضات",
+      "fr": "promotion",
+      "en": null,
+      "category": "promotion",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "frontend/data/fashion_glossary.json",
+        "entry_index": 15
+      }
+    },
+    {
+      "id": "promotion.bogo",
+      "kind": "promotion_expression",
+      "aliases": [
+        {
+          "text": "buy one get one free",
+          "language": "en",
+          "script": "latin"
+        }
+      ],
+      "derja": {
+        "arabic": null,
+        "latin": null
+      },
+      "ar": null,
+      "fr": null,
+      "en": "buy one get one free",
+      "category": "promotion",
+      "meaning": null,
+      "context": [
+        "promotion mechanic"
+      ],
+      "notes": "English source example; Tunisian/French equivalents need human review.",
+      "review_status": "needs_review",
+      "source": {
+        "user_requirement": true
+      }
+    },
+    {
+      "id": "promotion.second_50",
+      "kind": "promotion_expression",
+      "aliases": [
+        {
+          "text": "second item at 50%",
+          "language": "en",
+          "script": "latin"
+        }
+      ],
+      "derja": {
+        "arabic": null,
+        "latin": null
+      },
+      "ar": null,
+      "fr": null,
+      "en": "second item at 50%",
+      "category": "promotion",
+      "meaning": null,
+      "context": [
+        "promotion mechanic"
+      ],
+      "notes": "English source example; Tunisian/French equivalents need human review.",
+      "review_status": "needs_review",
+      "source": {
+        "user_requirement": true
+      }
+    },
+    {
+      "id": "promotion.percentage_discount",
+      "kind": "promotion_expression",
+      "aliases": [
+        {
+          "text": "percentage discount",
+          "language": "en",
+          "script": "latin"
+        }
+      ],
+      "derja": {
+        "arabic": null,
+        "latin": null
+      },
+      "ar": null,
+      "fr": null,
+      "en": "percentage discount",
+      "category": "promotion",
+      "meaning": null,
+      "context": [
+        "promotion mechanic"
+      ],
+      "notes": "English source example; Tunisian/French equivalents need human review.",
+      "review_status": "needs_review",
+      "source": {
+        "user_requirement": true
+      }
+    },
+    {
+      "id": "promotion.fixed_price",
+      "kind": "promotion_expression",
+      "aliases": [
+        {
+          "text": "fixed-price offer",
+          "language": "en",
+          "script": "latin"
+        },
+        {
+          "text": "fixed price offer",
+          "language": "en",
+          "script": "latin"
+        }
+      ],
+      "derja": {
+        "arabic": null,
+        "latin": null
+      },
+      "ar": null,
+      "fr": null,
+      "en": "fixed-price offer",
+      "category": "promotion",
+      "meaning": null,
+      "context": [
+        "promotion mechanic"
+      ],
+      "notes": "English source example; Tunisian/French equivalents need human review.",
+      "review_status": "needs_review",
+      "source": {
+        "user_requirement": true
+      }
+    },
+    {
+      "id": "promotion.free_delivery",
+      "kind": "promotion_expression",
+      "aliases": [
+        {
+          "text": "free delivery",
+          "language": "en",
+          "script": "latin"
+        }
+      ],
+      "derja": {
+        "arabic": null,
+        "latin": null
+      },
+      "ar": null,
+      "fr": null,
+      "en": "free delivery",
+      "category": "promotion",
+      "meaning": null,
+      "context": [
+        "promotion mechanic"
+      ],
+      "notes": "English source example; Tunisian/French equivalents need human review.",
+      "review_status": "needs_review",
+      "source": {
+        "user_requirement": true
+      }
+    },
+    {
+      "id": "promotion.minimum_purchase",
+      "kind": "promotion_expression",
+      "aliases": [
+        {
+          "text": "minimum purchase condition",
+          "language": "en",
+          "script": "latin"
+        }
+      ],
+      "derja": {
+        "arabic": null,
+        "latin": null
+      },
+      "ar": null,
+      "fr": null,
+      "en": "minimum purchase condition",
+      "category": "promotion",
+      "meaning": null,
+      "context": [
+        "promotion mechanic"
+      ],
+      "notes": "English source example; Tunisian/French equivalents need human review.",
+      "review_status": "needs_review",
+      "source": {
+        "user_requirement": true
+      }
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+[
+  {"aliases":["shampooing","shampoo","شامبو"],"fr":"shampooing","ar":"شامبو","derja":"شامبو"},
+  {"aliases":["parfum","perfume","عطر"],"fr":"parfum","ar":"عطر","derja":"عطر"},
+  {"aliases":["crème","creme","cream","كريم"],"fr":"crème","ar":"كريم","derja":"كريم"},
+  {"aliases":["maquillage","makeup","مكياج"],"fr":"maquillage","ar":"مكياج","derja":"مكياج"},
+  {"aliases":["soin du visage","facial treatment","عناية بالبشرة"],"fr":"soin du visage","ar":"عناية بالوجه","derja":"عناية بالوجه"},
+  {"aliases":["coupe de cheveux","haircut","قص شعر","حلاقة"],"fr":"coupe de cheveux","ar":"قص الشعر","derja":"حلاقة"},
+  {"aliases":["massage","مساج","تدليك"],"fr":"massage","ar":"تدليك","derja":"مساج"}
+]

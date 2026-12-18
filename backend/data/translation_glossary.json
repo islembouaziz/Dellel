@@ -1,0 +1,926 @@
+﻿[
+    {
+        "aliases":  [
+                        "gezoz",
+                        "gazouz",
+                        "gazoz",
+                        "gazouze",
+                        "soda",
+                        "soft drink",
+                        "boisson gazeuse",
+                        "boisson gazeuses",
+                        "مشروب غازي",
+                        "مشروبات غازية",
+                        "غازوز",
+                        "قازوز",
+                        "غازية"
+                    ],
+        "fr":  "boisson gazeuse",
+        "ar":  "مشروب غازي",
+        "derja":  "غازوز"
+    },
+    {
+        "aliases":  [
+                        "fricasse",
+                        "fricassé",
+                        "fricassee",
+                        "فريكاسي"
+                    ],
+        "fr":  "fricassé",
+        "ar":  "فريكاسي",
+        "derja":  "فريكاسي"
+    },
+    {
+        "aliases":  [
+                        "kafteji",
+                        "kaftaji",
+                        "كفتاجي",
+                        "كفتجي"
+                    ],
+        "fr":  "kafteji",
+        "ar":  "كفتاجي",
+        "derja":  "كفتاجي"
+    },
+    {
+        "aliases":  [
+                        "mlawi",
+                        "mlaoui",
+                        "ملاوي"
+                    ],
+        "fr":  "mlawi",
+        "ar":  "ملاوي",
+        "derja":  "ملاوي"
+    },
+    {
+        "aliases":  [
+                        "ma",
+                        "mé",
+                        "may",
+                        "eau",
+                        "water",
+                        "ماء",
+                        "ما"
+                    ],
+        "fr":  "eau",
+        "ar":  "ماء",
+        "derja":  "ما"
+    },
+    {
+        "aliases":  [
+                        "lablebi",
+                        "lablabi",
+                        "لبلابي"
+                    ],
+        "fr":  "lablebi",
+        "ar":  "لبلابي",
+        "derja":  "لبلابي"
+    },
+    {
+        "aliases":  [
+                        "7lib",
+                        "hlib",
+                        "halib",
+                        "lait",
+                        "milk",
+                        "حليب"
+                    ],
+        "fr":  "lait",
+        "ar":  "حليب",
+        "derja":  "حليب"
+    },
+    {
+        "aliases":  [
+                        "5obz",
+                        "khobz",
+                        "khobze",
+                        "pain",
+                        "bread",
+                        "خبز",
+                        "خبزة"
+                    ],
+        "fr":  "pain",
+        "ar":  "خبز",
+        "derja":  "خبز"
+    },
+    {
+        "aliases":  [
+                        "9ahwa",
+                        "kahwa",
+                        "qahwa",
+                        "café",
+                        "cafe",
+                        "coffee",
+                        "قهوة"
+                    ],
+        "fr":  "café",
+        "ar":  "قهوة",
+        "derja":  "قهوة"
+    },
+    {
+        "aliases":  [
+                        "7liba",
+                        "hliba",
+                        "lait",
+                        "milk",
+                        "حليبة",
+                        "حليب"
+                    ],
+        "fr":  "lait",
+        "ar":  "حليب",
+        "derja":  "حليبة"
+    },
+    {
+        "aliases":  [
+                        "3asira",
+                        "assira",
+                        "3sir",
+                        "jus",
+                        "juice",
+                        "عصير"
+                    ],
+        "fr":  "jus",
+        "ar":  "عصير",
+        "derja":  "عصير"
+    },
+    {
+        "aliases":  [
+                        "tfa7",
+                        "teffe7",
+                        "pomme",
+                        "apple",
+                        "تفاح"
+                    ],
+        "fr":  "pomme",
+        "ar":  "تفاح",
+        "derja":  "تفاح"
+    },
+    {
+        "aliases":  [
+                        "mouz",
+                        "moz",
+                        "banane",
+                        "banana",
+                        "موز"
+                    ],
+        "fr":  "banane",
+        "ar":  "موز",
+        "derja":  "موز"
+    },
+    {
+        "aliases":  [
+                        "batata",
+                        "patata",
+                        "pomme de terre",
+                        "potato",
+                        "potatoes",
+                        "بطاطا",
+                        "بطاطس"
+                    ],
+        "fr":  "pomme de terre",
+        "ar":  "بطاطا",
+        "derja":  "بطاطا"
+    },
+    {
+        "aliases":  [
+                        "3dham",
+                        "3dhem",
+                        "بيض",
+                        "عظم",
+                        "œuf",
+                        "oeuf",
+                        "oeufs",
+                        "egg",
+                        "eggs"
+                    ],
+        "fr":  "œufs",
+        "ar":  "بيض",
+        "derja":  "عظم"
+    },
+    {
+        "aliases":  [
+                        "7out",
+                        "hout",
+                        "poisson",
+                        "fish",
+                        "حوت",
+                        "سمك"
+                    ],
+        "fr":  "poisson",
+        "ar":  "سمك",
+        "derja":  "حوت"
+    },
+    {
+        "aliases":  [
+                        "djaj",
+                        "jaj",
+                        "jaaj",
+                        "poulet",
+                        "chicken",
+                        "دجاج"
+                    ],
+        "fr":  "poulet",
+        "ar":  "دجاج",
+        "derja":  "دجاج"
+    },
+    {
+        "aliases":  [
+                        "fromage",
+                        "fromaj",
+                        "cheese",
+                        "جبن",
+                        "فرماج"
+                    ],
+        "fr":  "fromage",
+        "ar":  "جبن",
+        "derja":  "فرماج"
+    },
+    {
+        "aliases":  [
+                        "thon",
+                        "ton",
+                        "tuna",
+                        "تن",
+                        "تونة"
+                    ],
+        "fr":  "thon",
+        "ar":  "تونة",
+        "derja":  "تن"
+    },
+    {
+        "aliases":  [
+                        "sokkar",
+                        "sukar",
+                        "sucre",
+                        "sugar",
+                        "سكر"
+                    ],
+        "fr":  "sucre",
+        "ar":  "سكر",
+        "derja":  "سكر"
+    },
+    {
+        "aliases":  [
+                        "mel7",
+                        "mil7",
+                        "sel",
+                        "salt",
+                        "ملح"
+                    ],
+        "fr":  "sel",
+        "ar":  "ملح",
+        "derja":  "ملح"
+    },
+    {
+        "aliases":  [
+                        "zit",
+                        "zayt",
+                        "huile",
+                        "oil",
+                        "زيت"
+                    ],
+        "fr":  "huile",
+        "ar":  "زيت",
+        "derja":  "زيت"
+    },
+    {
+        "aliases":  [
+                        "tomatem",
+                        "tomate",
+                        "tomatoes",
+                        "tomato",
+                        "طماطم"
+                    ],
+        "fr":  "tomate",
+        "ar":  "طماطم",
+        "derja":  "طماطم"
+    },
+    {
+        "aliases":  [
+                        "bsal",
+                        "basal",
+                        "oignon",
+                        "onion",
+                        "onions",
+                        "بصل"
+                    ],
+        "fr":  "oignon",
+        "ar":  "بصل",
+        "derja":  "بصل"
+    },
+    {
+        "aliases":  [
+                        "felfel",
+                        "filfil",
+                        "poivron",
+                        "pepper",
+                        "bell pepper",
+                        "فلفل"
+                    ],
+        "fr":  "poivron",
+        "ar":  "فلفل",
+        "derja":  "فلفل"
+    },
+    {
+        "aliases":  [
+                        "ojja",
+                        "ojja merguez",
+                        "عجة",
+                        "أجة"
+                    ],
+        "fr":  "ojja",
+        "ar":  "عجة",
+        "derja":  "عجة"
+    },
+    {
+        "aliases":  [
+                        "couscous",
+                        "kosksi",
+                        "كسكسي",
+                        "كُسْكُس"
+                    ],
+        "fr":  "couscous",
+        "ar":  "كسكسي",
+        "derja":  "كسكسي"
+    },
+    {
+        "aliases":  [
+                        "frites",
+                        "fried potatoes",
+                        "fries",
+                        "بطاطا مقلية",
+                        "فريت",
+                        "frit"
+                    ],
+        "fr":  "frites",
+        "ar":  "بطاطا مقلية",
+        "derja":  "فريت"
+    },
+    {
+        "aliases":  [
+                        "salade",
+                        "salad",
+                        "سلطة",
+                        "slata"
+                    ],
+        "fr":  "salade",
+        "ar":  "سلطة",
+        "derja":  "سلطة"
+    },
+    {
+        "aliases":  [
+                        "crepe",
+                        "crêpe",
+                        "كريب"
+                    ],
+        "fr":  "crêpe",
+        "ar":  "كريب",
+        "derja":  "كريب"
+    },
+    {
+        "aliases":  [
+                        "glace",
+                        "ice cream",
+                        "gelato",
+                        "مثلجات",
+                        "بوظة"
+                    ],
+        "fr":  "glace",
+        "ar":  "مثلجات",
+        "derja":  "بوظة"
+    },
+    {
+        "aliases":  [
+                        "chocolat",
+                        "chocolate",
+                        "شوكولاتة",
+                        "شوكولا"
+                    ],
+        "fr":  "chocolat",
+        "ar":  "شوكولاتة",
+        "derja":  "شوكولاتة"
+    },
+    {
+        "aliases":  [
+                        "gateau",
+                        "gâteau",
+                        "cake",
+                        "كيك",
+                        "gatto",
+                        "قاطو"
+                    ],
+        "fr":  "gâteau",
+        "ar":  "كعكة",
+        "derja":  "قاطو"
+    },
+    {
+        "aliases":  [
+                        "donut",
+                        "doughnut",
+                        "دونات"
+                    ],
+        "fr":  "donut",
+        "ar":  "دونات",
+        "derja":  "دونات"
+    },
+    {
+        "aliases":  [
+                        "croissant",
+                        "كرواسان"
+                    ],
+        "fr":  "croissant",
+        "ar":  "كرواسان",
+        "derja":  "كرواسان"
+    },
+    {
+        "aliases":  [
+                        "pizza",
+                        "بيتزا"
+                    ],
+        "fr":  "pizza",
+        "ar":  "بيتزا",
+        "derja":  "بيتزا"
+    },
+    {
+        "aliases":  [
+                        "burger",
+                        "hamburger",
+                        "برجر",
+                        "همبرغر"
+                    ],
+        "fr":  "burger",
+        "ar":  "برغر",
+        "derja":  "برغر"
+    },
+    {
+        "aliases":  [
+                        "sandwich",
+                        "ساندويتش",
+                        "ساندويش"
+                    ],
+        "fr":  "sandwich",
+        "ar":  "ساندويتش",
+        "derja":  "ساندويتش"
+    },
+    {
+        "aliases":  [
+                        "panini",
+                        "بانيني"
+                    ],
+        "fr":  "panini",
+        "ar":  "بانيني",
+        "derja":  "بانيني"
+    },
+    {
+        "aliases":  [
+                        "tacos",
+                        "تاكوس"
+                    ],
+        "fr":  "tacos",
+        "ar":  "تاكوس",
+        "derja":  "تاكوس"
+    },
+    {
+        "aliases":  [
+                        "shawarma",
+                        "chawarma",
+                        "شاورما",
+                        "شوارما"
+                    ],
+        "fr":  "shawarma",
+        "ar":  "شاورما",
+        "derja":  "شاورما"
+    },
+    {
+        "aliases":  [
+                        "makloub",
+                        "maklouba",
+                        "مقلوب",
+                        "مكلوب"
+                    ],
+        "fr":  "makloub",
+        "ar":  "مقلوب",
+        "derja":  "مقلوب"
+    },
+    {
+        "aliases":  [
+                        "chapati",
+                        "chapatti",
+                        "شباتي",
+                        "شفاتي"
+                    ],
+        "fr":  "chapati",
+        "ar":  "شاباتي",
+        "derja":  "شاباتي"
+    },
+    {
+        "aliases":  [
+                        "brik",
+                        "brique",
+                        "بريك"
+                    ],
+        "fr":  "brik",
+        "ar":  "بريك",
+        "derja":  "بريك"
+    },
+    {
+        "aliases":  [
+                        "bambalouni",
+                        "bambaloune",
+                        "بنبلاوني",
+                        "بمبلوني"
+                    ],
+        "fr":  "bambalouni",
+        "ar":  "بمبالوني",
+        "derja":  "بمبالوني"
+    },
+    {
+        "aliases":  [
+                        "sushi",
+                        "سوشي"
+                    ],
+        "fr":  "sushi",
+        "ar":  "سوشي",
+        "derja":  "سوشي"
+    },
+    {
+        "aliases":  [
+                        "pates",
+                        "pâtes",
+                        "pasta",
+                        "pastas",
+                        "معكرونة",
+                        "مكرونة"
+                    ],
+        "fr":  "pâtes",
+        "ar":  "معكرونة",
+        "derja":  "مقرونة"
+    },
+    {
+        "aliases":  [
+                        "riz",
+                        "rice",
+                        "أرز"
+                    ],
+        "fr":  "riz",
+        "ar":  "أرز",
+        "derja":  "روز"
+    },
+    {
+        "aliases":  [
+                        "viande",
+                        "meat",
+                        "لحوم",
+                        "لحم"
+                    ],
+        "fr":  "viande",
+        "ar":  "لحم",
+        "derja":  "لحم"
+    },
+    {
+        "aliases":  [
+                        "agneau",
+                        "lamb",
+                        "خروف",
+                        "غنم"
+                    ],
+        "fr":  "agneau",
+        "ar":  "لحم غنم",
+        "derja":  "خروف"
+    },
+    {
+        "aliases":  [
+                        "boeuf",
+                        "bœuf",
+                        "beef",
+                        "لحم بقر",
+                        "بقر"
+                    ],
+        "fr":  "bœuf",
+        "ar":  "لحم بقر",
+        "derja":  "لحم بقري"
+    },
+    {
+        "aliases":  [
+                        "merguez",
+                        "مرقاز",
+                        "مرقاس"
+                    ],
+        "fr":  "merguez",
+        "ar":  "مرقاز",
+        "derja":  "مرقاز"
+    },
+    {
+        "aliases":  [
+                        "soupe",
+                        "soup",
+                        "حساء",
+                        "شوربة"
+                    ],
+        "fr":  "soupe",
+        "ar":  "شوربة",
+        "derja":  "شربة"
+    },
+    {
+        "aliases":  [
+                        "the",
+                        "thé",
+                        "tea",
+                        "شاي"
+                    ],
+        "fr":  "thé",
+        "ar":  "شاي",
+        "derja":  "أتاي"
+    },
+    {
+        "aliases":  [
+                        "limonade",
+                        "ليمونادة",
+                        "lemonade"
+                    ],
+        "fr":  "limonade",
+        "ar":  "ليمونادة",
+        "derja":  "ليمونادة"
+    },
+    {
+        "aliases":  [
+                        "lait glace",
+                        "milkshake",
+                        "milk shake",
+                        "ميكشاك",
+                        "ميلك شيك"
+                    ],
+        "fr":  "milkshake",
+        "ar":  "ميلك شيك",
+        "derja":  "ميلك شيك"
+    },
+    {
+        "aliases":  [
+                        "bouteille",
+                        "bottle",
+                        "قارورة",
+                        "زجاجة"
+                    ],
+        "fr":  "bouteille",
+        "ar":  "قارورة",
+        "derja":  "قارورة"
+    },
+    {
+        "aliases":  [
+                        "canette",
+                        "can",
+                        "علبة",
+                        "كانيطة"
+                    ],
+        "fr":  "canette",
+        "ar":  "علبة",
+        "derja":  "كانيطة"
+    },
+    {
+        "aliases":  [
+                        "promo",
+                        "promotion",
+                        "ترويج",
+                        "عرض"
+                    ],
+        "fr":  "promotion",
+        "ar":  "عرض",
+        "derja":  "عرض"
+    },
+    {
+        "aliases":  [
+                        "remise",
+                        "reduction",
+                        "réduction",
+                        "discount",
+                        "خصم",
+                        "تخفيض"
+                    ],
+        "fr":  "réduction",
+        "ar":  "خصم",
+        "derja":  "تخفيض"
+    },
+    {
+        "aliases":  [
+                        "gratuit",
+                        "free",
+                        "مجاني",
+                        "بلاش",
+                        "par gratuit"
+                    ],
+        "fr":  "gratuit",
+        "ar":  "مجاني",
+        "derja":  "بلاش"
+    },
+    {
+        "aliases":  [
+                        "offert",
+                        "cadeau",
+                        "freebie",
+                        "هدية",
+                        "مهدي",
+                        "مصوّر"
+                    ],
+        "fr":  "offert",
+        "ar":  "هدية",
+        "derja":  "هدية"
+    },
+    {
+        "aliases":  [
+                        "solde",
+                        "soldes",
+                        "sale",
+                        "تصفية",
+                        "سولد"
+                    ],
+        "fr":  "soldes",
+        "ar":  "تخفيضات",
+        "derja":  "تخفيضات"
+    },
+    {
+        "aliases":  [
+                        "prix",
+                        "price",
+                        "ثمن",
+                        "سعر"
+                    ],
+        "fr":  "prix",
+        "ar":  "سعر",
+        "derja":  "سوم"
+    },
+    {
+        "aliases":  [
+                        "2 pour 1",
+                        "deux pour un",
+                        "buy one get one",
+                        "bogo",
+                        "اثنين بواحد",
+                        "واحد على واحد"
+                    ],
+        "fr":  "deux pour un",
+        "ar":  "اثنان مقابل واحد",
+        "derja":  "زوز بواحد"
+    },
+    {
+        "aliases":  [
+                        "pack",
+                        "package",
+                        "باك",
+                        "طقم"
+                    ],
+        "fr":  "pack",
+        "ar":  "باقة",
+        "derja":  "باك"
+    },
+    {
+        "aliases":  [
+                        "menu",
+                        "combination",
+                        "composé",
+                        "قائمة",
+                        "منيو"
+                    ],
+        "fr":  "menu",
+        "ar":  "وجبة",
+        "derja":  "منيو"
+    },
+    {
+        "aliases":  [
+                        "livraison",
+                        "delivery",
+                        "توصيل",
+                        "يوصل"
+                    ],
+        "fr":  "livraison",
+        "ar":  "توصيل",
+        "derja":  "توصيل"
+    },
+    {
+        "aliases":  [
+                        "à emporter",
+                        "take away",
+                        "takeaway",
+                        "carry out",
+                        "على الخارجي",
+                        "باكش",
+                        "tal5rij"
+                    ],
+        "fr":  "à emporter",
+        "ar":  "للأخذ",
+        "derja":  "تيك أواي"
+    },
+    {
+        "aliases":  [
+                        "sur place",
+                        "dine in",
+                        "على البلاصة",
+                        "في المحل"
+                    ],
+        "fr":  "sur place",
+        "ar":  "في المحل",
+        "derja":  "في البلاصة"
+    },
+    {
+        "aliases":  [
+                        "nouveau",
+                        "nouvelle",
+                        "new",
+                        "جديد",
+                        "جديدة"
+                    ],
+        "fr":  "nouveau",
+        "ar":  "جديد",
+        "derja":  "جديد"
+    },
+    {
+        "aliases":  [
+                        "special",
+                        "spécial",
+                        "special offer",
+                        "خاص",
+                        "سبسيال"
+                    ],
+        "fr":  "spécial",
+        "ar":  "خاص",
+        "derja":  "سبسيال"
+    },
+    {
+        "aliases":  [
+                        "7ar",
+                        "har",
+                        "حار",
+                        "spicy",
+                        "épicé"
+                    ],
+        "fr":  "épicé",
+        "ar":  "حار",
+        "derja":  "حار"
+    },
+    {
+        "aliases":  [
+                        "7lou",
+                        "hlou",
+                        "حلو",
+                        "sweet",
+                        "sucré"
+                    ],
+        "fr":  "sucré",
+        "ar":  "حلو",
+        "derja":  "حلو"
+    },
+    {
+        "aliases":  [
+                        "kbira",
+                        "kbir",
+                        "كبير",
+                        "كبيرة",
+                        "grand",
+                        "large",
+                        "big"
+                    ],
+        "fr":  "grand",
+        "ar":  "كبير",
+        "derja":  "كبير"
+    },
+    {
+        "aliases":  [
+                        "sghir",
+                        "sghira",
+                        "صغير",
+                        "petit",
+                        "small"
+                    ],
+        "fr":  "petit",
+        "ar":  "صغير",
+        "derja":  "صغير"
+    },
+    {
+        "aliases":  [
+                        "mini",
+                        "petite",
+                        "صغيرة",
+                        "ميني"
+                    ],
+        "fr":  "mini",
+        "ar":  "صغيرة",
+        "derja":  "ميني"
+    }
+    ,
+    {
+  "aliases": ["mini pizza", "بيتزا صغيرة", "بيتزا ميني", "pizza mini"],
+  "fr": "mini pizza",
+  "ar": "بيتزا صغيرة",
+  "derja": "ميني بيتزا"
+},
+  {
+  "aliases": ["medium pizza", "بيتزا متوسطة", "بيتزا وسط", "pizza moyenne"],
+  "fr": "pizza moyenne",
+  "ar": "بيتزا متوسطة",
+  "derja": "بيتزا وسط"
+},
+  {
+  "aliases": ["large pizza", "بيتزا كبيرة", "بيتزا غليظة", "pizza grande"],
+  "fr": "pizza grande",
+  "ar": "بيتزا كبيرة",
+  "derja": "بيتزا كبيرة"
+}
+]

@@ -1,0 +1,310 @@
+{
+  "schema_version": "1.0",
+  "scope": "category:electronics",
+  "entries": [
+    {
+      "id": "legacy.electronics.000",
+      "kind": "product_or_category_term",
+      "aliases": [
+        {
+          "text": "téléphone",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "telephone",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "phone",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "smartphone",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "هاتف",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "تليفون",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "تليفون",
+        "latin": null
+      },
+      "ar": "هاتف",
+      "fr": "téléphone",
+      "en": null,
+      "category": "electronics",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/category_glossaries/electronics.json",
+        "entry_index": 0
+      }
+    },
+    {
+      "id": "legacy.electronics.001",
+      "kind": "product_or_category_term",
+      "aliases": [
+        {
+          "text": "ordinateur",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "computer",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "laptop",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "حاسوب",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "كمبيوتر",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "كمبيوتر",
+        "latin": null
+      },
+      "ar": "حاسوب",
+      "fr": "ordinateur",
+      "en": null,
+      "category": "electronics",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/category_glossaries/electronics.json",
+        "entry_index": 1
+      }
+    },
+    {
+      "id": "legacy.electronics.002",
+      "kind": "product_or_category_term",
+      "aliases": [
+        {
+          "text": "écouteurs",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "ecouteurs",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "headphones",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "earbuds",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "سماعات",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "سماعات",
+        "latin": null
+      },
+      "ar": "سماعات",
+      "fr": "écouteurs",
+      "en": null,
+      "category": "electronics",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/category_glossaries/electronics.json",
+        "entry_index": 2
+      }
+    },
+    {
+      "id": "legacy.electronics.003",
+      "kind": "product_or_category_term",
+      "aliases": [
+        {
+          "text": "chargeur",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "charger",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "شاحن",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "شارجور",
+        "latin": null
+      },
+      "ar": "شاحن",
+      "fr": "chargeur",
+      "en": null,
+      "category": "electronics",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/category_glossaries/electronics.json",
+        "entry_index": 3
+      }
+    },
+    {
+      "id": "legacy.electronics.004",
+      "kind": "product_or_category_term",
+      "aliases": [
+        {
+          "text": "télévision",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "television",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "TV",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "تلفاز",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "تلفزة",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "تلفزة",
+        "latin": null
+      },
+      "ar": "تلفاز",
+      "fr": "télévision",
+      "en": null,
+      "category": "electronics",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/category_glossaries/electronics.json",
+        "entry_index": 4
+      }
+    },
+    {
+      "id": "legacy.electronics.005",
+      "kind": "product_or_category_term",
+      "aliases": [
+        {
+          "text": "tablette",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "tablet",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "تابلت",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "تابلت",
+        "latin": null
+      },
+      "ar": "جهاز لوحي",
+      "fr": "tablette",
+      "en": null,
+      "category": "electronics",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/category_glossaries/electronics.json",
+        "entry_index": 5
+      }
+    },
+    {
+      "id": "legacy.electronics.006",
+      "kind": "product_or_category_term",
+      "aliases": [
+        {
+          "text": "appareil photo",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "camera",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "كاميرا",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "كاميرا",
+        "latin": null
+      },
+      "ar": "كاميرا",
+      "fr": "appareil photo",
+      "en": null,
+      "category": "electronics",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/category_glossaries/electronics.json",
+        "entry_index": 6
+      }
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://dellel.local/schemas/vocabulary-1.0.json",
+  "title": "Dellel multilingual vocabulary file",
+  "type": "object",
+  "required": ["schema_version", "scope", "entries"],
+  "properties": {
+    "schema_version": { "const": "1.0" },
+    "scope": { "type": "string" },
+    "entries": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/entry" }
+    }
+  },
+  "additionalProperties": false,
+  "$defs": {
+    "alias": {
+      "type": "object",
+      "required": ["text", "language", "script"],
+      "properties": {
+        "text": { "type": "string", "minLength": 1 },
+        "language": { "enum": ["derja", "ar", "fr", "en", "und"] },
+        "script": { "enum": ["arabic", "latin", "other"] }
+      },
+      "additionalProperties": false
+    },
+    "entry": {
+      "type": "object",
+      "required": ["id", "kind", "aliases", "derja", "ar", "fr", "en", "category", "meaning", "context", "notes", "review_status", "source"],
+      "properties": {
+        "id": { "type": "string", "minLength": 1 },
+        "kind": { "type": "string", "minLength": 1 },
+        "aliases": { "type": "array", "items": { "$ref": "#/$defs/alias" } },
+        "derja": {
+          "type": "object",
+          "required": ["arabic", "latin"],
+          "properties": {
+            "arabic": { "type": ["string", "null"] },
+            "latin": { "type": ["string", "null"] }
+          },
+          "additionalProperties": false
+        },
+        "ar": { "type": ["string", "null"] },
+        "fr": { "type": ["string", "null"] },
+        "en": { "type": ["string", "null"] },
+        "category": { "type": "string" },
+        "meaning": { "type": ["string", "null"] },
+        "context": { "type": "array", "items": { "type": "string" } },
+        "notes": { "type": ["string", "null"] },
+        "review_status": { "enum": ["approved", "legacy_unreviewed", "needs_review", "rejected"] },
+        "source": { "type": "object" }
+      },
+      "additionalProperties": false
+    }
+  }
+}

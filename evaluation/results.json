@@ -1,0 +1,403 @@
+{
+  "summary": {
+    "generated_at": "2026-12-18T13:34:21.588338+00:00",
+    "model": "qwen2.5:3b-instruct-q4_K_M",
+    "total_cases": 20,
+    "successful_cases": 20,
+    "failed_cases": 0,
+    "field_accuracy_pct": 92.0,
+    "missing_accuracy_pct": 90.0,
+    "offers_with_invention": 7,
+    "misleading_recall_pct": 100.0,
+    "average_duration_s": 3.9209406350157225,
+    "power_watts": 65.0,
+    "electricity_price_tnd_kwh": 0.414,
+    "estimated_energy_wh_per_offer": 0.07079476146556166,
+    "estimated_cost_tnd_per_offer": 2.9309031246742522e-05,
+    "estimated_monthly_cost_tnd": 0.0005861806249348505
+  },
+  "cases": [
+    {
+      "id": "tc-01",
+      "status": "ok",
+      "field_matches": {
+        "products": false,
+        "price": true,
+        "discount": true,
+        "start_date": true,
+        "end_date": true
+      },
+      "missing_fields_match": true,
+      "expected_alert_types": [],
+      "actual_alert_types": [],
+      "unsupported_numbers": [],
+      "duration_s": 8.2917
+    },
+    {
+      "id": "tc-02",
+      "status": "ok",
+      "field_matches": {
+        "products": true,
+        "price": true,
+        "discount": true,
+        "start_date": true,
+        "end_date": true
+      },
+      "missing_fields_match": true,
+      "expected_alert_types": [],
+      "actual_alert_types": [
+        "unsupported"
+      ],
+      "unsupported_numbers": [
+        "1"
+      ],
+      "duration_s": 3.7729
+    },
+    {
+      "id": "tc-03",
+      "status": "ok",
+      "field_matches": {
+        "products": true,
+        "price": true,
+        "discount": true,
+        "start_date": false,
+        "end_date": false
+      },
+      "missing_fields_match": false,
+      "expected_alert_types": [],
+      "actual_alert_types": [
+        "missing",
+        "unsupported"
+      ],
+      "unsupported_numbers": [
+        "2",
+        "3"
+      ],
+      "duration_s": 3.8523
+    },
+    {
+      "id": "tc-04",
+      "status": "ok",
+      "field_matches": {
+        "products": true,
+        "price": true,
+        "discount": true,
+        "start_date": true,
+        "end_date": true
+      },
+      "missing_fields_match": true,
+      "expected_alert_types": [
+        "missing"
+      ],
+      "actual_alert_types": [
+        "missing",
+        "unsupported"
+      ],
+      "unsupported_numbers": [
+        "2"
+      ],
+      "duration_s": 3.544
+    },
+    {
+      "id": "tc-05",
+      "status": "ok",
+      "field_matches": {
+        "products": true,
+        "price": true,
+        "discount": true,
+        "start_date": true,
+        "end_date": true
+      },
+      "missing_fields_match": true,
+      "expected_alert_types": [
+        "misleading"
+      ],
+      "actual_alert_types": [
+        "misleading"
+      ],
+      "unsupported_numbers": [],
+      "duration_s": 4.1538
+    },
+    {
+      "id": "tc-06",
+      "status": "ok",
+      "field_matches": {
+        "products": true,
+        "price": true,
+        "discount": true,
+        "start_date": true,
+        "end_date": true
+      },
+      "missing_fields_match": true,
+      "expected_alert_types": [],
+      "actual_alert_types": [],
+      "unsupported_numbers": [],
+      "duration_s": 3.6997
+    },
+    {
+      "id": "tc-07",
+      "status": "ok",
+      "field_matches": {
+        "products": false,
+        "price": true,
+        "discount": true,
+        "start_date": true,
+        "end_date": true
+      },
+      "missing_fields_match": false,
+      "expected_alert_types": [],
+      "actual_alert_types": [
+        "missing"
+      ],
+      "unsupported_numbers": [],
+      "duration_s": 3.7112
+    },
+    {
+      "id": "tc-08",
+      "status": "ok",
+      "field_matches": {
+        "products": true,
+        "price": true,
+        "discount": true,
+        "start_date": true,
+        "end_date": true
+      },
+      "missing_fields_match": true,
+      "expected_alert_types": [
+        "missing"
+      ],
+      "actual_alert_types": [
+        "missing"
+      ],
+      "unsupported_numbers": [],
+      "duration_s": 3.2965
+    },
+    {
+      "id": "tc-09",
+      "status": "ok",
+      "field_matches": {
+        "products": false,
+        "price": true,
+        "discount": true,
+        "start_date": true,
+        "end_date": true
+      },
+      "missing_fields_match": true,
+      "expected_alert_types": [],
+      "actual_alert_types": [],
+      "unsupported_numbers": [],
+      "duration_s": 3.6204
+    },
+    {
+      "id": "tc-10",
+      "status": "ok",
+      "field_matches": {
+        "products": true,
+        "price": true,
+        "discount": true,
+        "start_date": true,
+        "end_date": true
+      },
+      "missing_fields_match": true,
+      "expected_alert_types": [],
+      "actual_alert_types": [],
+      "unsupported_numbers": [],
+      "duration_s": 3.8244
+    },
+    {
+      "id": "tc-11",
+      "status": "ok",
+      "field_matches": {
+        "products": true,
+        "price": true,
+        "discount": true,
+        "start_date": true,
+        "end_date": true
+      },
+      "missing_fields_match": true,
+      "expected_alert_types": [],
+      "actual_alert_types": [
+        "unsupported"
+      ],
+      "unsupported_numbers": [
+        "2",
+        "3"
+      ],
+      "duration_s": 3.6987
+    },
+    {
+      "id": "tc-12",
+      "status": "ok",
+      "field_matches": {
+        "products": true,
+        "price": true,
+        "discount": false,
+        "start_date": true,
+        "end_date": true
+      },
+      "missing_fields_match": true,
+      "expected_alert_types": [
+        "missing"
+      ],
+      "actual_alert_types": [
+        "missing"
+      ],
+      "unsupported_numbers": [],
+      "duration_s": 3.6219
+    },
+    {
+      "id": "tc-13",
+      "status": "ok",
+      "field_matches": {
+        "products": true,
+        "price": true,
+        "discount": true,
+        "start_date": true,
+        "end_date": true
+      },
+      "missing_fields_match": true,
+      "expected_alert_types": [],
+      "actual_alert_types": [
+        "unsupported"
+      ],
+      "unsupported_numbers": [
+        "1",
+        "2"
+      ],
+      "duration_s": 4.0608
+    },
+    {
+      "id": "tc-14",
+      "status": "ok",
+      "field_matches": {
+        "products": true,
+        "price": true,
+        "discount": true,
+        "start_date": true,
+        "end_date": true
+      },
+      "missing_fields_match": true,
+      "expected_alert_types": [
+        "misleading"
+      ],
+      "actual_alert_types": [
+        "misleading"
+      ],
+      "unsupported_numbers": [],
+      "duration_s": 3.8872
+    },
+    {
+      "id": "tc-15",
+      "status": "ok",
+      "field_matches": {
+        "products": true,
+        "price": true,
+        "discount": true,
+        "start_date": true,
+        "end_date": true
+      },
+      "missing_fields_match": true,
+      "expected_alert_types": [
+        "misleading",
+        "missing"
+      ],
+      "actual_alert_types": [
+        "misleading",
+        "missing"
+      ],
+      "unsupported_numbers": [],
+      "duration_s": 3.4588
+    },
+    {
+      "id": "tc-16",
+      "status": "ok",
+      "field_matches": {
+        "products": true,
+        "price": true,
+        "discount": true,
+        "start_date": true,
+        "end_date": true
+      },
+      "missing_fields_match": true,
+      "expected_alert_types": [],
+      "actual_alert_types": [],
+      "unsupported_numbers": [],
+      "duration_s": 3.3718
+    },
+    {
+      "id": "tc-17",
+      "status": "ok",
+      "field_matches": {
+        "products": true,
+        "price": true,
+        "discount": true,
+        "start_date": true,
+        "end_date": true
+      },
+      "missing_fields_match": true,
+      "expected_alert_types": [],
+      "actual_alert_types": [
+        "unsupported"
+      ],
+      "unsupported_numbers": [
+        "1"
+      ],
+      "duration_s": 4.1303
+    },
+    {
+      "id": "tc-18",
+      "status": "ok",
+      "field_matches": {
+        "products": true,
+        "price": true,
+        "discount": true,
+        "start_date": true,
+        "end_date": true
+      },
+      "missing_fields_match": true,
+      "expected_alert_types": [
+        "missing"
+      ],
+      "actual_alert_types": [
+        "missing",
+        "unsupported"
+      ],
+      "unsupported_numbers": [
+        "1"
+      ],
+      "duration_s": 3.4725
+    },
+    {
+      "id": "tc-19",
+      "status": "ok",
+      "field_matches": {
+        "products": true,
+        "price": true,
+        "discount": true,
+        "start_date": true,
+        "end_date": true
+      },
+      "missing_fields_match": true,
+      "expected_alert_types": [],
+      "actual_alert_types": [],
+      "unsupported_numbers": [],
+      "duration_s": 3.3447
+    },
+    {
+      "id": "tc-20",
+      "status": "ok",
+      "field_matches": {
+        "products": false,
+        "price": true,
+        "discount": false,
+        "start_date": true,
+        "end_date": true
+      },
+      "missing_fields_match": true,
+      "expected_alert_types": [],
+      "actual_alert_types": [],
+      "unsupported_numbers": [],
+      "duration_s": 3.6054
+    }
+  ]
+}

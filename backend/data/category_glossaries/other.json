@@ -1,0 +1,8 @@
+[
+  {"aliases":["nouveau","nouvelle","new","جديد","جديدة"],"fr":"nouveau","ar":"جديد","derja":"جديد"},
+  {"aliases":["promotion","promo","offer","عرض","تخفيض"],"fr":"promotion","ar":"عرض","derja":"عرض"},
+  {"aliases":["prix","price","سعر","سوم"],"fr":"prix","ar":"سعر","derja":"سوم"},
+  {"aliases":["mini","ميني"],"fr":"mini","ar":"صغير","derja":"ميني"},
+  {"aliases":["grand","grande","large","big","كبير","كبيرة"],"fr":"grand","ar":"كبير","derja":"كبير"},
+  {"aliases":["petit","petite","small","صغير","صغيرة"],"fr":"petit","ar":"صغير","derja":"صغير"}
+]

@@ -1,0 +1,6738 @@
+{
+  "alias_collision_count": 160,
+  "duplicate_same_translation": [
+    {
+      "normalized_alias": "5obz",
+      "occurrences": [
+        {
+          "id": "legacy.bakery_pastry.000",
+          "target": "categories/bakery_pastry.json",
+          "alias": "5obz",
+          "derja": {
+            "arabic": "خبز",
+            "latin": null
+          },
+          "ar": "خبز",
+          "fr": "pain",
+          "source": {
+            "file": "backend/data/category_glossaries/bakery_pastry.json",
+            "entry_index": 0
+          }
+        },
+        {
+          "id": "legacy.translation_glossary.007",
+          "target": "categories/grocery_food.json",
+          "alias": "5obz",
+          "derja": {
+            "arabic": "خبز",
+            "latin": null
+          },
+          "ar": "خبز",
+          "fr": "pain",
+          "source": {
+            "file": "backend/data/translation_glossary.json",
+            "entry_index": 7
+          }
+        }
+      ],
+      "distinct_translation_sets": 1
+    },
+    {
+      "normalized_alias": "7lib",
+      "occurrences": [
+        {
+          "id": "legacy.translation_glossary.006",
+          "target": "categories/grocery_food.json",
+          "alias": "7lib",
+          "derja": {
+            "arabic": "حليب",
+            "latin": null
+          },
+          "ar": "حليب",
+          "fr": "lait",
+          "source": {
+            "file": "backend/data/translation_glossary.json",
+            "entry_index": 6
+          }
+        },
+        {
+          "id": "legacy.grocery_food.000",
+          "target": "categories/grocery_food.json",
+          "alias": "7lib",
+          "derja": {
+            "arabic": "حليب",
+            "latin": null
+          },
+          "ar": "حليب",
+          "fr": "lait",
+          "source": {
+            "file": "backend/data/category_glossaries/grocery_food.json",
+            "entry_index": 0
+          }
+        }
+      ],
+      "distinct_translation_sets": 1
+    },
+    {
+      "normalized_alias": "9ahwa",
+      "occurrences": [
+        {
+          "id": "legacy.cafe_tea.000",
+          "target": "categories/cafe_tea.json",
+          "alias": "9ahwa",
+          "derja": {
+            "arabic": "قهوة",
+            "latin": null
+          },
+          "ar": "قهوة",
+          "fr": "café",
+          "source": {
+            "file": "backend/data/category_glossaries/cafe_tea.json",
+            "entry_index": 0
+          }
+        },
+        {
+          "id": "legacy.translation_glossary.008",
+          "target": "categories/grocery_food.json",
+          "alias": "9ahwa",
+          "derja": {
+            "arabic": "قهوة",
+            "latin": null
+          },
+          "ar": "قهوة",
+          "fr": "café",
+          "source": {
+            "file": "backend/data/translation_glossary.json",
+            "entry_index": 8
+          }
+        }
+      ],
+      "distinct_translation_sets": 1
+    },
+    {
+      "normalized_alias": "bag",
+      "occurrences": [
+        {
+          "id": "legacy.clothes_glossary.019",
+          "target": "categories/mode_accessories.json",
+          "alias": "bag",
+          "derja": {
+            "arabic": "ساك",
+            "latin": null
+          },
+          "ar": "حقيبة",
+          "fr": "sac",
+          "source": {
+            "file": "backend/data/clothes_glossary.json",
+            "entry_index": 19
+          }
+        },
+        {
+          "id": "legacy.fashion_glossary.013",
+          "target": "categories/mode_accessories.json",
+          "alias": "bag",
+          "derja": {
+            "arabic": "ساك",
+            "latin": null
+          },
+          "ar": "حقيبة",
+          "fr": "sac",
+          "source": {
+            "file": "frontend/data/fashion_glossary.json",
+            "entry_index": 13
+          }
+        },
+        {
+          "id": "legacy.mode_accessories.013",
+          "target": "categories/mode_accessories.json",
+          "alias": "bag",
+          "derja": {
+            "arabic": "ساك",
+            "latin": null
+          },
+          "ar": "حقيبة",
+          "fr": "sac",
+          "source": {
+            "file": "backend/data/category_glossaries/mode_accessories.json",
+            "entry_index": 13
+          }
+        }
+      ],
+      "distinct_translation_sets": 1
+    },
+    {
+      "normalized_alias": "baguette",
+      "occurrences": [
+        {
+          "id": "legacy.bakery_pastry.001",
+          "target": "categories/bakery_pastry.json",
+          "alias": "baguette",
+          "derja": {
+            "arabic": "باغيت",
+            "latin": null
+          },
+          "ar": "باغيت",
+          "fr": "baguette",
+          "source": {
+            "file": "backend/data/category_glossaries/bakery_pastry.json",
+            "entry_index": 1
+          }
+        },
+        {
+          "id": "legacy.bakery_pastry.001",
+          "target": "categories/bakery_pastry.json",
+          "alias": "baguette",
+          "derja": {
+            "arabic": "باغيت",
+            "latin": null
+          },
+          "ar": "باغيت",
+          "fr": "baguette",
+          "source": {
+            "file": "backend/data/category_glossaries/bakery_pastry.json",
+            "entry_index": 1
+          }
+        }
+      ],
+      "distinct_translation_sets": 1
+    },
+    {
+      "normalized_alias": "big",
+      "occurrences": [
+        {
+          "id": "legacy.translation_glossary.074",
+          "target": "common.json",
+          "alias": "big",
+          "derja": {
+            "arabic": "كبير",
+            "latin": null
+          },
+          "ar": "كبير",
+          "fr": "grand",
+          "source": {
+            "file": "backend/data/translation_glossary.json",
+            "entry_index": 74
+          }
+        },
+        {
+          "id": "legacy.clothes_glossary.024",
+          "target": "common.json",
+          "alias": "big",
+          "derja": {
+            "arabic": "كبير",
+            "latin": null
+          },
+          "ar": "كبير",
+          "fr": "grand",
+          "source": {
+            "file": "backend/data/clothes_glossary.json",
+            "entry_index": 24
+          }
+        },
+        {
+          "id": "legacy.other.004",
+          "target": "categories/other.json",
+          "alias": "big",
+          "derja": {
+            "arabic": "كبير",
+            "latin": null
+          },
+          "ar": "كبير",
+          "fr": "grand",
+          "source": {
+            "file": "backend/data/category_glossaries/other.json",
+            "entry_index": 4
+          }
+        }
+      ],
+      "distinct_translation_sets": 1
+    },
+    {
+      "normalized_alias": "bread",
+      "occurrences": [
+        {
+          "id": "legacy.bakery_pastry.000",
+          "target": "categories/bakery_pastry.json",
+          "alias": "bread",
+          "derja": {
+            "arabic": "خبز",
+            "latin": null
+          },
+          "ar": "خبز",
+          "fr": "pain",
+          "source": {
+            "file": "backend/data/category_glossaries/bakery_pastry.json",
+            "entry_index": 0
+          }
+        },
+        {
+          "id": "legacy.translation_glossary.007",
+          "target": "categories/grocery_food.json",
+          "alias": "bread",
+          "derja": {
+            "arabic": "خبز",
+            "latin": null
+          },
+          "ar": "خبز",
+          "fr": "pain",
+          "source": {
+            "file": "backend/data/translation_glossary.json",
+            "entry_index": 7
+          }
+        }
+      ],
+      "distinct_translation_sets": 1
+    },
+    {
+      "normalized_alias": "brik",
+      "occurrences": [
+        {
+          "id": "legacy.translation_glossary.043",
+          "target": "categories/restauration.json",
+          "alias": "brik",
+          "derja": {
+            "arabic": "بريك",
+            "latin": null
+          },
+          "ar": "بريك",
+          "fr": "brik",
+          "source": {
+            "file": "backend/data/translation_glossary.json",
+            "entry_index": 43
+          }
+        },
+        {
+          "id": "legacy.restauration.005",
+          "target": "categories/restauration.json",
+          "alias": "brik",
+          "derja": {
+            "arabic": "بريك",
+            "latin": null
+          },
+          "ar": "بريك",
+          "fr": "brik",
+          "source": {
+            "file": "backend/data/category_glossaries/restauration.json",
+            "entry_index": 5
+          }
+        }
+      ],
+      "distinct_translation_sets": 1
+    },
+    {
+      "normalized_alias": "brique",
+      "occurrences": [
+        {
+          "id": "legacy.translation_glossary.043",
+          "target": "categories/restauration.json",
+          "alias": "brique",
+          "derja": {
+            "arabic": "بريك",
+            "latin": null
+          },
+          "ar": "بريك",
+          "fr": "brik",
+          "source": {
+            "file": "backend/data/translation_glossary.json",
+            "entry_index": 43
+          }
+        },
+        {
+          "id": "legacy.restauration.005",
+          "target": "categories/restauration.json",
+          "alias": "brique",
+          "derja": {
+            "arabic": "بريك",
+            "latin": null
+          },
+          "ar": "بريك",
+          "fr": "brik",
+          "source": {
+            "file": "backend/data/category_glossaries/restauration.json",
+            "entry_index": 5
+          }
+        }
+      ],
+      "distinct_translation_sets": 1
+    },
+    {
+      "normalized_alias": "cafe",
+      "occurrences": [
+        {
+          "id": "legacy.cafe_tea.000",
+          "target": "categories/cafe_tea.json",
+          "alias": "cafe",
+          "derja": {
+            "arabic": "قهوة",
+            "latin": null
+          },
+          "ar": "قهوة",
+          "fr": "café",
+          "source": {
+            "file": "backend/data/category_glossaries/cafe_tea.json",
+            "entry_index": 0
+          }
+        },
+        {
+          "id": "legacy.translation_glossary.008",
+          "target": "categories/grocery_food.json",
+          "alias": "cafe",
+          "derja": {
+            "arabic": "قهوة",
+            "latin": null
+          },
+          "ar": "قهوة",
+          "fr": "café",
+          "source": {
+            "file": "backend/data/translation_glossary.json",
+            "entry_index": 8
+          }
+        }
+      ],
+      "distinct_translation_sets": 1
+    },
+    {
+      "normalized_alias": "café",
+      "occurrences": [
+        {
+          "id": "legacy.cafe_tea.000",
+          "target": "categories/cafe_tea.json",
+          "alias": "café",
+          "derja": {
+            "arabic": "قهوة",
+            "latin": null
+          },
+          "ar": "قهوة",
+          "fr": "café",
+          "source": {
+            "file": "backend/data/category_glossaries/cafe_tea.json",
+            "entry_index": 0
+          }
+        },
+        {
+          "id": "legacy.translation_glossary.008",
+          "target": "categories/grocery_food.json",
+          "alias": "café",
+          "derja": {
+            "arabic": "قهوة",
+            "latin": null
+          },
+          "ar": "قهوة",
+          "fr": "café",
+          "source": {
+            "file": "backend/data/translation_glossary.json",
+            "entry_index": 8
+          }
+        }
+      ],
+      "distinct_translation_sets": 1
+    },
+    {
+      "normalized_alias": "cake",
+      "occurrences": [
+        {
+          "id": "legacy.translation_glossary.032",
+          "target": "categories/cafe_tea.json",
+          "alias": "cake",
+          "derja": {
+            "arabic": "قاطو",
+            "latin": null
+          },
+          "ar": "كعكة",
+          "fr": "gâteau",
+          "source": {
+            "file": "backend/data/translation_glossary.json",
+            "entry_index": 32
+          }
+        },
+        {
+          "id": "legacy.bakery_pastry.003",
+          "target": "categories/bakery_pastry.json",
+          "alias": "cake",
+          "derja": {
+            "arabic": "قاطو",
+            "latin": null
+          },
+          "ar": "كعكة",
+          "fr": "gâteau",
+          "source": {
+            "file": "backend/data/category_glossaries/bakery_pastry.json",
+            "entry_index": 3
+          }
+        }
+      ],
+      "distinct_translation_sets": 1
+    },
+    {
+      "normalized_alias": "chaussures",
+      "occurrences": [
+        {
+          "id": "legacy.clothes_glossary.012",
+          "target": "categories/shoes.json",
+          "alias": "chaussures",
+          "derja": {
+            "arabic": "سباط",
+            "latin": null
+          },
+          "ar": "أحذية",
+          "fr": "chaussures",
+          "source": {
+            "file": "backend/data/clothes_glossary.json",
+            "entry_index": 12
+          }
+        },
+        {
+          "id": "legacy.fashion_glossary.012",
+          "target": "categories/shoes.json",
+          "alias": "chaussures",
+          "derja": {
+            "arabic": "سباط",
+            "latin": null
+          },
+          "ar": "أحذية",
+          "fr": "chaussures",
+          "source": {
+            "file": "frontend/data/fashion_glossary.json",
+            "entry_index": 12
+          }
+        },
+        {
+          "id": "legacy.mode_accessories.012",
+          "target": "categories/shoes.json",
+          "alias": "chaussures",
+          "derja": {
+            "arabic": "سباط",
+            "latin": null
+          },
+          "ar": "أحذية",
+          "fr": "chaussures",
+          "source": {
+            "file": "backend/data/category_glossaries/mode_accessories.json",
+            "entry_index": 12
+          }
+        }
+      ],
+      "distinct_translation_sets": 1
+    },
+    {
+      "normalized_alias": "chicken",
+      "occurrences": [
+        {
+          "id": "legacy.restauration.002",
+          "target": "categories/restauration.json",
+          "alias": "chicken",
+          "derja": {
+            "arabic": "دجاج",
+            "latin": null
+          },
+          "ar": "دجاج",
+          "fr": "poulet",
+          "source": {
+            "file": "backend/data/category_glossaries/restauration.json",
+            "entry_index": 2
+          }
+        },
+        {
+          "id": "legacy.translation_glossary.016",
+          "target": "categories/grocery_food.json",
+          "alias": "chicken",
+          "derja": {
+            "arabic": "دجاج",
+            "latin": null
+          },
+          "ar": "دجاج",
+          "fr": "poulet",
+          "source": {
+            "file": "backend/data/translation_glossary.json",
+            "entry_index": 16
+          }
+        }
+      ],
+      "distinct_translation_sets": 1
+    },
+    {
+      "normalized_alias": "clothes",
+      "occurrences": [
+        {
+          "id": "legacy.clothes_glossary.000",
+          "target": "categories/mode_accessories.json",
+          "alias": "clothes",
+          "derja": {
+            "arabic": "حوايج",
+            "latin": null
+          },
+          "ar": "ملابس",
+          "fr": "vêtement",
+          "source": {
+            "file": "backend/data/clothes_glossary.json",
+            "entry_index": 0
+          }
+        },
+        {
+          "id": "legacy.fashion_glossary.006",
+          "target": "categories/mode_accessories.json",
+          "alias": "clothes",
+          "derja": {
+            "arabic": "حوايج",
+            "latin": null
+          },
+          "ar": "ملابس",
+          "fr": "vêtement",
+          "source": {
+            "file": "frontend/data/fashion_glossary.json",
+            "entry_index": 6
+          }
+        },
+        {
+          "id": "legacy.mode_accessories.006",
+          "target": "categories/mode_accessories.json",
+          "alias": "clothes",
+          "derja": {
+            "arabic": "حوايج",
+            "latin": null
+          },
+          "ar": "ملابس",
+          "fr": "vêtement",
+          "source": {
+            "file": "backend/data/category_glossaries/mode_accessories.json",
+            "entry_index": 6
+          }
+        }
+      ],
+      "distinct_translation_sets": 1
+    },
+    {
+      "normalized_alias": "coffee",
+      "occurrences": [
+        {
+          "id": "legacy.cafe_tea.000",
+          "target": "categories/cafe_tea.json",
+          "alias": "coffee",
+          "derja": {
+            "arabic": "قهوة",
+            "latin": null
+          },
+          "ar": "قهوة",
+          "fr": "café",
+          "source": {
+            "file": "backend/data/category_glossaries/cafe_tea.json",
+            "entry_index": 0
+          }
+        },
+        {
+          "id": "legacy.translation_glossary.008",
+          "target": "categories/grocery_food.json",
+          "alias": "coffee",
+          "derja": {
+            "arabic": "قهوة",
+            "latin": null
+          },
+          "ar": "قهوة",
+          "fr": "café",
+          "source": {
+            "file": "backend/data/translation_glossary.json",
+            "entry_index": 8
+          }
+        }
+      ],
+      "distinct_translation_sets": 1
+    },
+    {
+      "normalized_alias": "couscous",
+      "occurrences": [
+        {
+          "id": "legacy.translation_glossary.026",
+          "target": "categories/restauration.json",
+          "alias": "couscous",
+          "derja": {
+            "arabic": "كسكسي",
+            "latin": null
+          },
+          "ar": "كسكسي",
+          "fr": "couscous",
+          "source": {
+            "file": "backend/data/translation_glossary.json",
+            "entry_index": 26
+          }
+        },
+        {
+          "id": "legacy.restauration.004",
+          "target": "categories/restauration.json",
+          "alias": "couscous",
+          "derja": {
+            "arabic": "كسكسي",
+            "latin": null
+          },
+          "ar": "كسكسي",
+          "fr": "couscous",
+          "source": {
+            "file": "backend/data/category_glossaries/restauration.json",
+            "entry_index": 4
+          }
+        }
+      ],
+      "distinct_translation_sets": 1
+    },
+    {
+      "normalized_alias": "croissant",
+      "occurrences": [
+        {
+          "id": "legacy.translation_glossary.034",
+          "target": "categories/cafe_tea.json",
+          "alias": "croissant",
+          "derja": {
+            "arabic": "كرواسان",
+            "latin": null
+          },
+          "ar": "كرواسان",
+          "fr": "croissant",
+          "source": {
+            "file": "backend/data/translation_glossary.json",
+            "entry_index": 34
+          }
+        },
+        {
+          "id": "legacy.cafe_tea.005",
+          "target": "categories/cafe_tea.json",
+          "alias": "croissant",
+          "derja": {
+            "arabic": "كرواسان",
+            "latin": null
+          },
+          "ar": "كرواسان",
+          "fr": "croissant",
+          "source": {
+            "file": "backend/data/category_glossaries/cafe_tea.json",
+            "entry_index": 5
+          }
+        },
+        {
+          "id": "legacy.bakery_pastry.002",
+          "target": "categories/bakery_pastry.json",
+          "alias": "croissant",
+          "derja": {
+            "arabic": "كرواسان",
+            "latin": null
+          },
+          "ar": "كرواسان",
+          "fr": "croissant",
+          "source": {
+            "file": "backend/data/category_glossaries/bakery_pastry.json",
+            "entry_index": 2
+          }
+        }
+      ],
+      "distinct_translation_sets": 1
+    },
+    {
+      "normalized_alias": "delivery",
+      "occurrences": [
+        {
+          "id": "legacy.translation_glossary.067",
+          "target": "categories/services.json",
+          "alias": "delivery",
+          "derja": {
+            "arabic": "توصيل",
+            "latin": null
+          },
+          "ar": "توصيل",
+          "fr": "livraison",
+          "source": {
+            "file": "backend/data/translation_glossary.json",
+            "entry_index": 67
+          }
+        },
+        {
+          "id": "legacy.services.000",
+          "target": "categories/services.json",
+          "alias": "delivery",
+          "derja": {
+            "arabic": "توصيل",
+            "latin": null
+          },
+          "ar": "توصيل",
+          "fr": "livraison",
+          "source": {
+            "file": "backend/data/category_glossaries/services.json",
+            "entry_index": 0
+          }
+        }
+      ],
+      "distinct_translation_sets": 1
+    },
+    {
+      "normalized_alias": "djaj",
+      "occurrences": [
+        {
+          "id": "legacy.restauration.002",
+          "target": "categories/restauration.json",
+          "alias": "djaj",
+          "derja": {
+            "arabic": "دجاج",
+            "latin": null
+          },
+          "ar": "دجاج",
+          "fr": "poulet",
+          "source": {
+            "file": "backend/data/category_glossaries/restauration.json",
+            "entry_index": 2
+          }
+        },
+        {
+          "id": "legacy.translation_glossary.016",
+          "target": "categories/grocery_food.json",
+          "alias": "djaj",
+          "derja": {
+            "arabic": "دجاج",
+            "latin": null
+          },
+          "ar": "دجاج",
+          "fr": "poulet",
+          "source": {
+            "file": "backend/data/translation_glossary.json",
+            "entry_index": 16
+          }
+        }
+      ],
+      "distinct_translation_sets": 1
+    },
+    {
+      "normalized_alias": "dress",
+      "occurrences": [
+        {
+          "id": "legacy.clothes_glossary.005",
+          "target": "categories/mode_accessories.json",
+          "alias": "dress",
+          "derja": {
+            "arabic": "فستان",
+            "latin": null
+          },
+          "ar": "فستان",
+          "fr": "robe",
+          "source": {
+            "file": "backend/data/clothes_glossary.json",
+            "entry_index": 5
+          }
+        },
+        {
+          "id": "legacy.fashion_glossary.010",
+          "target": "categories/mode_accessories.json",
+          "alias": "dress",
+          "derja": {
+            "arabic": "فستان",
+            "latin": null
+          },
+          "ar": "فستان",
+          "fr": "robe",
+          "source": {
+            "file": "frontend/data/fashion_glossary.json",
+            "entry_index": 10
+          }
+        },
+        {
+          "id": "legacy.mode_accessories.010",
+          "target": "categories/mode_accessories.json",
+          "alias": "dress",
+          "derja": {
+            "arabic": "فستان",
+            "latin": null
+          },
+          "ar": "فستان",
+          "fr": "robe",
+          "source": {
+            "file": "backend/data/category_glossaries/mode_accessories.json",
+            "entry_index": 10
+          }
+        }
+      ],
+      "distinct_translation_sets": 1
+    },
+    {
+      "normalized_alias": "eau",
+      "occurrences": [
+        {
+          "id": "legacy.translation_glossary.004",
+          "target": "categories/grocery_food.json",
+          "alias": "eau",
+          "derja": {
+            "arabic": "ما",
+            "latin": null
+          },
+          "ar": "ماء",
+          "fr": "eau",
+          "source": {
+            "file": "backend/data/translation_glossary.json",
+            "entry_index": 4
+          }
+        },
+        {
+          "id": "legacy.grocery_food.001",
+          "target": "categories/grocery_food.json",
+          "alias": "eau",
+          "derja": {
+            "arabic": "ما",
+            "latin": null
+          },
+          "ar": "ماء",
+          "fr": "eau",
+          "source": {
+            "file": "backend/data/category_glossaries/grocery_food.json",
+            "entry_index": 1
+          }
+        }
+      ],
+      "distinct_translation_sets": 1
+    },
+    {
+      "normalized_alias": "eggs",
+      "occurrences": [
+        {
+          "id": "legacy.translation_glossary.014",
+          "target": "categories/grocery_food.json",
+          "alias": "eggs",
+          "derja": {
+            "arabic": "عظم",
+            "latin": null
+          },
+          "ar": "بيض",
+          "fr": "œufs",
+          "source": {
+            "file": "backend/data/translation_glossary.json",
+            "entry_index": 14
+          }
+        },
+        {
+          "id": "legacy.grocery_food.007",
+          "target": "categories/grocery_food.json",
+          "alias": "eggs",
+          "derja": {
+            "arabic": "عظم",
+            "latin": null
+          },
+          "ar": "بيض",
+          "fr": "œufs",
+          "source": {
+            "file": "backend/data/category_glossaries/grocery_food.json",
+            "entry_index": 7
+          }
+        }
+      ],
+      "distinct_translation_sets": 1
+    },
+    {
+      "normalized_alias": "fixed price offer",
+      "occurrences": [
+        {
+          "id": "promotion.fixed_price",
+          "target": "promotions.json",
+          "alias": "fixed-price offer",
+          "derja": {
+            "arabic": null,
+            "latin": null
+          },
+          "ar": null,
+          "fr": null,
+          "source": {
+            "user_requirement": true
+          }
+        },
+        {
+          "id": "promotion.fixed_price",
+          "target": "promotions.json",
+          "alias": "fixed price offer",
+          "derja": {
+            "arabic": null,
+            "latin": null
+          },
+          "ar": null,
+          "fr": null,
+          "source": {
+            "user_requirement": true
+          }
+        }
+      ],
+      "distinct_translation_sets": 1
+    },
+    {
+      "normalized_alias": "free",
+      "occurrences": [
+        {
+          "id": "legacy.translation_glossary.060",
+          "target": "promotions.json",
+          "alias": "free",
+          "derja": {
+            "arabic": "بلاش",
+            "latin": null
+          },
+          "ar": "مجاني",
+          "fr": "gratuit",
+          "source": {
+            "file": "backend/data/translation_glossary.json",
+            "entry_index": 60
+          }
+        },
+        {
+          "id": "legacy.services.005",
+          "target": "categories/services.json",
+          "alias": "free",
+          "derja": {
+            "arabic": "بلاش",
+            "latin": null
+          },
+          "ar": "مجاني",
+          "fr": "gratuit",
+          "source": {
+            "file": "backend/data/category_glossaries/services.json",
+            "entry_index": 5
+          }
+        }
+      ],
+      "distinct_translation_sets": 1
+    },
+    {
+      "normalized_alias": "fries",
+      "occurrences": [
+        {
+          "id": "legacy.translation_glossary.027",
+          "target": "categories/restauration.json",
+          "alias": "fries",
+          "derja": {
+            "arabic": "فريت",
+            "latin": null
+          },
+          "ar": "بطاطا مقلية",
+          "fr": "frites",
+          "source": {
+            "file": "backend/data/translation_glossary.json",
+            "entry_index": 27
+          }
+        },
+        {
+          "id": "legacy.restauration.007",
+          "target": "categories/restauration.json",
+          "alias": "fries",
+          "derja": {
+            "arabic": "فريت",
+            "latin": null
+          },
+          "ar": "بطاطا مقلية",
+          "fr": "frites",
+          "source": {
+            "file": "backend/data/category_glossaries/restauration.json",
+            "entry_index": 7
+          }
+        }
+      ],
+      "distinct_translation_sets": 1
+    },
+    {
+      "normalized_alias": "frites",
+      "occurrences": [
+        {
+          "id": "legacy.translation_glossary.027",
+          "target": "categories/restauration.json",
+          "alias": "frites",
+          "derja": {
+            "arabic": "فريت",
+            "latin": null
+          },
+          "ar": "بطاطا مقلية",
+          "fr": "frites",
+          "source": {
+            "file": "backend/data/translation_glossary.json",
+            "entry_index": 27
+          }
+        },
+        {
+          "id": "legacy.restauration.007",
+          "target": "categories/restauration.json",
+          "alias": "frites",
+          "derja": {
+            "arabic": "فريت",
+            "latin": null
+          },
+          "ar": "بطاطا مقلية",
+          "fr": "frites",
+          "source": {
+            "file": "backend/data/category_glossaries/restauration.json",
+            "entry_index": 7
+          }
+        }
+      ],
+      "distinct_translation_sets": 1
+    },
+    {
+      "normalized_alias": "gateau",
+      "occurrences": [
+        {
+          "id": "legacy.translation_glossary.032",
+          "target": "categories/cafe_tea.json",
+          "alias": "gateau",
+          "derja": {
+            "arabic": "قاطو",
+            "latin": null
+          },
+          "ar": "كعكة",
+          "fr": "gâteau",
+          "source": {
+            "file": "backend/data/translation_glossary.json",
+            "entry_index": 32
+          }
+        },
+        {
+          "id": "legacy.bakery_pastry.003",
+          "target": "categories/bakery_pastry.json",
+          "alias": "gateau",
+          "derja": {
+            "arabic": "قاطو",
+            "latin": null
+          },
+          "ar": "كعكة",
+          "fr": "gâteau",
+          "source": {
+            "file": "backend/data/category_glossaries/bakery_pastry.json",
+            "entry_index": 3
+          }
+        }
+      ],
+      "distinct_translation_sets": 1
+    },
+    {
+      "normalized_alias": "grand",
+      "occurrences": [
+        {
+          "id": "legacy.translation_glossary.074",
+          "target": "common.json",
+          "alias": "grand",
+          "derja": {
+            "arabic": "كبير",
+            "latin": null
+          },
+          "ar": "كبير",
+          "fr": "grand",
+          "source": {
+            "file": "backend/data/translation_glossary.json",
+            "entry_index": 74
+          }
+        },
+        {
+          "id": "legacy.clothes_glossary.024",
+          "target": "common.json",
+          "alias": "grand",
+          "derja": {
+            "arabic": "كبير",
+            "latin": null
+          },
+          "ar": "كبير",
+          "fr": "grand",
+          "source": {
+            "file": "backend/data/clothes_glossary.json",
+            "entry_index": 24
+          }
+        },
+        {
+          "id": "legacy.other.004",
+          "target": "categories/other.json",
+          "alias": "grand",
+          "derja": {
+            "arabic": "كبير",
+            "latin": null
+          },
+          "ar": "كبير",
+          "fr": "grand",
+          "source": {
+            "file": "backend/data/category_glossaries/other.json",
+            "entry_index": 4
+          }
+        }
+      ],
+      "distinct_translation_sets": 1
+    },
+    {
+      "normalized_alias": "grande",
+      "occurrences": [
+        {
+          "id": "legacy.clothes_glossary.024",
+          "target": "common.json",
+          "alias": "grande",
+          "derja": {
+            "arabic": "كبير",
+            "latin": null
+          },
+          "ar": "كبير",
+          "fr": "grand",
+          "source": {
+            "file": "backend/data/clothes_glossary.json",
+            "entry_index": 24
+          }
+        },
+        {
+          "id": "legacy.other.004",
+          "target": "categories/other.json",
+          "alias": "grande",
+          "derja": {
+            "arabic": "كبير",
+            "latin": null
+          },
+          "ar": "كبير",
+          "fr": "grand",
+          "source": {
+            "file": "backend/data/category_glossaries/other.json",
+            "entry_index": 4
+          }
+        }
+      ],
+      "distinct_translation_sets": 1
+    },
+    {
+      "normalized_alias": "gratuit",
+      "occurrences": [
+        {
+          "id": "legacy.translation_glossary.060",
+          "target": "promotions.json",
+          "alias": "gratuit",
+          "derja": {
+            "arabic": "بلاش",
+            "latin": null
+          },
+          "ar": "مجاني",
+          "fr": "gratuit",
+          "source": {
+            "file": "backend/data/translation_glossary.json",
+            "entry_index": 60
+          }
+        },
+        {
+          "id": "legacy.services.005",
+          "target": "categories/services.json",
+          "alias": "gratuit",
+          "derja": {
+            "arabic": "بلاش",
+            "latin": null
+          },
+          "ar": "مجاني",
+          "fr": "gratuit",
+          "source": {
+            "file": "backend/data/category_glossaries/services.json",
+            "entry_index": 5
+          }
+        }
+      ],
+      "distinct_translation_sets": 1
+    },
+    {
+      "normalized_alias": "gâteau",
+      "occurrences": [
+        {
+          "id": "legacy.translation_glossary.032",
+          "target": "categories/cafe_tea.json",
+          "alias": "gâteau",
+          "derja": {
+            "arabic": "قاطو",
+            "latin": null
+          },
+          "ar": "كعكة",
+          "fr": "gâteau",
+          "source": {
+            "file": "backend/data/translation_glossary.json",
+            "entry_index": 32
+          }
+        },
+        {
+          "id": "legacy.bakery_pastry.003",
+          "target": "categories/bakery_pastry.json",
+          "alias": "gâteau",
+          "derja": {
+            "arabic": "قاطو",
+            "latin": null
+          },
+          "ar": "كعكة",
+          "fr": "gâteau",
+          "source": {
+            "file": "backend/data/category_glossaries/bakery_pastry.json",
+            "entry_index": 3
+          }
+        }
+      ],
+      "distinct_translation_sets": 1
+    },
+    {
+      "normalized_alias": "jacket",
+      "occurrences": [
+        {
+          "id": "legacy.clothes_glossary.007",
+          "target": "categories/mode_accessories.json",
+          "alias": "jacket",
+          "derja": {
+            "arabic": "جاكيت",
+            "latin": null
+          },
+          "ar": "سترة",
+          "fr": "veste",
+          "source": {
+            "file": "backend/data/clothes_glossary.json",
+            "entry_index": 7
+          }
+        },
+        {
+          "id": "legacy.fashion_glossary.011",
+          "target": "categories/mode_accessories.json",
+          "alias": "jacket",
+          "derja": {
+            "arabic": "جاكيت",
+            "latin": null
+          },
+          "ar": "سترة",
+          "fr": "veste",
+          "source": {
+            "file": "frontend/data/fashion_glossary.json",
+            "entry_index": 11
+          }
+        },
+        {
+          "id": "legacy.mode_accessories.011",
+          "target": "categories/mode_accessories.json",
+          "alias": "jacket",
+          "derja": {
+            "arabic": "جاكيت",
+            "latin": null
+          },
+          "ar": "سترة",
+          "fr": "veste",
+          "source": {
+            "file": "backend/data/category_glossaries/mode_accessories.json",
+            "entry_index": 11
+          }
+        }
+      ],
+      "distinct_translation_sets": 1
+    },
+    {
+      "normalized_alias": "jean",
+      "occurrences": [
+        {
+          "id": "legacy.clothes_glossary.004",
+          "target": "categories/mode_accessories.json",
+          "alias": "jean",
+          "derja": {
+            "arabic": "جينز",
+            "latin": null
+          },
+          "ar": "جينز",
+          "fr": "jean",
+          "source": {
+            "file": "backend/data/clothes_glossary.json",
+            "entry_index": 4
+          }
+        },
+        {
+          "id": "legacy.fashion_glossary.009",
+          "target": "categories/mode_accessories.json",
+          "alias": "jean",
+          "derja": {
+            "arabic": "جينز",
+            "latin": null
+          },
+          "ar": "جينز",
+          "fr": "jean",
+          "source": {
+            "file": "frontend/data/fashion_glossary.json",
+            "entry_index": 9
+          }
+        },
+        {
+          "id": "legacy.mode_accessories.009",
+          "target": "categories/mode_accessories.json",
+          "alias": "jean",
+          "derja": {
+            "arabic": "جينز",
+            "latin": null
+          },
+          "ar": "جينز",
+          "fr": "jean",
+          "source": {
+            "file": "backend/data/category_glossaries/mode_accessories.json",
+            "entry_index": 9
+          }
+        }
+      ],
+      "distinct_translation_sets": 1
+    },
+    {
+      "normalized_alias": "jeans",
+      "occurrences": [
+        {
+          "id": "legacy.clothes_glossary.004",
+          "target": "categories/mode_accessories.json",
+          "alias": "jeans",
+          "derja": {
+            "arabic": "جينز",
+            "latin": null
+          },
+          "ar": "جينز",
+          "fr": "jean",
+          "source": {
+            "file": "backend/data/clothes_glossary.json",
+            "entry_index": 4
+          }
+        },
+        {
+          "id": "legacy.fashion_glossary.009",
+          "target": "categories/mode_accessories.json",
+          "alias": "jeans",
+          "derja": {
+            "arabic": "جينز",
+            "latin": null
+          },
+          "ar": "جينز",
+          "fr": "jean",
+          "source": {
+            "file": "frontend/data/fashion_glossary.json",
+            "entry_index": 9
+          }
+        },
+        {
+          "id": "legacy.mode_accessories.009",
+          "target": "categories/mode_accessories.json",
+          "alias": "jeans",
+          "derja": {
+            "arabic": "جينز",
+            "latin": null
+          },
+          "ar": "جينز",
+          "fr": "jean",
+          "source": {
+            "file": "backend/data/category_glossaries/mode_accessories.json",
+            "entry_index": 9
+          }
+        }
+      ],
+      "distinct_translation_sets": 1
+    },
+    {
+      "normalized_alias": "kahwa",
+      "occurrences": [
+        {
+          "id": "legacy.cafe_tea.000",
+          "target": "categories/cafe_tea.json",
+          "alias": "kahwa",
+          "derja": {
+            "arabic": "قهوة",
+            "latin": null
+          },
+          "ar": "قهوة",
+          "fr": "café",
+          "source": {
+            "file": "backend/data/category_glossaries/cafe_tea.json",
+            "entry_index": 0
+          }
+        },
+        {
+          "id": "legacy.translation_glossary.008",
+          "target": "categories/grocery_food.json",
+          "alias": "kahwa",
+          "derja": {
+            "arabic": "قهوة",
+            "latin": null
+          },
+          "ar": "قهوة",
+          "fr": "café",
+          "source": {
+            "file": "backend/data/translation_glossary.json",
+            "entry_index": 8
+          }
+        }
+      ],
+      "distinct_translation_sets": 1
+    },
+    {
+      "normalized_alias": "kbir",
+      "occurrences": [
+        {
+          "id": "legacy.translation_glossary.074",
+          "target": "common.json",
+          "alias": "kbir",
+          "derja": {
+            "arabic": "كبير",
+            "latin": null
+          },
+          "ar": "كبير",
+          "fr": "grand",
+          "source": {
+            "file": "backend/data/translation_glossary.json",
+            "entry_index": 74
+          }
+        },
+        {
+          "id": "legacy.clothes_glossary.024",
+          "target": "common.json",
+          "alias": "kbir",
+          "derja": {
+            "arabic": "كبير",
+            "latin": null
+          },
+          "ar": "كبير",
+          "fr": "grand",
+          "source": {
+            "file": "backend/data/clothes_glossary.json",
+            "entry_index": 24
+          }
+        }
+      ],
+      "distinct_translation_sets": 1
+    },
+    {
+      "normalized_alias": "kbira",
+      "occurrences": [
+        {
+          "id": "legacy.translation_glossary.074",
+          "target": "common.json",
+          "alias": "kbira",
+          "derja": {
+            "arabic": "كبير",
+            "latin": null
+          },
+          "ar": "كبير",
+          "fr": "grand",
+          "source": {
+            "file": "backend/data/translation_glossary.json",
+            "entry_index": 74
+          }
+        },
+        {
+          "id": "legacy.clothes_glossary.024",
+          "target": "common.json",
+          "alias": "kbira",
+          "derja": {
+            "arabic": "كبير",
+            "latin": null
+          },
+          "ar": "كبير",
+          "fr": "grand",
+          "source": {
+            "file": "backend/data/clothes_glossary.json",
+            "entry_index": 24
+          }
+        }
+      ],
+      "distinct_translation_sets": 1
+    },
+    {
+      "normalized_alias": "khobz",
+      "occurrences": [
+        {
+          "id": "legacy.bakery_pastry.000",
+          "target": "categories/bakery_pastry.json",
+          "alias": "khobz",
+          "derja": {
+            "arabic": "خبز",
+            "latin": null
+          },
+          "ar": "خبز",
+          "fr": "pain",
+          "source": {
+            "file": "backend/data/category_glossaries/bakery_pastry.json",
+            "entry_index": 0
+          }
+        },
+        {
+          "id": "legacy.translation_glossary.007",
+          "target": "categories/grocery_food.json",
+          "alias": "khobz",
+          "derja": {
+            "arabic": "خبز",
+            "latin": null
+          },
+          "ar": "خبز",
+          "fr": "pain",
+          "source": {
+            "file": "backend/data/translation_glossary.json",
+            "entry_index": 7
+          }
+        }
+      ],
+      "distinct_translation_sets": 1
+    },
+    {
+      "normalized_alias": "kosksi",
+      "occurrences": [
+        {
+          "id": "legacy.translation_glossary.026",
+          "target": "categories/restauration.json",
+          "alias": "kosksi",
+          "derja": {
+            "arabic": "كسكسي",
+            "latin": null
+          },
+          "ar": "كسكسي",
+          "fr": "couscous",
+          "source": {
+            "file": "backend/data/translation_glossary.json",
+            "entry_index": 26
+          }
+        },
+        {
+          "id": "legacy.restauration.004",
+          "target": "categories/restauration.json",
+          "alias": "kosksi",
+          "derja": {
+            "arabic": "كسكسي",
+            "latin": null
+          },
+          "ar": "كسكسي",
+          "fr": "couscous",
+          "source": {
+            "file": "backend/data/category_glossaries/restauration.json",
+            "entry_index": 4
+          }
+        }
+      ],
+      "distinct_translation_sets": 1
+    },
+    {
+      "normalized_alias": "lablabi",
+      "occurrences": [
+        {
+          "id": "legacy.translation_glossary.005",
+          "target": "categories/restauration.json",
+          "alias": "lablabi",
+          "derja": {
+            "arabic": "لبلابي",
+            "latin": null
+          },
+          "ar": "لبلابي",
+          "fr": "lablebi",
+          "source": {
+            "file": "backend/data/translation_glossary.json",
+            "entry_index": 5
+          }
+        },
+        {
+          "id": "legacy.restauration.003",
+          "target": "categories/restauration.json",
+          "alias": "lablabi",
+          "derja": {
+            "arabic": "لبلابي",
+            "latin": null
+          },
+          "ar": "لبلابي",
+          "fr": "lablebi",
+          "source": {
+            "file": "backend/data/category_glossaries/restauration.json",
+            "entry_index": 3
+          }
+        }
+      ],
+      "distinct_translation_sets": 1
+    },
+    {
+      "normalized_alias": "lablebi",
+      "occurrences": [
+        {
+          "id": "legacy.translation_glossary.005",
+          "target": "categories/restauration.json",
+          "alias": "lablebi",
+          "derja": {
+            "arabic": "لبلابي",
+            "latin": null
+          },
+          "ar": "لبلابي",
+          "fr": "lablebi",
+          "source": {
+            "file": "backend/data/translation_glossary.json",
+            "entry_index": 5
+          }
+        },
+        {
+          "id": "legacy.restauration.003",
+          "target": "categories/restauration.json",
+          "alias": "lablebi",
+          "derja": {
+            "arabic": "لبلابي",
+            "latin": null
+          },
+          "ar": "لبلابي",
+          "fr": "lablebi",
+          "source": {
+            "file": "backend/data/category_glossaries/restauration.json",
+            "entry_index": 3
+          }
+        }
+      ],
+      "distinct_translation_sets": 1
+    },
+    {
+      "normalized_alias": "large",
+      "occurrences": [
+        {
+          "id": "legacy.translation_glossary.074",
+          "target": "common.json",
+          "alias": "large",
+          "derja": {
+            "arabic": "كبير",
+            "latin": null
+          },
+          "ar": "كبير",
+          "fr": "grand",
+          "source": {
+            "file": "backend/data/translation_glossary.json",
+            "entry_index": 74
+          }
+        },
+        {
+          "id": "legacy.clothes_glossary.024",
+          "target": "common.json",
+          "alias": "large",
+          "derja": {
+            "arabic": "كبير",
+            "latin": null
+          },
+          "ar": "كبير",
+          "fr": "grand",
+          "source": {
+            "file": "backend/data/clothes_glossary.json",
+            "entry_index": 24
+          }
+        },
+        {
+          "id": "legacy.other.004",
+          "target": "categories/other.json",
+          "alias": "large",
+          "derja": {
+            "arabic": "كبير",
+            "latin": null
+          },
+          "ar": "كبير",
+          "fr": "grand",
+          "source": {
+            "file": "backend/data/category_glossaries/other.json",
+            "entry_index": 4
+          }
+        }
+      ],
+      "distinct_translation_sets": 1
+    },
+    {
+      "normalized_alias": "livraison",
+      "occurrences": [
+        {
+          "id": "legacy.translation_glossary.067",
+          "target": "categories/services.json",
+          "alias": "livraison",
+          "derja": {
+            "arabic": "توصيل",
+            "latin": null
+          },
+          "ar": "توصيل",
+          "fr": "livraison",
+          "source": {
+            "file": "backend/data/translation_glossary.json",
+            "entry_index": 67
+          }
+        },
+        {
+          "id": "legacy.services.000",
+          "target": "categories/services.json",
+          "alias": "livraison",
+          "derja": {
+            "arabic": "توصيل",
+            "latin": null
+          },
+          "ar": "توصيل",
+          "fr": "livraison",
+          "source": {
+            "file": "backend/data/category_glossaries/services.json",
+            "entry_index": 0
+          }
+        }
+      ],
+      "distinct_translation_sets": 1
+    },
+    {
+      "normalized_alias": "mille feuille",
+      "occurrences": [
+        {
+          "id": "legacy.bakery_pastry.005",
+          "target": "categories/bakery_pastry.json",
+          "alias": "mille-feuille",
+          "derja": {
+            "arabic": "ميل فوي",
+            "latin": null
+          },
+          "ar": "ميل فوي",
+          "fr": "mille-feuille",
+          "source": {
+            "file": "backend/data/category_glossaries/bakery_pastry.json",
+            "entry_index": 5
+          }
+        },
+        {
+          "id": "legacy.bakery_pastry.005",
+          "target": "categories/bakery_pastry.json",
+          "alias": "mille feuille",
+          "derja": {
+            "arabic": "ميل فوي",
+            "latin": null
+          },
+          "ar": "ميل فوي",
+          "fr": "mille-feuille",
+          "source": {
+            "file": "backend/data/category_glossaries/bakery_pastry.json",
+            "entry_index": 5
+          }
+        }
+      ],
+      "distinct_translation_sets": 1
+    },
+    {
+      "normalized_alias": "mini robe",
+      "occurrences": [
+        {
+          "id": "clothing.mini_robe_context",
+          "target": "categories/mode_accessories.json",
+          "alias": "mini robe",
+          "derja": {
+            "arabic": null,
+            "latin": null
+          },
+          "ar": null,
+          "fr": null,
+          "source": {
+            "user_requirement": true
+          }
+        },
+        {
+          "id": "clothing.mini_robe_context",
+          "target": "categories/mode_accessories.json",
+          "alias": "mini-robe",
+          "derja": {
+            "arabic": null,
+            "latin": null
+          },
+          "ar": null,
+          "fr": null,
+          "source": {
+            "user_requirement": true
+          }
+        }
+      ],
+      "distinct_translation_sets": 1
+    },
+    {
+      "normalized_alias": "new",
+      "occurrences": [
+        {
+          "id": "legacy.translation_glossary.070",
+          "target": "common.json",
+          "alias": "new",
+          "derja": {
+            "arabic": "جديد",
+            "latin": null
+          },
+          "ar": "جديد",
+          "fr": "nouveau",
+          "source": {
+            "file": "backend/data/translation_glossary.json",
+            "entry_index": 70
+          }
+        },
+        {
+          "id": "legacy.other.000",
+          "target": "categories/other.json",
+          "alias": "new",
+          "derja": {
+            "arabic": "جديد",
+            "latin": null
+          },
+          "ar": "جديد",
+          "fr": "nouveau",
+          "source": {
+            "file": "backend/data/category_glossaries/other.json",
+            "entry_index": 0
+          }
+        }
+      ],
+      "distinct_translation_sets": 1
+    },
+    {
+      "normalized_alias": "nouveau",
+      "occurrences": [
+        {
+          "id": "legacy.translation_glossary.070",
+          "target": "common.json",
+          "alias": "nouveau",
+          "derja": {
+            "arabic": "جديد",
+            "latin": null
+          },
+          "ar": "جديد",
+          "fr": "nouveau",
+          "source": {
+            "file": "backend/data/translation_glossary.json",
+            "entry_index": 70
+          }
+        },
+        {
+          "id": "legacy.other.000",
+          "target": "categories/other.json",
+          "alias": "nouveau",
+          "derja": {
+            "arabic": "جديد",
+            "latin": null
+          },
+          "ar": "جديد",
+          "fr": "nouveau",
+          "source": {
+            "file": "backend/data/category_glossaries/other.json",
+            "entry_index": 0
+          }
+        }
+      ],
+      "distinct_translation_sets": 1
+    },
+    {
+      "normalized_alias": "nouvelle",
+      "occurrences": [
+        {
+          "id": "legacy.translation_glossary.070",
+          "target": "common.json",
+          "alias": "nouvelle",
+          "derja": {
+            "arabic": "جديد",
+            "latin": null
+          },
+          "ar": "جديد",
+          "fr": "nouveau",
+          "source": {
+            "file": "backend/data/translation_glossary.json",
+            "entry_index": 70
+          }
+        },
+        {
+          "id": "legacy.other.000",
+          "target": "categories/other.json",
+          "alias": "nouvelle",
+          "derja": {
+            "arabic": "جديد",
+            "latin": null
+          },
+          "ar": "جديد",
+          "fr": "nouveau",
+          "source": {
+            "file": "backend/data/category_glossaries/other.json",
+            "entry_index": 0
+          }
+        }
+      ],
+      "distinct_translation_sets": 1
+    },
+    {
+      "normalized_alias": "oeufs",
+      "occurrences": [
+        {
+          "id": "legacy.translation_glossary.014",
+          "target": "categories/grocery_food.json",
+          "alias": "oeufs",
+          "derja": {
+            "arabic": "عظم",
+            "latin": null
+          },
+          "ar": "بيض",
+          "fr": "œufs",
+          "source": {
+            "file": "backend/data/translation_glossary.json",
+            "entry_index": 14
+          }
+        },
+        {
+          "id": "legacy.grocery_food.007",
+          "target": "categories/grocery_food.json",
+          "alias": "oeufs",
+          "derja": {
+            "arabic": "عظم",
+            "latin": null
+          },
+          "ar": "بيض",
+          "fr": "œufs",
+          "source": {
+            "file": "backend/data/category_glossaries/grocery_food.json",
+            "entry_index": 7
+          }
+        }
+      ],
+      "distinct_translation_sets": 1
+    },
+    {
+      "normalized_alias": "pain",
+      "occurrences": [
+        {
+          "id": "legacy.bakery_pastry.000",
+          "target": "categories/bakery_pastry.json",
+          "alias": "pain",
+          "derja": {
+            "arabic": "خبز",
+            "latin": null
+          },
+          "ar": "خبز",
+          "fr": "pain",
+          "source": {
+            "file": "backend/data/category_glossaries/bakery_pastry.json",
+            "entry_index": 0
+          }
+        },
+        {
+          "id": "legacy.translation_glossary.007",
+          "target": "categories/grocery_food.json",
+          "alias": "pain",
+          "derja": {
+            "arabic": "خبز",
+            "latin": null
+          },
+          "ar": "خبز",
+          "fr": "pain",
+          "source": {
+            "file": "backend/data/translation_glossary.json",
+            "entry_index": 7
+          }
+        }
+      ],
+      "distinct_translation_sets": 1
+    },
+    {
+      "normalized_alias": "pantalon",
+      "occurrences": [
+        {
+          "id": "legacy.clothes_glossary.003",
+          "target": "categories/mode_accessories.json",
+          "alias": "pantalon",
+          "derja": {
+            "arabic": "سروال",
+            "latin": null
+          },
+          "ar": "سروال",
+          "fr": "pantalon",
+          "source": {
+            "file": "backend/data/clothes_glossary.json",
+            "entry_index": 3
+          }
+        },
+        {
+          "id": "legacy.fashion_glossary.008",
+          "target": "categories/mode_accessories.json",
+          "alias": "pantalon",
+          "derja": {
+            "arabic": "سروال",
+            "latin": null
+          },
+          "ar": "سروال",
+          "fr": "pantalon",
+          "source": {
+            "file": "frontend/data/fashion_glossary.json",
+            "entry_index": 8
+          }
+        },
+        {
+          "id": "legacy.mode_accessories.008",
+          "target": "categories/mode_accessories.json",
+          "alias": "pantalon",
+          "derja": {
+            "arabic": "سروال",
+            "latin": null
+          },
+          "ar": "سروال",
+          "fr": "pantalon",
+          "source": {
+            "file": "backend/data/category_glossaries/mode_accessories.json",
+            "entry_index": 8
+          }
+        }
+      ],
+      "distinct_translation_sets": 1
+    },
+    {
+      "normalized_alias": "pants",
+      "occurrences": [
+        {
+          "id": "legacy.clothes_glossary.003",
+          "target": "categories/mode_accessories.json",
+          "alias": "pants",
+          "derja": {
+            "arabic": "سروال",
+            "latin": null
+          },
+          "ar": "سروال",
+          "fr": "pantalon",
+          "source": {
+            "file": "backend/data/clothes_glossary.json",
+            "entry_index": 3
+          }
+        },
+        {
+          "id": "legacy.fashion_glossary.008",
+          "target": "categories/mode_accessories.json",
+          "alias": "pants",
+          "derja": {
+            "arabic": "سروال",
+            "latin": null
+          },
+          "ar": "سروال",
+          "fr": "pantalon",
+          "source": {
+            "file": "frontend/data/fashion_glossary.json",
+            "entry_index": 8
+          }
+        },
+        {
+          "id": "legacy.mode_accessories.008",
+          "target": "categories/mode_accessories.json",
+          "alias": "pants",
+          "derja": {
+            "arabic": "سروال",
+            "latin": null
+          },
+          "ar": "سروال",
+          "fr": "pantalon",
+          "source": {
+            "file": "backend/data/category_glossaries/mode_accessories.json",
+            "entry_index": 8
+          }
+        }
+      ],
+      "distinct_translation_sets": 1
+    },
+    {
+      "normalized_alias": "petit",
+      "occurrences": [
+        {
+          "id": "legacy.translation_glossary.075",
+          "target": "common.json",
+          "alias": "petit",
+          "derja": {
+            "arabic": "صغير",
+            "latin": null
+          },
+          "ar": "صغير",
+          "fr": "petit",
+          "source": {
+            "file": "backend/data/translation_glossary.json",
+            "entry_index": 75
+          }
+        },
+        {
+          "id": "legacy.clothes_glossary.025",
+          "target": "common.json",
+          "alias": "petit",
+          "derja": {
+            "arabic": "صغير",
+            "latin": null
+          },
+          "ar": "صغير",
+          "fr": "petit",
+          "source": {
+            "file": "backend/data/clothes_glossary.json",
+            "entry_index": 25
+          }
+        },
+        {
+          "id": "legacy.other.005",
+          "target": "categories/other.json",
+          "alias": "petit",
+          "derja": {
+            "arabic": "صغير",
+            "latin": null
+          },
+          "ar": "صغير",
+          "fr": "petit",
+          "source": {
+            "file": "backend/data/category_glossaries/other.json",
+            "entry_index": 5
+          }
+        }
+      ],
+      "distinct_translation_sets": 1
+    },
+    {
+      "normalized_alias": "pharmacie",
+      "occurrences": [
+        {
+          "id": "legacy.business_categories.012",
+          "target": "categories/pharmacy.json",
+          "alias": "pharmacie",
+          "derja": {
+            "arabic": null,
+            "latin": "pharmacie"
+          },
+          "ar": "صيدلية",
+          "fr": "pharmacie",
+          "source": {
+            "file": "backend/data/business_categories.json",
+            "entry_index": 12
+          }
+        },
+        {
+          "id": "legacy.business_categories.012",
+          "target": "categories/pharmacy.json",
+          "alias": "pharmacie",
+          "derja": {
+            "arabic": null,
+            "latin": "pharmacie"
+          },
+          "ar": "صيدلية",
+          "fr": "pharmacie",
+          "source": {
+            "file": "backend/data/business_categories.json",
+            "entry_index": 12
+          }
+        }
+      ],
+      "distinct_translation_sets": 1
+    },
+    {
+      "normalized_alias": "pizza",
+      "occurrences": [
+        {
+          "id": "legacy.translation_glossary.035",
+          "target": "categories/restauration.json",
+          "alias": "pizza",
+          "derja": {
+            "arabic": "بيتزا",
+            "latin": null
+          },
+          "ar": "بيتزا",
+          "fr": "pizza",
+          "source": {
+            "file": "backend/data/translation_glossary.json",
+            "entry_index": 35
+          }
+        },
+        {
+          "id": "legacy.restauration.000",
+          "target": "categories/restauration.json",
+          "alias": "pizza",
+          "derja": {
+            "arabic": "بيتزا",
+            "latin": null
+          },
+          "ar": "بيتزا",
+          "fr": "pizza",
+          "source": {
+            "file": "backend/data/category_glossaries/restauration.json",
+            "entry_index": 0
+          }
+        }
+      ],
+      "distinct_translation_sets": 1
+    },
+    {
+      "normalized_alias": "pomme de terre",
+      "occurrences": [
+        {
+          "id": "legacy.translation_glossary.013",
+          "target": "categories/grocery_food.json",
+          "alias": "pomme de terre",
+          "derja": {
+            "arabic": "بطاطا",
+            "latin": null
+          },
+          "ar": "بطاطا",
+          "fr": "pomme de terre",
+          "source": {
+            "file": "backend/data/translation_glossary.json",
+            "entry_index": 13
+          }
+        },
+        {
+          "id": "legacy.grocery_food.006",
+          "target": "categories/grocery_food.json",
+          "alias": "pomme de terre",
+          "derja": {
+            "arabic": "بطاطا",
+            "latin": null
+          },
+          "ar": "بطاطا",
+          "fr": "pomme de terre",
+          "source": {
+            "file": "backend/data/category_glossaries/grocery_food.json",
+            "entry_index": 6
+          }
+        }
+      ],
+      "distinct_translation_sets": 1
+    },
+    {
+      "normalized_alias": "potato",
+      "occurrences": [
+        {
+          "id": "legacy.translation_glossary.013",
+          "target": "categories/grocery_food.json",
+          "alias": "potato",
+          "derja": {
+            "arabic": "بطاطا",
+            "latin": null
+          },
+          "ar": "بطاطا",
+          "fr": "pomme de terre",
+          "source": {
+            "file": "backend/data/translation_glossary.json",
+            "entry_index": 13
+          }
+        },
+        {
+          "id": "legacy.grocery_food.006",
+          "target": "categories/grocery_food.json",
+          "alias": "potato",
+          "derja": {
+            "arabic": "بطاطا",
+            "latin": null
+          },
+          "ar": "بطاطا",
+          "fr": "pomme de terre",
+          "source": {
+            "file": "backend/data/category_glossaries/grocery_food.json",
+            "entry_index": 6
+          }
+        }
+      ],
+      "distinct_translation_sets": 1
+    },
+    {
+      "normalized_alias": "poulet",
+      "occurrences": [
+        {
+          "id": "legacy.restauration.002",
+          "target": "categories/restauration.json",
+          "alias": "poulet",
+          "derja": {
+            "arabic": "دجاج",
+            "latin": null
+          },
+          "ar": "دجاج",
+          "fr": "poulet",
+          "source": {
+            "file": "backend/data/category_glossaries/restauration.json",
+            "entry_index": 2
+          }
+        },
+        {
+          "id": "legacy.translation_glossary.016",
+          "target": "categories/grocery_food.json",
+          "alias": "poulet",
+          "derja": {
+            "arabic": "دجاج",
+            "latin": null
+          },
+          "ar": "دجاج",
+          "fr": "poulet",
+          "source": {
+            "file": "backend/data/translation_glossary.json",
+            "entry_index": 16
+          }
+        }
+      ],
+      "distinct_translation_sets": 1
+    },
+    {
+      "normalized_alias": "price",
+      "occurrences": [
+        {
+          "id": "legacy.translation_glossary.063",
+          "target": "common.json",
+          "alias": "price",
+          "derja": {
+            "arabic": "سوم",
+            "latin": null
+          },
+          "ar": "سعر",
+          "fr": "prix",
+          "source": {
+            "file": "backend/data/translation_glossary.json",
+            "entry_index": 63
+          }
+        },
+        {
+          "id": "legacy.other.002",
+          "target": "categories/other.json",
+          "alias": "price",
+          "derja": {
+            "arabic": "سوم",
+            "latin": null
+          },
+          "ar": "سعر",
+          "fr": "prix",
+          "source": {
+            "file": "backend/data/category_glossaries/other.json",
+            "entry_index": 2
+          }
+        }
+      ],
+      "distinct_translation_sets": 1
+    },
+    {
+      "normalized_alias": "prix",
+      "occurrences": [
+        {
+          "id": "legacy.translation_glossary.063",
+          "target": "common.json",
+          "alias": "prix",
+          "derja": {
+            "arabic": "سوم",
+            "latin": null
+          },
+          "ar": "سعر",
+          "fr": "prix",
+          "source": {
+            "file": "backend/data/translation_glossary.json",
+            "entry_index": 63
+          }
+        },
+        {
+          "id": "legacy.other.002",
+          "target": "categories/other.json",
+          "alias": "prix",
+          "derja": {
+            "arabic": "سوم",
+            "latin": null
+          },
+          "ar": "سعر",
+          "fr": "prix",
+          "source": {
+            "file": "backend/data/category_glossaries/other.json",
+            "entry_index": 2
+          }
+        }
+      ],
+      "distinct_translation_sets": 1
+    },
+    {
+      "normalized_alias": "robe",
+      "occurrences": [
+        {
+          "id": "legacy.clothes_glossary.005",
+          "target": "categories/mode_accessories.json",
+          "alias": "robe",
+          "derja": {
+            "arabic": "فستان",
+            "latin": null
+          },
+          "ar": "فستان",
+          "fr": "robe",
+          "source": {
+            "file": "backend/data/clothes_glossary.json",
+            "entry_index": 5
+          }
+        },
+        {
+          "id": "legacy.fashion_glossary.010",
+          "target": "categories/mode_accessories.json",
+          "alias": "robe",
+          "derja": {
+            "arabic": "فستان",
+            "latin": null
+          },
+          "ar": "فستان",
+          "fr": "robe",
+          "source": {
+            "file": "frontend/data/fashion_glossary.json",
+            "entry_index": 10
+          }
+        },
+        {
+          "id": "legacy.mode_accessories.010",
+          "target": "categories/mode_accessories.json",
+          "alias": "robe",
+          "derja": {
+            "arabic": "فستان",
+            "latin": null
+          },
+          "ar": "فستان",
+          "fr": "robe",
+          "source": {
+            "file": "backend/data/category_glossaries/mode_accessories.json",
+            "entry_index": 10
+          }
+        }
+      ],
+      "distinct_translation_sets": 1
+    },
+    {
+      "normalized_alias": "sac",
+      "occurrences": [
+        {
+          "id": "legacy.clothes_glossary.019",
+          "target": "categories/mode_accessories.json",
+          "alias": "sac",
+          "derja": {
+            "arabic": "ساك",
+            "latin": null
+          },
+          "ar": "حقيبة",
+          "fr": "sac",
+          "source": {
+            "file": "backend/data/clothes_glossary.json",
+            "entry_index": 19
+          }
+        },
+        {
+          "id": "legacy.fashion_glossary.013",
+          "target": "categories/mode_accessories.json",
+          "alias": "sac",
+          "derja": {
+            "arabic": "ساك",
+            "latin": null
+          },
+          "ar": "حقيبة",
+          "fr": "sac",
+          "source": {
+            "file": "frontend/data/fashion_glossary.json",
+            "entry_index": 13
+          }
+        },
+        {
+          "id": "legacy.mode_accessories.013",
+          "target": "categories/mode_accessories.json",
+          "alias": "sac",
+          "derja": {
+            "arabic": "ساك",
+            "latin": null
+          },
+          "ar": "حقيبة",
+          "fr": "sac",
+          "source": {
+            "file": "backend/data/category_glossaries/mode_accessories.json",
+            "entry_index": 13
+          }
+        }
+      ],
+      "distinct_translation_sets": 1
+    },
+    {
+      "normalized_alias": "salad",
+      "occurrences": [
+        {
+          "id": "legacy.translation_glossary.028",
+          "target": "categories/restauration.json",
+          "alias": "salad",
+          "derja": {
+            "arabic": "سلطة",
+            "latin": null
+          },
+          "ar": "سلطة",
+          "fr": "salade",
+          "source": {
+            "file": "backend/data/translation_glossary.json",
+            "entry_index": 28
+          }
+        },
+        {
+          "id": "legacy.restauration.006",
+          "target": "categories/restauration.json",
+          "alias": "salad",
+          "derja": {
+            "arabic": "سلطة",
+            "latin": null
+          },
+          "ar": "سلطة",
+          "fr": "salade",
+          "source": {
+            "file": "backend/data/category_glossaries/restauration.json",
+            "entry_index": 6
+          }
+        }
+      ],
+      "distinct_translation_sets": 1
+    },
+    {
+      "normalized_alias": "salade",
+      "occurrences": [
+        {
+          "id": "legacy.translation_glossary.028",
+          "target": "categories/restauration.json",
+          "alias": "salade",
+          "derja": {
+            "arabic": "سلطة",
+            "latin": null
+          },
+          "ar": "سلطة",
+          "fr": "salade",
+          "source": {
+            "file": "backend/data/translation_glossary.json",
+            "entry_index": 28
+          }
+        },
+        {
+          "id": "legacy.restauration.006",
+          "target": "categories/restauration.json",
+          "alias": "salade",
+          "derja": {
+            "arabic": "سلطة",
+            "latin": null
+          },
+          "ar": "سلطة",
+          "fr": "salade",
+          "source": {
+            "file": "backend/data/category_glossaries/restauration.json",
+            "entry_index": 6
+          }
+        }
+      ],
+      "distinct_translation_sets": 1
+    },
+    {
+      "normalized_alias": "sarwel",
+      "occurrences": [
+        {
+          "id": "legacy.clothes_glossary.003",
+          "target": "categories/mode_accessories.json",
+          "alias": "sarwel",
+          "derja": {
+            "arabic": "سروال",
+            "latin": null
+          },
+          "ar": "سروال",
+          "fr": "pantalon",
+          "source": {
+            "file": "backend/data/clothes_glossary.json",
+            "entry_index": 3
+          }
+        },
+        {
+          "id": "legacy.fashion_glossary.008",
+          "target": "categories/mode_accessories.json",
+          "alias": "sarwel",
+          "derja": {
+            "arabic": "سروال",
+            "latin": null
+          },
+          "ar": "سروال",
+          "fr": "pantalon",
+          "source": {
+            "file": "frontend/data/fashion_glossary.json",
+            "entry_index": 8
+          }
+        },
+        {
+          "id": "legacy.mode_accessories.008",
+          "target": "categories/mode_accessories.json",
+          "alias": "sarwel",
+          "derja": {
+            "arabic": "سروال",
+            "latin": null
+          },
+          "ar": "سروال",
+          "fr": "pantalon",
+          "source": {
+            "file": "backend/data/category_glossaries/mode_accessories.json",
+            "entry_index": 8
+          }
+        }
+      ],
+      "distinct_translation_sets": 1
+    },
+    {
+      "normalized_alias": "sghir",
+      "occurrences": [
+        {
+          "id": "legacy.translation_glossary.075",
+          "target": "common.json",
+          "alias": "sghir",
+          "derja": {
+            "arabic": "صغير",
+            "latin": null
+          },
+          "ar": "صغير",
+          "fr": "petit",
+          "source": {
+            "file": "backend/data/translation_glossary.json",
+            "entry_index": 75
+          }
+        },
+        {
+          "id": "legacy.clothes_glossary.025",
+          "target": "common.json",
+          "alias": "sghir",
+          "derja": {
+            "arabic": "صغير",
+            "latin": null
+          },
+          "ar": "صغير",
+          "fr": "petit",
+          "source": {
+            "file": "backend/data/clothes_glossary.json",
+            "entry_index": 25
+          }
+        }
+      ],
+      "distinct_translation_sets": 1
+    },
+    {
+      "normalized_alias": "sghira",
+      "occurrences": [
+        {
+          "id": "legacy.translation_glossary.075",
+          "target": "common.json",
+          "alias": "sghira",
+          "derja": {
+            "arabic": "صغير",
+            "latin": null
+          },
+          "ar": "صغير",
+          "fr": "petit",
+          "source": {
+            "file": "backend/data/translation_glossary.json",
+            "entry_index": 75
+          }
+        },
+        {
+          "id": "legacy.clothes_glossary.025",
+          "target": "common.json",
+          "alias": "sghira",
+          "derja": {
+            "arabic": "صغير",
+            "latin": null
+          },
+          "ar": "صغير",
+          "fr": "petit",
+          "source": {
+            "file": "backend/data/clothes_glossary.json",
+            "entry_index": 25
+          }
+        }
+      ],
+      "distinct_translation_sets": 1
+    },
+    {
+      "normalized_alias": "shoes",
+      "occurrences": [
+        {
+          "id": "legacy.clothes_glossary.012",
+          "target": "categories/shoes.json",
+          "alias": "shoes",
+          "derja": {
+            "arabic": "سباط",
+            "latin": null
+          },
+          "ar": "أحذية",
+          "fr": "chaussures",
+          "source": {
+            "file": "backend/data/clothes_glossary.json",
+            "entry_index": 12
+          }
+        },
+        {
+          "id": "legacy.fashion_glossary.012",
+          "target": "categories/shoes.json",
+          "alias": "shoes",
+          "derja": {
+            "arabic": "سباط",
+            "latin": null
+          },
+          "ar": "أحذية",
+          "fr": "chaussures",
+          "source": {
+            "file": "frontend/data/fashion_glossary.json",
+            "entry_index": 12
+          }
+        },
+        {
+          "id": "legacy.mode_accessories.012",
+          "target": "categories/shoes.json",
+          "alias": "shoes",
+          "derja": {
+            "arabic": "سباط",
+            "latin": null
+          },
+          "ar": "أحذية",
+          "fr": "chaussures",
+          "source": {
+            "file": "backend/data/category_glossaries/mode_accessories.json",
+            "entry_index": 12
+          }
+        }
+      ],
+      "distinct_translation_sets": 1
+    },
+    {
+      "normalized_alias": "slata",
+      "occurrences": [
+        {
+          "id": "legacy.translation_glossary.028",
+          "target": "categories/restauration.json",
+          "alias": "slata",
+          "derja": {
+            "arabic": "سلطة",
+            "latin": null
+          },
+          "ar": "سلطة",
+          "fr": "salade",
+          "source": {
+            "file": "backend/data/translation_glossary.json",
+            "entry_index": 28
+          }
+        },
+        {
+          "id": "legacy.restauration.006",
+          "target": "categories/restauration.json",
+          "alias": "slata",
+          "derja": {
+            "arabic": "سلطة",
+            "latin": null
+          },
+          "ar": "سلطة",
+          "fr": "salade",
+          "source": {
+            "file": "backend/data/category_glossaries/restauration.json",
+            "entry_index": 6
+          }
+        }
+      ],
+      "distinct_translation_sets": 1
+    },
+    {
+      "normalized_alias": "small",
+      "occurrences": [
+        {
+          "id": "legacy.translation_glossary.075",
+          "target": "common.json",
+          "alias": "small",
+          "derja": {
+            "arabic": "صغير",
+            "latin": null
+          },
+          "ar": "صغير",
+          "fr": "petit",
+          "source": {
+            "file": "backend/data/translation_glossary.json",
+            "entry_index": 75
+          }
+        },
+        {
+          "id": "legacy.clothes_glossary.025",
+          "target": "common.json",
+          "alias": "small",
+          "derja": {
+            "arabic": "صغير",
+            "latin": null
+          },
+          "ar": "صغير",
+          "fr": "petit",
+          "source": {
+            "file": "backend/data/clothes_glossary.json",
+            "entry_index": 25
+          }
+        },
+        {
+          "id": "legacy.other.005",
+          "target": "categories/other.json",
+          "alias": "small",
+          "derja": {
+            "arabic": "صغير",
+            "latin": null
+          },
+          "ar": "صغير",
+          "fr": "petit",
+          "source": {
+            "file": "backend/data/category_glossaries/other.json",
+            "entry_index": 5
+          }
+        }
+      ],
+      "distinct_translation_sets": 1
+    },
+    {
+      "normalized_alias": "sokkar",
+      "occurrences": [
+        {
+          "id": "legacy.translation_glossary.019",
+          "target": "categories/grocery_food.json",
+          "alias": "sokkar",
+          "derja": {
+            "arabic": "سكر",
+            "latin": null
+          },
+          "ar": "سكر",
+          "fr": "sucre",
+          "source": {
+            "file": "backend/data/translation_glossary.json",
+            "entry_index": 19
+          }
+        },
+        {
+          "id": "legacy.grocery_food.003",
+          "target": "categories/grocery_food.json",
+          "alias": "sokkar",
+          "derja": {
+            "arabic": "سكر",
+            "latin": null
+          },
+          "ar": "سكر",
+          "fr": "sucre",
+          "source": {
+            "file": "backend/data/category_glossaries/grocery_food.json",
+            "entry_index": 3
+          }
+        }
+      ],
+      "distinct_translation_sets": 1
+    },
+    {
+      "normalized_alias": "sucre",
+      "occurrences": [
+        {
+          "id": "legacy.translation_glossary.019",
+          "target": "categories/grocery_food.json",
+          "alias": "sucre",
+          "derja": {
+            "arabic": "سكر",
+            "latin": null
+          },
+          "ar": "سكر",
+          "fr": "sucre",
+          "source": {
+            "file": "backend/data/translation_glossary.json",
+            "entry_index": 19
+          }
+        },
+        {
+          "id": "legacy.grocery_food.003",
+          "target": "categories/grocery_food.json",
+          "alias": "sucre",
+          "derja": {
+            "arabic": "سكر",
+            "latin": null
+          },
+          "ar": "سكر",
+          "fr": "sucre",
+          "source": {
+            "file": "backend/data/category_glossaries/grocery_food.json",
+            "entry_index": 3
+          }
+        }
+      ],
+      "distinct_translation_sets": 1
+    },
+    {
+      "normalized_alias": "sugar",
+      "occurrences": [
+        {
+          "id": "legacy.translation_glossary.019",
+          "target": "categories/grocery_food.json",
+          "alias": "sugar",
+          "derja": {
+            "arabic": "سكر",
+            "latin": null
+          },
+          "ar": "سكر",
+          "fr": "sucre",
+          "source": {
+            "file": "backend/data/translation_glossary.json",
+            "entry_index": 19
+          }
+        },
+        {
+          "id": "legacy.grocery_food.003",
+          "target": "categories/grocery_food.json",
+          "alias": "sugar",
+          "derja": {
+            "arabic": "سكر",
+            "latin": null
+          },
+          "ar": "سكر",
+          "fr": "sucre",
+          "source": {
+            "file": "backend/data/category_glossaries/grocery_food.json",
+            "entry_index": 3
+          }
+        }
+      ],
+      "distinct_translation_sets": 1
+    },
+    {
+      "normalized_alias": "t shirt",
+      "occurrences": [
+        {
+          "id": "legacy.clothes_glossary.001",
+          "target": "categories/mode_accessories.json",
+          "alias": "t-shirt",
+          "derja": {
+            "arabic": "تي شيرت",
+            "latin": null
+          },
+          "ar": "قميص",
+          "fr": "t-shirt",
+          "source": {
+            "file": "backend/data/clothes_glossary.json",
+            "entry_index": 1
+          }
+        },
+        {
+          "id": "legacy.clothes_glossary.001",
+          "target": "categories/mode_accessories.json",
+          "alias": "t-shirt",
+          "derja": {
+            "arabic": "تي شيرت",
+            "latin": null
+          },
+          "ar": "قميص",
+          "fr": "t-shirt",
+          "source": {
+            "file": "backend/data/clothes_glossary.json",
+            "entry_index": 1
+          }
+        },
+        {
+          "id": "legacy.fashion_glossary.007",
+          "target": "categories/mode_accessories.json",
+          "alias": "t-shirt",
+          "derja": {
+            "arabic": "تي شيرت",
+            "latin": null
+          },
+          "ar": "قميص",
+          "fr": "t-shirt",
+          "source": {
+            "file": "frontend/data/fashion_glossary.json",
+            "entry_index": 7
+          }
+        },
+        {
+          "id": "legacy.mode_accessories.007",
+          "target": "categories/mode_accessories.json",
+          "alias": "t-shirt",
+          "derja": {
+            "arabic": "تي شيرت",
+            "latin": null
+          },
+          "ar": "قميص",
+          "fr": "t-shirt",
+          "source": {
+            "file": "backend/data/category_glossaries/mode_accessories.json",
+            "entry_index": 7
+          }
+        }
+      ],
+      "distinct_translation_sets": 1
+    },
+    {
+      "normalized_alias": "tea",
+      "occurrences": [
+        {
+          "id": "legacy.translation_glossary.053",
+          "target": "categories/cafe_tea.json",
+          "alias": "tea",
+          "derja": {
+            "arabic": "أتاي",
+            "latin": null
+          },
+          "ar": "شاي",
+          "fr": "thé",
+          "source": {
+            "file": "backend/data/translation_glossary.json",
+            "entry_index": 53
+          }
+        },
+        {
+          "id": "legacy.cafe_tea.001",
+          "target": "categories/cafe_tea.json",
+          "alias": "tea",
+          "derja": {
+            "arabic": "أتاي",
+            "latin": null
+          },
+          "ar": "شاي",
+          "fr": "thé",
+          "source": {
+            "file": "backend/data/category_glossaries/cafe_tea.json",
+            "entry_index": 1
+          }
+        }
+      ],
+      "distinct_translation_sets": 1
+    },
+    {
+      "normalized_alias": "tee shirt",
+      "occurrences": [
+        {
+          "id": "legacy.clothes_glossary.001",
+          "target": "categories/mode_accessories.json",
+          "alias": "tee shirt",
+          "derja": {
+            "arabic": "تي شيرت",
+            "latin": null
+          },
+          "ar": "قميص",
+          "fr": "t-shirt",
+          "source": {
+            "file": "backend/data/clothes_glossary.json",
+            "entry_index": 1
+          }
+        },
+        {
+          "id": "legacy.clothes_glossary.001",
+          "target": "categories/mode_accessories.json",
+          "alias": "tee-shirt",
+          "derja": {
+            "arabic": "تي شيرت",
+            "latin": null
+          },
+          "ar": "قميص",
+          "fr": "t-shirt",
+          "source": {
+            "file": "backend/data/clothes_glossary.json",
+            "entry_index": 1
+          }
+        },
+        {
+          "id": "legacy.fashion_glossary.007",
+          "target": "categories/mode_accessories.json",
+          "alias": "tee shirt",
+          "derja": {
+            "arabic": "تي شيرت",
+            "latin": null
+          },
+          "ar": "قميص",
+          "fr": "t-shirt",
+          "source": {
+            "file": "frontend/data/fashion_glossary.json",
+            "entry_index": 7
+          }
+        },
+        {
+          "id": "legacy.mode_accessories.007",
+          "target": "categories/mode_accessories.json",
+          "alias": "tee shirt",
+          "derja": {
+            "arabic": "تي شيرت",
+            "latin": null
+          },
+          "ar": "قميص",
+          "fr": "t-shirt",
+          "source": {
+            "file": "backend/data/category_glossaries/mode_accessories.json",
+            "entry_index": 7
+          }
+        }
+      ],
+      "distinct_translation_sets": 1
+    },
+    {
+      "normalized_alias": "the",
+      "occurrences": [
+        {
+          "id": "legacy.translation_glossary.053",
+          "target": "categories/cafe_tea.json",
+          "alias": "the",
+          "derja": {
+            "arabic": "أتاي",
+            "latin": null
+          },
+          "ar": "شاي",
+          "fr": "thé",
+          "source": {
+            "file": "backend/data/translation_glossary.json",
+            "entry_index": 53
+          }
+        },
+        {
+          "id": "legacy.cafe_tea.001",
+          "target": "categories/cafe_tea.json",
+          "alias": "the",
+          "derja": {
+            "arabic": "أتاي",
+            "latin": null
+          },
+          "ar": "شاي",
+          "fr": "thé",
+          "source": {
+            "file": "backend/data/category_glossaries/cafe_tea.json",
+            "entry_index": 1
+          }
+        }
+      ],
+      "distinct_translation_sets": 1
+    },
+    {
+      "normalized_alias": "thon",
+      "occurrences": [
+        {
+          "id": "legacy.translation_glossary.018",
+          "target": "categories/restauration.json",
+          "alias": "thon",
+          "derja": {
+            "arabic": "تن",
+            "latin": null
+          },
+          "ar": "تونة",
+          "fr": "thon",
+          "source": {
+            "file": "backend/data/translation_glossary.json",
+            "entry_index": 18
+          }
+        },
+        {
+          "id": "legacy.restauration.001",
+          "target": "categories/restauration.json",
+          "alias": "thon",
+          "derja": {
+            "arabic": "تن",
+            "latin": null
+          },
+          "ar": "تونة",
+          "fr": "thon",
+          "source": {
+            "file": "backend/data/category_glossaries/restauration.json",
+            "entry_index": 1
+          }
+        }
+      ],
+      "distinct_translation_sets": 1
+    },
+    {
+      "normalized_alias": "thé",
+      "occurrences": [
+        {
+          "id": "legacy.translation_glossary.053",
+          "target": "categories/cafe_tea.json",
+          "alias": "thé",
+          "derja": {
+            "arabic": "أتاي",
+            "latin": null
+          },
+          "ar": "شاي",
+          "fr": "thé",
+          "source": {
+            "file": "backend/data/translation_glossary.json",
+            "entry_index": 53
+          }
+        },
+        {
+          "id": "legacy.cafe_tea.001",
+          "target": "categories/cafe_tea.json",
+          "alias": "thé",
+          "derja": {
+            "arabic": "أتاي",
+            "latin": null
+          },
+          "ar": "شاي",
+          "fr": "thé",
+          "source": {
+            "file": "backend/data/category_glossaries/cafe_tea.json",
+            "entry_index": 1
+          }
+        }
+      ],
+      "distinct_translation_sets": 1
+    },
+    {
+      "normalized_alias": "tomate",
+      "occurrences": [
+        {
+          "id": "legacy.translation_glossary.022",
+          "target": "categories/grocery_food.json",
+          "alias": "tomate",
+          "derja": {
+            "arabic": "طماطم",
+            "latin": null
+          },
+          "ar": "طماطم",
+          "fr": "tomate",
+          "source": {
+            "file": "backend/data/translation_glossary.json",
+            "entry_index": 22
+          }
+        },
+        {
+          "id": "legacy.grocery_food.005",
+          "target": "categories/grocery_food.json",
+          "alias": "tomate",
+          "derja": {
+            "arabic": "طماطم",
+            "latin": null
+          },
+          "ar": "طماطم",
+          "fr": "tomate",
+          "source": {
+            "file": "backend/data/category_glossaries/grocery_food.json",
+            "entry_index": 5
+          }
+        }
+      ],
+      "distinct_translation_sets": 1
+    },
+    {
+      "normalized_alias": "tomato",
+      "occurrences": [
+        {
+          "id": "legacy.translation_glossary.022",
+          "target": "categories/grocery_food.json",
+          "alias": "tomato",
+          "derja": {
+            "arabic": "طماطم",
+            "latin": null
+          },
+          "ar": "طماطم",
+          "fr": "tomate",
+          "source": {
+            "file": "backend/data/translation_glossary.json",
+            "entry_index": 22
+          }
+        },
+        {
+          "id": "legacy.grocery_food.005",
+          "target": "categories/grocery_food.json",
+          "alias": "tomato",
+          "derja": {
+            "arabic": "طماطم",
+            "latin": null
+          },
+          "ar": "طماطم",
+          "fr": "tomate",
+          "source": {
+            "file": "backend/data/category_glossaries/grocery_food.json",
+            "entry_index": 5
+          }
+        }
+      ],
+      "distinct_translation_sets": 1
+    },
+    {
+      "normalized_alias": "tuna",
+      "occurrences": [
+        {
+          "id": "legacy.translation_glossary.018",
+          "target": "categories/restauration.json",
+          "alias": "tuna",
+          "derja": {
+            "arabic": "تن",
+            "latin": null
+          },
+          "ar": "تونة",
+          "fr": "thon",
+          "source": {
+            "file": "backend/data/translation_glossary.json",
+            "entry_index": 18
+          }
+        },
+        {
+          "id": "legacy.restauration.001",
+          "target": "categories/restauration.json",
+          "alias": "tuna",
+          "derja": {
+            "arabic": "تن",
+            "latin": null
+          },
+          "ar": "تونة",
+          "fr": "thon",
+          "source": {
+            "file": "backend/data/category_glossaries/restauration.json",
+            "entry_index": 1
+          }
+        }
+      ],
+      "distinct_translation_sets": 1
+    },
+    {
+      "normalized_alias": "veste",
+      "occurrences": [
+        {
+          "id": "legacy.clothes_glossary.007",
+          "target": "categories/mode_accessories.json",
+          "alias": "veste",
+          "derja": {
+            "arabic": "جاكيت",
+            "latin": null
+          },
+          "ar": "سترة",
+          "fr": "veste",
+          "source": {
+            "file": "backend/data/clothes_glossary.json",
+            "entry_index": 7
+          }
+        },
+        {
+          "id": "legacy.fashion_glossary.011",
+          "target": "categories/mode_accessories.json",
+          "alias": "veste",
+          "derja": {
+            "arabic": "جاكيت",
+            "latin": null
+          },
+          "ar": "سترة",
+          "fr": "veste",
+          "source": {
+            "file": "frontend/data/fashion_glossary.json",
+            "entry_index": 11
+          }
+        },
+        {
+          "id": "legacy.mode_accessories.011",
+          "target": "categories/mode_accessories.json",
+          "alias": "veste",
+          "derja": {
+            "arabic": "جاكيت",
+            "latin": null
+          },
+          "ar": "سترة",
+          "fr": "veste",
+          "source": {
+            "file": "backend/data/category_glossaries/mode_accessories.json",
+            "entry_index": 11
+          }
+        }
+      ],
+      "distinct_translation_sets": 1
+    },
+    {
+      "normalized_alias": "vetement",
+      "occurrences": [
+        {
+          "id": "legacy.clothes_glossary.000",
+          "target": "categories/mode_accessories.json",
+          "alias": "vetement",
+          "derja": {
+            "arabic": "حوايج",
+            "latin": null
+          },
+          "ar": "ملابس",
+          "fr": "vêtement",
+          "source": {
+            "file": "backend/data/clothes_glossary.json",
+            "entry_index": 0
+          }
+        },
+        {
+          "id": "legacy.fashion_glossary.006",
+          "target": "categories/mode_accessories.json",
+          "alias": "vetement",
+          "derja": {
+            "arabic": "حوايج",
+            "latin": null
+          },
+          "ar": "ملابس",
+          "fr": "vêtement",
+          "source": {
+            "file": "frontend/data/fashion_glossary.json",
+            "entry_index": 6
+          }
+        },
+        {
+          "id": "legacy.mode_accessories.006",
+          "target": "categories/mode_accessories.json",
+          "alias": "vetement",
+          "derja": {
+            "arabic": "حوايج",
+            "latin": null
+          },
+          "ar": "ملابس",
+          "fr": "vêtement",
+          "source": {
+            "file": "backend/data/category_glossaries/mode_accessories.json",
+            "entry_index": 6
+          }
+        }
+      ],
+      "distinct_translation_sets": 1
+    },
+    {
+      "normalized_alias": "vêtement",
+      "occurrences": [
+        {
+          "id": "legacy.clothes_glossary.000",
+          "target": "categories/mode_accessories.json",
+          "alias": "vêtement",
+          "derja": {
+            "arabic": "حوايج",
+            "latin": null
+          },
+          "ar": "ملابس",
+          "fr": "vêtement",
+          "source": {
+            "file": "backend/data/clothes_glossary.json",
+            "entry_index": 0
+          }
+        },
+        {
+          "id": "legacy.fashion_glossary.006",
+          "target": "categories/mode_accessories.json",
+          "alias": "vêtement",
+          "derja": {
+            "arabic": "حوايج",
+            "latin": null
+          },
+          "ar": "ملابس",
+          "fr": "vêtement",
+          "source": {
+            "file": "frontend/data/fashion_glossary.json",
+            "entry_index": 6
+          }
+        },
+        {
+          "id": "legacy.mode_accessories.006",
+          "target": "categories/mode_accessories.json",
+          "alias": "vêtement",
+          "derja": {
+            "arabic": "حوايج",
+            "latin": null
+          },
+          "ar": "ملابس",
+          "fr": "vêtement",
+          "source": {
+            "file": "backend/data/category_glossaries/mode_accessories.json",
+            "entry_index": 6
+          }
+        }
+      ],
+      "distinct_translation_sets": 1
+    },
+    {
+      "normalized_alias": "water",
+      "occurrences": [
+        {
+          "id": "legacy.translation_glossary.004",
+          "target": "categories/grocery_food.json",
+          "alias": "water",
+          "derja": {
+            "arabic": "ما",
+            "latin": null
+          },
+          "ar": "ماء",
+          "fr": "eau",
+          "source": {
+            "file": "backend/data/translation_glossary.json",
+            "entry_index": 4
+          }
+        },
+        {
+          "id": "legacy.grocery_food.001",
+          "target": "categories/grocery_food.json",
+          "alias": "water",
+          "derja": {
+            "arabic": "ما",
+            "latin": null
+          },
+          "ar": "ماء",
+          "fr": "eau",
+          "source": {
+            "file": "backend/data/category_glossaries/grocery_food.json",
+            "entry_index": 1
+          }
+        }
+      ],
+      "distinct_translation_sets": 1
+    },
+    {
+      "normalized_alias": "افتتاح المحل الجديد",
+      "occurrences": [
+        {
+          "id": "legacy.fashion_glossary.000",
+          "target": "promotions.json",
+          "alias": "افتتاح المحل الجديد",
+          "derja": {
+            "arabic": "بمناسبة افتتاح الحانوت الجديد",
+            "latin": null
+          },
+          "ar": "بمناسبة افتتاح المحل الجديد",
+          "fr": "à l’occasion de l’ouverture du nouveau magasin",
+          "source": {
+            "file": "frontend/data/fashion_glossary.json",
+            "entry_index": 0
+          }
+        },
+        {
+          "id": "legacy.mode_accessories.000",
+          "target": "categories/mode_accessories.json",
+          "alias": "افتتاح المحل الجديد",
+          "derja": {
+            "arabic": "بمناسبة افتتاح الحانوت الجديد",
+            "latin": null
+          },
+          "ar": "بمناسبة افتتاح المحل الجديد",
+          "fr": "à l’occasion de l’ouverture du nouveau magasin",
+          "source": {
+            "file": "backend/data/category_glossaries/mode_accessories.json",
+            "entry_index": 0
+          }
+        }
+      ],
+      "distinct_translation_sets": 1
+    },
+    {
+      "normalized_alias": "الطلبات التي تتجاوز 100 دينار",
+      "occurrences": [
+        {
+          "id": "legacy.fashion_glossary.004",
+          "target": "promotions.json",
+          "alias": "الطلبات التي تتجاوز 100 دينار",
+          "derja": {
+            "arabic": "الطلبات اللي تفوت 100 دينار",
+            "latin": null
+          },
+          "ar": "الطلبات التي تتجاوز 100 دينار",
+          "fr": "les commandes de plus de 100 dinars",
+          "source": {
+            "file": "frontend/data/fashion_glossary.json",
+            "entry_index": 4
+          }
+        },
+        {
+          "id": "legacy.mode_accessories.004",
+          "target": "categories/mode_accessories.json",
+          "alias": "الطلبات التي تتجاوز 100 دينار",
+          "derja": {
+            "arabic": "الطلبات اللي تفوت 100 دينار",
+            "latin": null
+          },
+          "ar": "الطلبات التي تتجاوز 100 دينار",
+          "fr": "les commandes de plus de 100 dinars",
+          "source": {
+            "file": "backend/data/category_glossaries/mode_accessories.json",
+            "entry_index": 4
+          }
+        }
+      ],
+      "distinct_translation_sets": 1
+    },
+    {
+      "normalized_alias": "الطلبات اللي تفوت 100 دينار",
+      "occurrences": [
+        {
+          "id": "legacy.fashion_glossary.004",
+          "target": "promotions.json",
+          "alias": "الطلبات اللي تفوت 100 دينار",
+          "derja": {
+            "arabic": "الطلبات اللي تفوت 100 دينار",
+            "latin": null
+          },
+          "ar": "الطلبات التي تتجاوز 100 دينار",
+          "fr": "les commandes de plus de 100 dinars",
+          "source": {
+            "file": "frontend/data/fashion_glossary.json",
+            "entry_index": 4
+          }
+        },
+        {
+          "id": "legacy.mode_accessories.004",
+          "target": "categories/mode_accessories.json",
+          "alias": "الطلبات اللي تفوت 100 دينار",
+          "derja": {
+            "arabic": "الطلبات اللي تفوت 100 دينار",
+            "latin": null
+          },
+          "ar": "الطلبات التي تتجاوز 100 دينار",
+          "fr": "les commandes de plus de 100 dinars",
+          "source": {
+            "file": "backend/data/category_glossaries/mode_accessories.json",
+            "entry_index": 4
+          }
+        }
+      ],
+      "distinct_translation_sets": 1
+    },
+    {
+      "normalized_alias": "الفساتين",
+      "occurrences": [
+        {
+          "id": "legacy.fashion_glossary.002",
+          "target": "categories/mode_accessories.json",
+          "alias": "الفساتين",
+          "derja": {
+            "arabic": "فساتين",
+            "latin": null
+          },
+          "ar": "فساتين",
+          "fr": "robes",
+          "source": {
+            "file": "frontend/data/fashion_glossary.json",
+            "entry_index": 2
+          }
+        },
+        {
+          "id": "legacy.mode_accessories.002",
+          "target": "categories/mode_accessories.json",
+          "alias": "الفساتين",
+          "derja": {
+            "arabic": "فساتين",
+            "latin": null
+          },
+          "ar": "فساتين",
+          "fr": "robes",
+          "source": {
+            "file": "backend/data/category_glossaries/mode_accessories.json",
+            "entry_index": 2
+          }
+        }
+      ],
+      "distinct_translation_sets": 1
+    },
+    {
+      "normalized_alias": "الملابس النسائية",
+      "occurrences": [
+        {
+          "id": "legacy.fashion_glossary.001",
+          "target": "categories/mode_accessories.json",
+          "alias": "الملابس النسائية",
+          "derja": {
+            "arabic": "الحوايج النسائية الكل",
+            "latin": null
+          },
+          "ar": "جميع الملابس النسائية",
+          "fr": "tous les vêtements pour femmes",
+          "source": {
+            "file": "frontend/data/fashion_glossary.json",
+            "entry_index": 1
+          }
+        },
+        {
+          "id": "legacy.mode_accessories.001",
+          "target": "categories/mode_accessories.json",
+          "alias": "الملابس النسائية",
+          "derja": {
+            "arabic": "الحوايج النسائية الكل",
+            "latin": null
+          },
+          "ar": "جميع الملابس النسائية",
+          "fr": "tous les vêtements pour femmes",
+          "source": {
+            "file": "backend/data/category_glossaries/mode_accessories.json",
+            "entry_index": 1
+          }
+        }
+      ],
+      "distinct_translation_sets": 1
+    },
+    {
+      "normalized_alias": "بريك",
+      "occurrences": [
+        {
+          "id": "legacy.translation_glossary.043",
+          "target": "categories/restauration.json",
+          "alias": "بريك",
+          "derja": {
+            "arabic": "بريك",
+            "latin": null
+          },
+          "ar": "بريك",
+          "fr": "brik",
+          "source": {
+            "file": "backend/data/translation_glossary.json",
+            "entry_index": 43
+          }
+        },
+        {
+          "id": "legacy.restauration.005",
+          "target": "categories/restauration.json",
+          "alias": "بريك",
+          "derja": {
+            "arabic": "بريك",
+            "latin": null
+          },
+          "ar": "بريك",
+          "fr": "brik",
+          "source": {
+            "file": "backend/data/category_glossaries/restauration.json",
+            "entry_index": 5
+          }
+        }
+      ],
+      "distinct_translation_sets": 1
+    },
+    {
+      "normalized_alias": "بطاطا",
+      "occurrences": [
+        {
+          "id": "legacy.translation_glossary.013",
+          "target": "categories/grocery_food.json",
+          "alias": "بطاطا",
+          "derja": {
+            "arabic": "بطاطا",
+            "latin": null
+          },
+          "ar": "بطاطا",
+          "fr": "pomme de terre",
+          "source": {
+            "file": "backend/data/translation_glossary.json",
+            "entry_index": 13
+          }
+        },
+        {
+          "id": "legacy.grocery_food.006",
+          "target": "categories/grocery_food.json",
+          "alias": "بطاطا",
+          "derja": {
+            "arabic": "بطاطا",
+            "latin": null
+          },
+          "ar": "بطاطا",
+          "fr": "pomme de terre",
+          "source": {
+            "file": "backend/data/category_glossaries/grocery_food.json",
+            "entry_index": 6
+          }
+        }
+      ],
+      "distinct_translation_sets": 1
+    },
+    {
+      "normalized_alias": "بطاطا مقلية",
+      "occurrences": [
+        {
+          "id": "legacy.translation_glossary.027",
+          "target": "categories/restauration.json",
+          "alias": "بطاطا مقلية",
+          "derja": {
+            "arabic": "فريت",
+            "latin": null
+          },
+          "ar": "بطاطا مقلية",
+          "fr": "frites",
+          "source": {
+            "file": "backend/data/translation_glossary.json",
+            "entry_index": 27
+          }
+        },
+        {
+          "id": "legacy.restauration.007",
+          "target": "categories/restauration.json",
+          "alias": "بطاطا مقلية",
+          "derja": {
+            "arabic": "فريت",
+            "latin": null
+          },
+          "ar": "بطاطا مقلية",
+          "fr": "frites",
+          "source": {
+            "file": "backend/data/category_glossaries/restauration.json",
+            "entry_index": 7
+          }
+        }
+      ],
+      "distinct_translation_sets": 1
+    },
+    {
+      "normalized_alias": "بلاش",
+      "occurrences": [
+        {
+          "id": "legacy.translation_glossary.060",
+          "target": "promotions.json",
+          "alias": "بلاش",
+          "derja": {
+            "arabic": "بلاش",
+            "latin": null
+          },
+          "ar": "مجاني",
+          "fr": "gratuit",
+          "source": {
+            "file": "backend/data/translation_glossary.json",
+            "entry_index": 60
+          }
+        },
+        {
+          "id": "legacy.services.005",
+          "target": "categories/services.json",
+          "alias": "بلاش",
+          "derja": {
+            "arabic": "بلاش",
+            "latin": null
+          },
+          "ar": "مجاني",
+          "fr": "gratuit",
+          "source": {
+            "file": "backend/data/category_glossaries/services.json",
+            "entry_index": 5
+          }
+        }
+      ],
+      "distinct_translation_sets": 1
+    },
+    {
+      "normalized_alias": "بمناسبة افتتاح المحل الجديد",
+      "occurrences": [
+        {
+          "id": "legacy.fashion_glossary.000",
+          "target": "promotions.json",
+          "alias": "بمناسبة افتتاح المحل الجديد",
+          "derja": {
+            "arabic": "بمناسبة افتتاح الحانوت الجديد",
+            "latin": null
+          },
+          "ar": "بمناسبة افتتاح المحل الجديد",
+          "fr": "à l’occasion de l’ouverture du nouveau magasin",
+          "source": {
+            "file": "frontend/data/fashion_glossary.json",
+            "entry_index": 0
+          }
+        },
+        {
+          "id": "legacy.mode_accessories.000",
+          "target": "categories/mode_accessories.json",
+          "alias": "بمناسبة افتتاح المحل الجديد",
+          "derja": {
+            "arabic": "بمناسبة افتتاح الحانوت الجديد",
+            "latin": null
+          },
+          "ar": "بمناسبة افتتاح المحل الجديد",
+          "fr": "à l’occasion de l’ouverture du nouveau magasin",
+          "source": {
+            "file": "backend/data/category_glossaries/mode_accessories.json",
+            "entry_index": 0
+          }
+        }
+      ],
+      "distinct_translation_sets": 1
+    },
+    {
+      "normalized_alias": "بيتزا",
+      "occurrences": [
+        {
+          "id": "legacy.translation_glossary.035",
+          "target": "categories/restauration.json",
+          "alias": "بيتزا",
+          "derja": {
+            "arabic": "بيتزا",
+            "latin": null
+          },
+          "ar": "بيتزا",
+          "fr": "pizza",
+          "source": {
+            "file": "backend/data/translation_glossary.json",
+            "entry_index": 35
+          }
+        },
+        {
+          "id": "legacy.restauration.000",
+          "target": "categories/restauration.json",
+          "alias": "بيتزا",
+          "derja": {
+            "arabic": "بيتزا",
+            "latin": null
+          },
+          "ar": "بيتزا",
+          "fr": "pizza",
+          "source": {
+            "file": "backend/data/category_glossaries/restauration.json",
+            "entry_index": 0
+          }
+        }
+      ],
+      "distinct_translation_sets": 1
+    },
+    {
+      "normalized_alias": "بيض",
+      "occurrences": [
+        {
+          "id": "legacy.translation_glossary.014",
+          "target": "categories/grocery_food.json",
+          "alias": "بيض",
+          "derja": {
+            "arabic": "عظم",
+            "latin": null
+          },
+          "ar": "بيض",
+          "fr": "œufs",
+          "source": {
+            "file": "backend/data/translation_glossary.json",
+            "entry_index": 14
+          }
+        },
+        {
+          "id": "legacy.grocery_food.007",
+          "target": "categories/grocery_food.json",
+          "alias": "بيض",
+          "derja": {
+            "arabic": "عظم",
+            "latin": null
+          },
+          "ar": "بيض",
+          "fr": "œufs",
+          "source": {
+            "file": "backend/data/category_glossaries/grocery_food.json",
+            "entry_index": 7
+          }
+        }
+      ],
+      "distinct_translation_sets": 1
+    },
+    {
+      "normalized_alias": "تخفيضات",
+      "occurrences": [
+        {
+          "id": "legacy.clothes_glossary.035",
+          "target": "promotions.json",
+          "alias": "تخفيضات",
+          "derja": {
+            "arabic": "تخفيضات",
+            "latin": null
+          },
+          "ar": "تخفيضات",
+          "fr": "promotion",
+          "source": {
+            "file": "backend/data/clothes_glossary.json",
+            "entry_index": 35
+          }
+        },
+        {
+          "id": "legacy.fashion_glossary.015",
+          "target": "promotions.json",
+          "alias": "تخفيضات",
+          "derja": {
+            "arabic": "تخفيضات",
+            "latin": null
+          },
+          "ar": "تخفيضات",
+          "fr": "promotion",
+          "source": {
+            "file": "frontend/data/fashion_glossary.json",
+            "entry_index": 15
+          }
+        },
+        {
+          "id": "legacy.mode_accessories.015",
+          "target": "categories/mode_accessories.json",
+          "alias": "تخفيضات",
+          "derja": {
+            "arabic": "تخفيضات",
+            "latin": null
+          },
+          "ar": "تخفيضات",
+          "fr": "promotion",
+          "source": {
+            "file": "backend/data/category_glossaries/mode_accessories.json",
+            "entry_index": 15
+          }
+        }
+      ],
+      "distinct_translation_sets": 1
+    },
+    {
+      "normalized_alias": "تن",
+      "occurrences": [
+        {
+          "id": "legacy.translation_glossary.018",
+          "target": "categories/restauration.json",
+          "alias": "تن",
+          "derja": {
+            "arabic": "تن",
+            "latin": null
+          },
+          "ar": "تونة",
+          "fr": "thon",
+          "source": {
+            "file": "backend/data/translation_glossary.json",
+            "entry_index": 18
+          }
+        },
+        {
+          "id": "legacy.restauration.001",
+          "target": "categories/restauration.json",
+          "alias": "تن",
+          "derja": {
+            "arabic": "تن",
+            "latin": null
+          },
+          "ar": "تونة",
+          "fr": "thon",
+          "source": {
+            "file": "backend/data/category_glossaries/restauration.json",
+            "entry_index": 1
+          }
+        }
+      ],
+      "distinct_translation_sets": 1
+    },
+    {
+      "normalized_alias": "توصيل",
+      "occurrences": [
+        {
+          "id": "legacy.translation_glossary.067",
+          "target": "categories/services.json",
+          "alias": "توصيل",
+          "derja": {
+            "arabic": "توصيل",
+            "latin": null
+          },
+          "ar": "توصيل",
+          "fr": "livraison",
+          "source": {
+            "file": "backend/data/translation_glossary.json",
+            "entry_index": 67
+          }
+        },
+        {
+          "id": "legacy.services.000",
+          "target": "categories/services.json",
+          "alias": "توصيل",
+          "derja": {
+            "arabic": "توصيل",
+            "latin": null
+          },
+          "ar": "توصيل",
+          "fr": "livraison",
+          "source": {
+            "file": "backend/data/category_glossaries/services.json",
+            "entry_index": 0
+          }
+        }
+      ],
+      "distinct_translation_sets": 1
+    },
+    {
+      "normalized_alias": "توصيل ببلاش",
+      "occurrences": [
+        {
+          "id": "legacy.fashion_glossary.003",
+          "target": "promotions.json",
+          "alias": "توصيل ببلاش",
+          "derja": {
+            "arabic": "التوصيل ببلاش",
+            "latin": null
+          },
+          "ar": "توصيل مجاني",
+          "fr": "livraison gratuite",
+          "source": {
+            "file": "frontend/data/fashion_glossary.json",
+            "entry_index": 3
+          }
+        },
+        {
+          "id": "legacy.mode_accessories.003",
+          "target": "categories/mode_accessories.json",
+          "alias": "توصيل ببلاش",
+          "derja": {
+            "arabic": "التوصيل ببلاش",
+            "latin": null
+          },
+          "ar": "توصيل مجاني",
+          "fr": "livraison gratuite",
+          "source": {
+            "file": "backend/data/category_glossaries/mode_accessories.json",
+            "entry_index": 3
+          }
+        }
+      ],
+      "distinct_translation_sets": 1
+    },
+    {
+      "normalized_alias": "توصيل مجاني",
+      "occurrences": [
+        {
+          "id": "legacy.fashion_glossary.003",
+          "target": "promotions.json",
+          "alias": "توصيل مجاني",
+          "derja": {
+            "arabic": "التوصيل ببلاش",
+            "latin": null
+          },
+          "ar": "توصيل مجاني",
+          "fr": "livraison gratuite",
+          "source": {
+            "file": "frontend/data/fashion_glossary.json",
+            "entry_index": 3
+          }
+        },
+        {
+          "id": "legacy.mode_accessories.003",
+          "target": "categories/mode_accessories.json",
+          "alias": "توصيل مجاني",
+          "derja": {
+            "arabic": "التوصيل ببلاش",
+            "latin": null
+          },
+          "ar": "توصيل مجاني",
+          "fr": "livraison gratuite",
+          "source": {
+            "file": "backend/data/category_glossaries/mode_accessories.json",
+            "entry_index": 3
+          }
+        }
+      ],
+      "distinct_translation_sets": 1
+    },
+    {
+      "normalized_alias": "توصيل مجاني عند تجاوز 100 دينار",
+      "occurrences": [
+        {
+          "id": "legacy.fashion_glossary.003",
+          "target": "promotions.json",
+          "alias": "توصيل مجاني عند تجاوز 100 دينار",
+          "derja": {
+            "arabic": "التوصيل ببلاش",
+            "latin": null
+          },
+          "ar": "توصيل مجاني",
+          "fr": "livraison gratuite",
+          "source": {
+            "file": "frontend/data/fashion_glossary.json",
+            "entry_index": 3
+          }
+        },
+        {
+          "id": "legacy.mode_accessories.003",
+          "target": "categories/mode_accessories.json",
+          "alias": "توصيل مجاني عند تجاوز 100 دينار",
+          "derja": {
+            "arabic": "التوصيل ببلاش",
+            "latin": null
+          },
+          "ar": "توصيل مجاني",
+          "fr": "livraison gratuite",
+          "source": {
+            "file": "backend/data/category_glossaries/mode_accessories.json",
+            "entry_index": 3
+          }
+        }
+      ],
+      "distinct_translation_sets": 1
+    },
+    {
+      "normalized_alias": "توصيل مجاني للطلبات اللي تفوت 100 دينار",
+      "occurrences": [
+        {
+          "id": "legacy.fashion_glossary.003",
+          "target": "promotions.json",
+          "alias": "توصيل مجاني للطلبات اللي تفوت 100 دينار",
+          "derja": {
+            "arabic": "التوصيل ببلاش",
+            "latin": null
+          },
+          "ar": "توصيل مجاني",
+          "fr": "livraison gratuite",
+          "source": {
+            "file": "frontend/data/fashion_glossary.json",
+            "entry_index": 3
+          }
+        },
+        {
+          "id": "legacy.mode_accessories.003",
+          "target": "categories/mode_accessories.json",
+          "alias": "توصيل مجاني للطلبات اللي تفوت 100 دينار",
+          "derja": {
+            "arabic": "التوصيل ببلاش",
+            "latin": null
+          },
+          "ar": "توصيل مجاني",
+          "fr": "livraison gratuite",
+          "source": {
+            "file": "backend/data/category_glossaries/mode_accessories.json",
+            "entry_index": 3
+          }
+        }
+      ],
+      "distinct_translation_sets": 1
+    },
+    {
+      "normalized_alias": "تونة",
+      "occurrences": [
+        {
+          "id": "legacy.translation_glossary.018",
+          "target": "categories/restauration.json",
+          "alias": "تونة",
+          "derja": {
+            "arabic": "تن",
+            "latin": null
+          },
+          "ar": "تونة",
+          "fr": "thon",
+          "source": {
+            "file": "backend/data/translation_glossary.json",
+            "entry_index": 18
+          }
+        },
+        {
+          "id": "legacy.restauration.001",
+          "target": "categories/restauration.json",
+          "alias": "تونة",
+          "derja": {
+            "arabic": "تن",
+            "latin": null
+          },
+          "ar": "تونة",
+          "fr": "thon",
+          "source": {
+            "file": "backend/data/category_glossaries/restauration.json",
+            "entry_index": 1
+          }
+        }
+      ],
+      "distinct_translation_sets": 1
+    },
+    {
+      "normalized_alias": "تي شيرت",
+      "occurrences": [
+        {
+          "id": "legacy.clothes_glossary.001",
+          "target": "categories/mode_accessories.json",
+          "alias": "تي شيرت",
+          "derja": {
+            "arabic": "تي شيرت",
+            "latin": null
+          },
+          "ar": "قميص",
+          "fr": "t-shirt",
+          "source": {
+            "file": "backend/data/clothes_glossary.json",
+            "entry_index": 1
+          }
+        },
+        {
+          "id": "legacy.fashion_glossary.007",
+          "target": "categories/mode_accessories.json",
+          "alias": "تي شيرت",
+          "derja": {
+            "arabic": "تي شيرت",
+            "latin": null
+          },
+          "ar": "قميص",
+          "fr": "t-shirt",
+          "source": {
+            "file": "frontend/data/fashion_glossary.json",
+            "entry_index": 7
+          }
+        },
+        {
+          "id": "legacy.mode_accessories.007",
+          "target": "categories/mode_accessories.json",
+          "alias": "تي شيرت",
+          "derja": {
+            "arabic": "تي شيرت",
+            "latin": null
+          },
+          "ar": "قميص",
+          "fr": "t-shirt",
+          "source": {
+            "file": "backend/data/category_glossaries/mode_accessories.json",
+            "entry_index": 7
+          }
+        }
+      ],
+      "distinct_translation_sets": 1
+    },
+    {
+      "normalized_alias": "جاكيت",
+      "occurrences": [
+        {
+          "id": "legacy.clothes_glossary.007",
+          "target": "categories/mode_accessories.json",
+          "alias": "جاكيت",
+          "derja": {
+            "arabic": "جاكيت",
+            "latin": null
+          },
+          "ar": "سترة",
+          "fr": "veste",
+          "source": {
+            "file": "backend/data/clothes_glossary.json",
+            "entry_index": 7
+          }
+        },
+        {
+          "id": "legacy.fashion_glossary.011",
+          "target": "categories/mode_accessories.json",
+          "alias": "جاكيت",
+          "derja": {
+            "arabic": "جاكيت",
+            "latin": null
+          },
+          "ar": "سترة",
+          "fr": "veste",
+          "source": {
+            "file": "frontend/data/fashion_glossary.json",
+            "entry_index": 11
+          }
+        },
+        {
+          "id": "legacy.mode_accessories.011",
+          "target": "categories/mode_accessories.json",
+          "alias": "جاكيت",
+          "derja": {
+            "arabic": "جاكيت",
+            "latin": null
+          },
+          "ar": "سترة",
+          "fr": "veste",
+          "source": {
+            "file": "backend/data/category_glossaries/mode_accessories.json",
+            "entry_index": 11
+          }
+        }
+      ],
+      "distinct_translation_sets": 1
+    },
+    {
+      "normalized_alias": "جديد",
+      "occurrences": [
+        {
+          "id": "legacy.translation_glossary.070",
+          "target": "common.json",
+          "alias": "جديد",
+          "derja": {
+            "arabic": "جديد",
+            "latin": null
+          },
+          "ar": "جديد",
+          "fr": "nouveau",
+          "source": {
+            "file": "backend/data/translation_glossary.json",
+            "entry_index": 70
+          }
+        },
+        {
+          "id": "legacy.other.000",
+          "target": "categories/other.json",
+          "alias": "جديد",
+          "derja": {
+            "arabic": "جديد",
+            "latin": null
+          },
+          "ar": "جديد",
+          "fr": "nouveau",
+          "source": {
+            "file": "backend/data/category_glossaries/other.json",
+            "entry_index": 0
+          }
+        }
+      ],
+      "distinct_translation_sets": 1
+    },
+    {
+      "normalized_alias": "جديدة",
+      "occurrences": [
+        {
+          "id": "legacy.translation_glossary.070",
+          "target": "common.json",
+          "alias": "جديدة",
+          "derja": {
+            "arabic": "جديد",
+            "latin": null
+          },
+          "ar": "جديد",
+          "fr": "nouveau",
+          "source": {
+            "file": "backend/data/translation_glossary.json",
+            "entry_index": 70
+          }
+        },
+        {
+          "id": "legacy.other.000",
+          "target": "categories/other.json",
+          "alias": "جديدة",
+          "derja": {
+            "arabic": "جديد",
+            "latin": null
+          },
+          "ar": "جديد",
+          "fr": "nouveau",
+          "source": {
+            "file": "backend/data/category_glossaries/other.json",
+            "entry_index": 0
+          }
+        }
+      ],
+      "distinct_translation_sets": 1
+    },
+    {
+      "normalized_alias": "جميع الملابس النسائية",
+      "occurrences": [
+        {
+          "id": "legacy.fashion_glossary.001",
+          "target": "categories/mode_accessories.json",
+          "alias": "جميع الملابس النسائية",
+          "derja": {
+            "arabic": "الحوايج النسائية الكل",
+            "latin": null
+          },
+          "ar": "جميع الملابس النسائية",
+          "fr": "tous les vêtements pour femmes",
+          "source": {
+            "file": "frontend/data/fashion_glossary.json",
+            "entry_index": 1
+          }
+        },
+        {
+          "id": "legacy.mode_accessories.001",
+          "target": "categories/mode_accessories.json",
+          "alias": "جميع الملابس النسائية",
+          "derja": {
+            "arabic": "الحوايج النسائية الكل",
+            "latin": null
+          },
+          "ar": "جميع الملابس النسائية",
+          "fr": "tous les vêtements pour femmes",
+          "source": {
+            "file": "backend/data/category_glossaries/mode_accessories.json",
+            "entry_index": 1
+          }
+        }
+      ],
+      "distinct_translation_sets": 1
+    },
+    {
+      "normalized_alias": "جينز",
+      "occurrences": [
+        {
+          "id": "legacy.clothes_glossary.004",
+          "target": "categories/mode_accessories.json",
+          "alias": "جينز",
+          "derja": {
+            "arabic": "جينز",
+            "latin": null
+          },
+          "ar": "جينز",
+          "fr": "jean",
+          "source": {
+            "file": "backend/data/clothes_glossary.json",
+            "entry_index": 4
+          }
+        },
+        {
+          "id": "legacy.fashion_glossary.009",
+          "target": "categories/mode_accessories.json",
+          "alias": "جينز",
+          "derja": {
+            "arabic": "جينز",
+            "latin": null
+          },
+          "ar": "جينز",
+          "fr": "jean",
+          "source": {
+            "file": "frontend/data/fashion_glossary.json",
+            "entry_index": 9
+          }
+        },
+        {
+          "id": "legacy.mode_accessories.009",
+          "target": "categories/mode_accessories.json",
+          "alias": "جينز",
+          "derja": {
+            "arabic": "جينز",
+            "latin": null
+          },
+          "ar": "جينز",
+          "fr": "jean",
+          "source": {
+            "file": "backend/data/category_glossaries/mode_accessories.json",
+            "entry_index": 9
+          }
+        }
+      ],
+      "distinct_translation_sets": 1
+    },
+    {
+      "normalized_alias": "حقيبة",
+      "occurrences": [
+        {
+          "id": "legacy.clothes_glossary.019",
+          "target": "categories/mode_accessories.json",
+          "alias": "حقيبة",
+          "derja": {
+            "arabic": "ساك",
+            "latin": null
+          },
+          "ar": "حقيبة",
+          "fr": "sac",
+          "source": {
+            "file": "backend/data/clothes_glossary.json",
+            "entry_index": 19
+          }
+        },
+        {
+          "id": "legacy.fashion_glossary.013",
+          "target": "categories/mode_accessories.json",
+          "alias": "حقيبة",
+          "derja": {
+            "arabic": "ساك",
+            "latin": null
+          },
+          "ar": "حقيبة",
+          "fr": "sac",
+          "source": {
+            "file": "frontend/data/fashion_glossary.json",
+            "entry_index": 13
+          }
+        },
+        {
+          "id": "legacy.mode_accessories.013",
+          "target": "categories/mode_accessories.json",
+          "alias": "حقيبة",
+          "derja": {
+            "arabic": "ساك",
+            "latin": null
+          },
+          "ar": "حقيبة",
+          "fr": "sac",
+          "source": {
+            "file": "backend/data/category_glossaries/mode_accessories.json",
+            "entry_index": 13
+          }
+        }
+      ],
+      "distinct_translation_sets": 1
+    },
+    {
+      "normalized_alias": "حوايج",
+      "occurrences": [
+        {
+          "id": "legacy.clothes_glossary.000",
+          "target": "categories/mode_accessories.json",
+          "alias": "حوايج",
+          "derja": {
+            "arabic": "حوايج",
+            "latin": null
+          },
+          "ar": "ملابس",
+          "fr": "vêtement",
+          "source": {
+            "file": "backend/data/clothes_glossary.json",
+            "entry_index": 0
+          }
+        },
+        {
+          "id": "legacy.fashion_glossary.006",
+          "target": "categories/mode_accessories.json",
+          "alias": "حوايج",
+          "derja": {
+            "arabic": "حوايج",
+            "latin": null
+          },
+          "ar": "ملابس",
+          "fr": "vêtement",
+          "source": {
+            "file": "frontend/data/fashion_glossary.json",
+            "entry_index": 6
+          }
+        },
+        {
+          "id": "legacy.mode_accessories.006",
+          "target": "categories/mode_accessories.json",
+          "alias": "حوايج",
+          "derja": {
+            "arabic": "حوايج",
+            "latin": null
+          },
+          "ar": "ملابس",
+          "fr": "vêtement",
+          "source": {
+            "file": "backend/data/category_glossaries/mode_accessories.json",
+            "entry_index": 6
+          }
+        }
+      ],
+      "distinct_translation_sets": 1
+    },
+    {
+      "normalized_alias": "خبز",
+      "occurrences": [
+        {
+          "id": "legacy.bakery_pastry.000",
+          "target": "categories/bakery_pastry.json",
+          "alias": "خبز",
+          "derja": {
+            "arabic": "خبز",
+            "latin": null
+          },
+          "ar": "خبز",
+          "fr": "pain",
+          "source": {
+            "file": "backend/data/category_glossaries/bakery_pastry.json",
+            "entry_index": 0
+          }
+        },
+        {
+          "id": "legacy.translation_glossary.007",
+          "target": "categories/grocery_food.json",
+          "alias": "خبز",
+          "derja": {
+            "arabic": "خبز",
+            "latin": null
+          },
+          "ar": "خبز",
+          "fr": "pain",
+          "source": {
+            "file": "backend/data/translation_glossary.json",
+            "entry_index": 7
+          }
+        }
+      ],
+      "distinct_translation_sets": 1
+    },
+    {
+      "normalized_alias": "دجاج",
+      "occurrences": [
+        {
+          "id": "legacy.restauration.002",
+          "target": "categories/restauration.json",
+          "alias": "دجاج",
+          "derja": {
+            "arabic": "دجاج",
+            "latin": null
+          },
+          "ar": "دجاج",
+          "fr": "poulet",
+          "source": {
+            "file": "backend/data/category_glossaries/restauration.json",
+            "entry_index": 2
+          }
+        },
+        {
+          "id": "legacy.translation_glossary.016",
+          "target": "categories/grocery_food.json",
+          "alias": "دجاج",
+          "derja": {
+            "arabic": "دجاج",
+            "latin": null
+          },
+          "ar": "دجاج",
+          "fr": "poulet",
+          "source": {
+            "file": "backend/data/translation_glossary.json",
+            "entry_index": 16
+          }
+        }
+      ],
+      "distinct_translation_sets": 1
+    },
+    {
+      "normalized_alias": "ساك",
+      "occurrences": [
+        {
+          "id": "legacy.clothes_glossary.019",
+          "target": "categories/mode_accessories.json",
+          "alias": "ساك",
+          "derja": {
+            "arabic": "ساك",
+            "latin": null
+          },
+          "ar": "حقيبة",
+          "fr": "sac",
+          "source": {
+            "file": "backend/data/clothes_glossary.json",
+            "entry_index": 19
+          }
+        },
+        {
+          "id": "legacy.fashion_glossary.013",
+          "target": "categories/mode_accessories.json",
+          "alias": "ساك",
+          "derja": {
+            "arabic": "ساك",
+            "latin": null
+          },
+          "ar": "حقيبة",
+          "fr": "sac",
+          "source": {
+            "file": "frontend/data/fashion_glossary.json",
+            "entry_index": 13
+          }
+        },
+        {
+          "id": "legacy.mode_accessories.013",
+          "target": "categories/mode_accessories.json",
+          "alias": "ساك",
+          "derja": {
+            "arabic": "ساك",
+            "latin": null
+          },
+          "ar": "حقيبة",
+          "fr": "sac",
+          "source": {
+            "file": "backend/data/category_glossaries/mode_accessories.json",
+            "entry_index": 13
+          }
+        }
+      ],
+      "distinct_translation_sets": 1
+    },
+    {
+      "normalized_alias": "سروال",
+      "occurrences": [
+        {
+          "id": "legacy.clothes_glossary.003",
+          "target": "categories/mode_accessories.json",
+          "alias": "سروال",
+          "derja": {
+            "arabic": "سروال",
+            "latin": null
+          },
+          "ar": "سروال",
+          "fr": "pantalon",
+          "source": {
+            "file": "backend/data/clothes_glossary.json",
+            "entry_index": 3
+          }
+        },
+        {
+          "id": "legacy.fashion_glossary.008",
+          "target": "categories/mode_accessories.json",
+          "alias": "سروال",
+          "derja": {
+            "arabic": "سروال",
+            "latin": null
+          },
+          "ar": "سروال",
+          "fr": "pantalon",
+          "source": {
+            "file": "frontend/data/fashion_glossary.json",
+            "entry_index": 8
+          }
+        },
+        {
+          "id": "legacy.mode_accessories.008",
+          "target": "categories/mode_accessories.json",
+          "alias": "سروال",
+          "derja": {
+            "arabic": "سروال",
+            "latin": null
+          },
+          "ar": "سروال",
+          "fr": "pantalon",
+          "source": {
+            "file": "backend/data/category_glossaries/mode_accessories.json",
+            "entry_index": 8
+          }
+        }
+      ],
+      "distinct_translation_sets": 1
+    },
+    {
+      "normalized_alias": "سعر",
+      "occurrences": [
+        {
+          "id": "legacy.translation_glossary.063",
+          "target": "common.json",
+          "alias": "سعر",
+          "derja": {
+            "arabic": "سوم",
+            "latin": null
+          },
+          "ar": "سعر",
+          "fr": "prix",
+          "source": {
+            "file": "backend/data/translation_glossary.json",
+            "entry_index": 63
+          }
+        },
+        {
+          "id": "legacy.other.002",
+          "target": "categories/other.json",
+          "alias": "سعر",
+          "derja": {
+            "arabic": "سوم",
+            "latin": null
+          },
+          "ar": "سعر",
+          "fr": "prix",
+          "source": {
+            "file": "backend/data/category_glossaries/other.json",
+            "entry_index": 2
+          }
+        }
+      ],
+      "distinct_translation_sets": 1
+    },
+    {
+      "normalized_alias": "سكر",
+      "occurrences": [
+        {
+          "id": "legacy.translation_glossary.019",
+          "target": "categories/grocery_food.json",
+          "alias": "سكر",
+          "derja": {
+            "arabic": "سكر",
+            "latin": null
+          },
+          "ar": "سكر",
+          "fr": "sucre",
+          "source": {
+            "file": "backend/data/translation_glossary.json",
+            "entry_index": 19
+          }
+        },
+        {
+          "id": "legacy.grocery_food.003",
+          "target": "categories/grocery_food.json",
+          "alias": "سكر",
+          "derja": {
+            "arabic": "سكر",
+            "latin": null
+          },
+          "ar": "سكر",
+          "fr": "sucre",
+          "source": {
+            "file": "backend/data/category_glossaries/grocery_food.json",
+            "entry_index": 3
+          }
+        }
+      ],
+      "distinct_translation_sets": 1
+    },
+    {
+      "normalized_alias": "سلطة",
+      "occurrences": [
+        {
+          "id": "legacy.translation_glossary.028",
+          "target": "categories/restauration.json",
+          "alias": "سلطة",
+          "derja": {
+            "arabic": "سلطة",
+            "latin": null
+          },
+          "ar": "سلطة",
+          "fr": "salade",
+          "source": {
+            "file": "backend/data/translation_glossary.json",
+            "entry_index": 28
+          }
+        },
+        {
+          "id": "legacy.restauration.006",
+          "target": "categories/restauration.json",
+          "alias": "سلطة",
+          "derja": {
+            "arabic": "سلطة",
+            "latin": null
+          },
+          "ar": "سلطة",
+          "fr": "salade",
+          "source": {
+            "file": "backend/data/category_glossaries/restauration.json",
+            "entry_index": 6
+          }
+        }
+      ],
+      "distinct_translation_sets": 1
+    },
+    {
+      "normalized_alias": "شاي",
+      "occurrences": [
+        {
+          "id": "legacy.translation_glossary.053",
+          "target": "categories/cafe_tea.json",
+          "alias": "شاي",
+          "derja": {
+            "arabic": "أتاي",
+            "latin": null
+          },
+          "ar": "شاي",
+          "fr": "thé",
+          "source": {
+            "file": "backend/data/translation_glossary.json",
+            "entry_index": 53
+          }
+        },
+        {
+          "id": "legacy.cafe_tea.001",
+          "target": "categories/cafe_tea.json",
+          "alias": "شاي",
+          "derja": {
+            "arabic": "أتاي",
+            "latin": null
+          },
+          "ar": "شاي",
+          "fr": "thé",
+          "source": {
+            "file": "backend/data/category_glossaries/cafe_tea.json",
+            "entry_index": 1
+          }
+        }
+      ],
+      "distinct_translation_sets": 1
+    },
+    {
+      "normalized_alias": "صغير",
+      "occurrences": [
+        {
+          "id": "legacy.translation_glossary.075",
+          "target": "common.json",
+          "alias": "صغير",
+          "derja": {
+            "arabic": "صغير",
+            "latin": null
+          },
+          "ar": "صغير",
+          "fr": "petit",
+          "source": {
+            "file": "backend/data/translation_glossary.json",
+            "entry_index": 75
+          }
+        },
+        {
+          "id": "legacy.clothes_glossary.025",
+          "target": "common.json",
+          "alias": "صغير",
+          "derja": {
+            "arabic": "صغير",
+            "latin": null
+          },
+          "ar": "صغير",
+          "fr": "petit",
+          "source": {
+            "file": "backend/data/clothes_glossary.json",
+            "entry_index": 25
+          }
+        },
+        {
+          "id": "legacy.other.005",
+          "target": "categories/other.json",
+          "alias": "صغير",
+          "derja": {
+            "arabic": "صغير",
+            "latin": null
+          },
+          "ar": "صغير",
+          "fr": "petit",
+          "source": {
+            "file": "backend/data/category_glossaries/other.json",
+            "entry_index": 5
+          }
+        }
+      ],
+      "distinct_translation_sets": 1
+    },
+    {
+      "normalized_alias": "صيدلية",
+      "occurrences": [
+        {
+          "id": "legacy.business_categories.012",
+          "target": "categories/pharmacy.json",
+          "alias": "صيدلية",
+          "derja": {
+            "arabic": null,
+            "latin": "pharmacie"
+          },
+          "ar": "صيدلية",
+          "fr": "pharmacie",
+          "source": {
+            "file": "backend/data/business_categories.json",
+            "entry_index": 12
+          }
+        },
+        {
+          "id": "legacy.business_categories.012",
+          "target": "categories/pharmacy.json",
+          "alias": "صيدلية",
+          "derja": {
+            "arabic": null,
+            "latin": "pharmacie"
+          },
+          "ar": "صيدلية",
+          "fr": "pharmacie",
+          "source": {
+            "file": "backend/data/business_categories.json",
+            "entry_index": 12
+          }
+        }
+      ],
+      "distinct_translation_sets": 1
+    },
+    {
+      "normalized_alias": "طماطم",
+      "occurrences": [
+        {
+          "id": "legacy.translation_glossary.022",
+          "target": "categories/grocery_food.json",
+          "alias": "طماطم",
+          "derja": {
+            "arabic": "طماطم",
+            "latin": null
+          },
+          "ar": "طماطم",
+          "fr": "tomate",
+          "source": {
+            "file": "backend/data/translation_glossary.json",
+            "entry_index": 22
+          }
+        },
+        {
+          "id": "legacy.grocery_food.005",
+          "target": "categories/grocery_food.json",
+          "alias": "طماطم",
+          "derja": {
+            "arabic": "طماطم",
+            "latin": null
+          },
+          "ar": "طماطم",
+          "fr": "tomate",
+          "source": {
+            "file": "backend/data/category_glossaries/grocery_food.json",
+            "entry_index": 5
+          }
+        }
+      ],
+      "distinct_translation_sets": 1
+    },
+    {
+      "normalized_alias": "عرض",
+      "occurrences": [
+        {
+          "id": "legacy.translation_glossary.058",
+          "target": "promotions.json",
+          "alias": "عرض",
+          "derja": {
+            "arabic": "عرض",
+            "latin": null
+          },
+          "ar": "عرض",
+          "fr": "promotion",
+          "source": {
+            "file": "backend/data/translation_glossary.json",
+            "entry_index": 58
+          }
+        },
+        {
+          "id": "legacy.other.001",
+          "target": "categories/other.json",
+          "alias": "عرض",
+          "derja": {
+            "arabic": "عرض",
+            "latin": null
+          },
+          "ar": "عرض",
+          "fr": "promotion",
+          "source": {
+            "file": "backend/data/category_glossaries/other.json",
+            "entry_index": 1
+          }
+        }
+      ],
+      "distinct_translation_sets": 1
+    },
+    {
+      "normalized_alias": "فريت",
+      "occurrences": [
+        {
+          "id": "legacy.translation_glossary.027",
+          "target": "categories/restauration.json",
+          "alias": "فريت",
+          "derja": {
+            "arabic": "فريت",
+            "latin": null
+          },
+          "ar": "بطاطا مقلية",
+          "fr": "frites",
+          "source": {
+            "file": "backend/data/translation_glossary.json",
+            "entry_index": 27
+          }
+        },
+        {
+          "id": "legacy.restauration.007",
+          "target": "categories/restauration.json",
+          "alias": "فريت",
+          "derja": {
+            "arabic": "فريت",
+            "latin": null
+          },
+          "ar": "بطاطا مقلية",
+          "fr": "frites",
+          "source": {
+            "file": "backend/data/category_glossaries/restauration.json",
+            "entry_index": 7
+          }
+        }
+      ],
+      "distinct_translation_sets": 1
+    },
+    {
+      "normalized_alias": "فساتين",
+      "occurrences": [
+        {
+          "id": "legacy.fashion_glossary.002",
+          "target": "categories/mode_accessories.json",
+          "alias": "فساتين",
+          "derja": {
+            "arabic": "فساتين",
+            "latin": null
+          },
+          "ar": "فساتين",
+          "fr": "robes",
+          "source": {
+            "file": "frontend/data/fashion_glossary.json",
+            "entry_index": 2
+          }
+        },
+        {
+          "id": "legacy.mode_accessories.002",
+          "target": "categories/mode_accessories.json",
+          "alias": "فساتين",
+          "derja": {
+            "arabic": "فساتين",
+            "latin": null
+          },
+          "ar": "فساتين",
+          "fr": "robes",
+          "source": {
+            "file": "backend/data/category_glossaries/mode_accessories.json",
+            "entry_index": 2
+          }
+        }
+      ],
+      "distinct_translation_sets": 1
+    },
+    {
+      "normalized_alias": "قاطو",
+      "occurrences": [
+        {
+          "id": "legacy.translation_glossary.032",
+          "target": "categories/cafe_tea.json",
+          "alias": "قاطو",
+          "derja": {
+            "arabic": "قاطو",
+            "latin": null
+          },
+          "ar": "كعكة",
+          "fr": "gâteau",
+          "source": {
+            "file": "backend/data/translation_glossary.json",
+            "entry_index": 32
+          }
+        },
+        {
+          "id": "legacy.bakery_pastry.003",
+          "target": "categories/bakery_pastry.json",
+          "alias": "قاطو",
+          "derja": {
+            "arabic": "قاطو",
+            "latin": null
+          },
+          "ar": "كعكة",
+          "fr": "gâteau",
+          "source": {
+            "file": "backend/data/category_glossaries/bakery_pastry.json",
+            "entry_index": 3
+          }
+        }
+      ],
+      "distinct_translation_sets": 1
+    },
+    {
+      "normalized_alias": "قهوة",
+      "occurrences": [
+        {
+          "id": "legacy.cafe_tea.000",
+          "target": "categories/cafe_tea.json",
+          "alias": "قهوة",
+          "derja": {
+            "arabic": "قهوة",
+            "latin": null
+          },
+          "ar": "قهوة",
+          "fr": "café",
+          "source": {
+            "file": "backend/data/category_glossaries/cafe_tea.json",
+            "entry_index": 0
+          }
+        },
+        {
+          "id": "legacy.translation_glossary.008",
+          "target": "categories/grocery_food.json",
+          "alias": "قهوة",
+          "derja": {
+            "arabic": "قهوة",
+            "latin": null
+          },
+          "ar": "قهوة",
+          "fr": "café",
+          "source": {
+            "file": "backend/data/translation_glossary.json",
+            "entry_index": 8
+          }
+        }
+      ],
+      "distinct_translation_sets": 1
+    },
+    {
+      "normalized_alias": "كبير",
+      "occurrences": [
+        {
+          "id": "legacy.translation_glossary.074",
+          "target": "common.json",
+          "alias": "كبير",
+          "derja": {
+            "arabic": "كبير",
+            "latin": null
+          },
+          "ar": "كبير",
+          "fr": "grand",
+          "source": {
+            "file": "backend/data/translation_glossary.json",
+            "entry_index": 74
+          }
+        },
+        {
+          "id": "legacy.clothes_glossary.024",
+          "target": "common.json",
+          "alias": "كبير",
+          "derja": {
+            "arabic": "كبير",
+            "latin": null
+          },
+          "ar": "كبير",
+          "fr": "grand",
+          "source": {
+            "file": "backend/data/clothes_glossary.json",
+            "entry_index": 24
+          }
+        },
+        {
+          "id": "legacy.other.004",
+          "target": "categories/other.json",
+          "alias": "كبير",
+          "derja": {
+            "arabic": "كبير",
+            "latin": null
+          },
+          "ar": "كبير",
+          "fr": "grand",
+          "source": {
+            "file": "backend/data/category_glossaries/other.json",
+            "entry_index": 4
+          }
+        }
+      ],
+      "distinct_translation_sets": 1
+    },
+    {
+      "normalized_alias": "كبيرة",
+      "occurrences": [
+        {
+          "id": "legacy.translation_glossary.074",
+          "target": "common.json",
+          "alias": "كبيرة",
+          "derja": {
+            "arabic": "كبير",
+            "latin": null
+          },
+          "ar": "كبير",
+          "fr": "grand",
+          "source": {
+            "file": "backend/data/translation_glossary.json",
+            "entry_index": 74
+          }
+        },
+        {
+          "id": "legacy.clothes_glossary.024",
+          "target": "common.json",
+          "alias": "كبيرة",
+          "derja": {
+            "arabic": "كبير",
+            "latin": null
+          },
+          "ar": "كبير",
+          "fr": "grand",
+          "source": {
+            "file": "backend/data/clothes_glossary.json",
+            "entry_index": 24
+          }
+        },
+        {
+          "id": "legacy.other.004",
+          "target": "categories/other.json",
+          "alias": "كبيرة",
+          "derja": {
+            "arabic": "كبير",
+            "latin": null
+          },
+          "ar": "كبير",
+          "fr": "grand",
+          "source": {
+            "file": "backend/data/category_glossaries/other.json",
+            "entry_index": 4
+          }
+        }
+      ],
+      "distinct_translation_sets": 1
+    },
+    {
+      "normalized_alias": "كرواسان",
+      "occurrences": [
+        {
+          "id": "legacy.translation_glossary.034",
+          "target": "categories/cafe_tea.json",
+          "alias": "كرواسان",
+          "derja": {
+            "arabic": "كرواسان",
+            "latin": null
+          },
+          "ar": "كرواسان",
+          "fr": "croissant",
+          "source": {
+            "file": "backend/data/translation_glossary.json",
+            "entry_index": 34
+          }
+        },
+        {
+          "id": "legacy.cafe_tea.005",
+          "target": "categories/cafe_tea.json",
+          "alias": "كرواسان",
+          "derja": {
+            "arabic": "كرواسان",
+            "latin": null
+          },
+          "ar": "كرواسان",
+          "fr": "croissant",
+          "source": {
+            "file": "backend/data/category_glossaries/cafe_tea.json",
+            "entry_index": 5
+          }
+        },
+        {
+          "id": "legacy.bakery_pastry.002",
+          "target": "categories/bakery_pastry.json",
+          "alias": "كرواسان",
+          "derja": {
+            "arabic": "كرواسان",
+            "latin": null
+          },
+          "ar": "كرواسان",
+          "fr": "croissant",
+          "source": {
+            "file": "backend/data/category_glossaries/bakery_pastry.json",
+            "entry_index": 2
+          }
+        }
+      ],
+      "distinct_translation_sets": 1
+    },
+    {
+      "normalized_alias": "كسكسي",
+      "occurrences": [
+        {
+          "id": "legacy.translation_glossary.026",
+          "target": "categories/restauration.json",
+          "alias": "كسكسي",
+          "derja": {
+            "arabic": "كسكسي",
+            "latin": null
+          },
+          "ar": "كسكسي",
+          "fr": "couscous",
+          "source": {
+            "file": "backend/data/translation_glossary.json",
+            "entry_index": 26
+          }
+        },
+        {
+          "id": "legacy.restauration.004",
+          "target": "categories/restauration.json",
+          "alias": "كسكسي",
+          "derja": {
+            "arabic": "كسكسي",
+            "latin": null
+          },
+          "ar": "كسكسي",
+          "fr": "couscous",
+          "source": {
+            "file": "backend/data/category_glossaries/restauration.json",
+            "entry_index": 4
+          }
+        }
+      ],
+      "distinct_translation_sets": 1
+    },
+    {
+      "normalized_alias": "كيك",
+      "occurrences": [
+        {
+          "id": "legacy.translation_glossary.032",
+          "target": "categories/cafe_tea.json",
+          "alias": "كيك",
+          "derja": {
+            "arabic": "قاطو",
+            "latin": null
+          },
+          "ar": "كعكة",
+          "fr": "gâteau",
+          "source": {
+            "file": "backend/data/translation_glossary.json",
+            "entry_index": 32
+          }
+        },
+        {
+          "id": "legacy.bakery_pastry.003",
+          "target": "categories/bakery_pastry.json",
+          "alias": "كيك",
+          "derja": {
+            "arabic": "قاطو",
+            "latin": null
+          },
+          "ar": "كعكة",
+          "fr": "gâteau",
+          "source": {
+            "file": "backend/data/category_glossaries/bakery_pastry.json",
+            "entry_index": 3
+          }
+        }
+      ],
+      "distinct_translation_sets": 1
+    },
+    {
+      "normalized_alias": "لباس",
+      "occurrences": [
+        {
+          "id": "legacy.clothes_glossary.000",
+          "target": "categories/mode_accessories.json",
+          "alias": "لباس",
+          "derja": {
+            "arabic": "حوايج",
+            "latin": null
+          },
+          "ar": "ملابس",
+          "fr": "vêtement",
+          "source": {
+            "file": "backend/data/clothes_glossary.json",
+            "entry_index": 0
+          }
+        },
+        {
+          "id": "legacy.fashion_glossary.006",
+          "target": "categories/mode_accessories.json",
+          "alias": "لباس",
+          "derja": {
+            "arabic": "حوايج",
+            "latin": null
+          },
+          "ar": "ملابس",
+          "fr": "vêtement",
+          "source": {
+            "file": "frontend/data/fashion_glossary.json",
+            "entry_index": 6
+          }
+        },
+        {
+          "id": "legacy.mode_accessories.006",
+          "target": "categories/mode_accessories.json",
+          "alias": "لباس",
+          "derja": {
+            "arabic": "حوايج",
+            "latin": null
+          },
+          "ar": "ملابس",
+          "fr": "vêtement",
+          "source": {
+            "file": "backend/data/category_glossaries/mode_accessories.json",
+            "entry_index": 6
+          }
+        }
+      ],
+      "distinct_translation_sets": 1
+    },
+    {
+      "normalized_alias": "لبلابي",
+      "occurrences": [
+        {
+          "id": "legacy.translation_glossary.005",
+          "target": "categories/restauration.json",
+          "alias": "لبلابي",
+          "derja": {
+            "arabic": "لبلابي",
+            "latin": null
+          },
+          "ar": "لبلابي",
+          "fr": "lablebi",
+          "source": {
+            "file": "backend/data/translation_glossary.json",
+            "entry_index": 5
+          }
+        },
+        {
+          "id": "legacy.restauration.003",
+          "target": "categories/restauration.json",
+          "alias": "لبلابي",
+          "derja": {
+            "arabic": "لبلابي",
+            "latin": null
+          },
+          "ar": "لبلابي",
+          "fr": "lablebi",
+          "source": {
+            "file": "backend/data/category_glossaries/restauration.json",
+            "entry_index": 3
+          }
+        }
+      ],
+      "distinct_translation_sets": 1
+    },
+    {
+      "normalized_alias": "ما",
+      "occurrences": [
+        {
+          "id": "legacy.translation_glossary.004",
+          "target": "categories/grocery_food.json",
+          "alias": "ما",
+          "derja": {
+            "arabic": "ما",
+            "latin": null
+          },
+          "ar": "ماء",
+          "fr": "eau",
+          "source": {
+            "file": "backend/data/translation_glossary.json",
+            "entry_index": 4
+          }
+        },
+        {
+          "id": "legacy.grocery_food.001",
+          "target": "categories/grocery_food.json",
+          "alias": "ما",
+          "derja": {
+            "arabic": "ما",
+            "latin": null
+          },
+          "ar": "ماء",
+          "fr": "eau",
+          "source": {
+            "file": "backend/data/category_glossaries/grocery_food.json",
+            "entry_index": 1
+          }
+        }
+      ],
+      "distinct_translation_sets": 1
+    },
+    {
+      "normalized_alias": "ماء",
+      "occurrences": [
+        {
+          "id": "legacy.translation_glossary.004",
+          "target": "categories/grocery_food.json",
+          "alias": "ماء",
+          "derja": {
+            "arabic": "ما",
+            "latin": null
+          },
+          "ar": "ماء",
+          "fr": "eau",
+          "source": {
+            "file": "backend/data/translation_glossary.json",
+            "entry_index": 4
+          }
+        },
+        {
+          "id": "legacy.grocery_food.001",
+          "target": "categories/grocery_food.json",
+          "alias": "ماء",
+          "derja": {
+            "arabic": "ما",
+            "latin": null
+          },
+          "ar": "ماء",
+          "fr": "eau",
+          "source": {
+            "file": "backend/data/category_glossaries/grocery_food.json",
+            "entry_index": 1
+          }
+        }
+      ],
+      "distinct_translation_sets": 1
+    },
+    {
+      "normalized_alias": "مجاني",
+      "occurrences": [
+        {
+          "id": "legacy.translation_glossary.060",
+          "target": "promotions.json",
+          "alias": "مجاني",
+          "derja": {
+            "arabic": "بلاش",
+            "latin": null
+          },
+          "ar": "مجاني",
+          "fr": "gratuit",
+          "source": {
+            "file": "backend/data/translation_glossary.json",
+            "entry_index": 60
+          }
+        },
+        {
+          "id": "legacy.services.005",
+          "target": "categories/services.json",
+          "alias": "مجاني",
+          "derja": {
+            "arabic": "بلاش",
+            "latin": null
+          },
+          "ar": "مجاني",
+          "fr": "gratuit",
+          "source": {
+            "file": "backend/data/category_glossaries/services.json",
+            "entry_index": 5
+          }
+        }
+      ],
+      "distinct_translation_sets": 1
+    },
+    {
+      "normalized_alias": "ملابس",
+      "occurrences": [
+        {
+          "id": "legacy.clothes_glossary.000",
+          "target": "categories/mode_accessories.json",
+          "alias": "ملابس",
+          "derja": {
+            "arabic": "حوايج",
+            "latin": null
+          },
+          "ar": "ملابس",
+          "fr": "vêtement",
+          "source": {
+            "file": "backend/data/clothes_glossary.json",
+            "entry_index": 0
+          }
+        },
+        {
+          "id": "legacy.fashion_glossary.006",
+          "target": "categories/mode_accessories.json",
+          "alias": "ملابس",
+          "derja": {
+            "arabic": "حوايج",
+            "latin": null
+          },
+          "ar": "ملابس",
+          "fr": "vêtement",
+          "source": {
+            "file": "frontend/data/fashion_glossary.json",
+            "entry_index": 6
+          }
+        },
+        {
+          "id": "legacy.mode_accessories.006",
+          "target": "categories/mode_accessories.json",
+          "alias": "ملابس",
+          "derja": {
+            "arabic": "حوايج",
+            "latin": null
+          },
+          "ar": "ملابس",
+          "fr": "vêtement",
+          "source": {
+            "file": "backend/data/category_glossaries/mode_accessories.json",
+            "entry_index": 6
+          }
+        }
+      ],
+      "distinct_translation_sets": 1
+    },
+    {
+      "normalized_alias": "ملابس نسائية",
+      "occurrences": [
+        {
+          "id": "legacy.fashion_glossary.001",
+          "target": "categories/mode_accessories.json",
+          "alias": "ملابس نسائية",
+          "derja": {
+            "arabic": "الحوايج النسائية الكل",
+            "latin": null
+          },
+          "ar": "جميع الملابس النسائية",
+          "fr": "tous les vêtements pour femmes",
+          "source": {
+            "file": "frontend/data/fashion_glossary.json",
+            "entry_index": 1
+          }
+        },
+        {
+          "id": "legacy.mode_accessories.001",
+          "target": "categories/mode_accessories.json",
+          "alias": "ملابس نسائية",
+          "derja": {
+            "arabic": "الحوايج النسائية الكل",
+            "latin": null
+          },
+          "ar": "جميع الملابس النسائية",
+          "fr": "tous les vêtements pour femmes",
+          "source": {
+            "file": "backend/data/category_glossaries/mode_accessories.json",
+            "entry_index": 1
+          }
+        }
+      ],
+      "distinct_translation_sets": 1
+    }
+  ],
+  "conflicting_translations_or_concepts": [
+    {
+      "normalized_alias": "coat",
+      "occurrences": [
+        {
+          "id": "legacy.clothes_glossary.007",
+          "target": "categories/mode_accessories.json",
+          "alias": "coat",
+          "derja": {
+            "arabic": "جاكيت",
+            "latin": null
+          },
+          "ar": "سترة",
+          "fr": "veste",
+          "source": {
+            "file": "backend/data/clothes_glossary.json",
+            "entry_index": 7
+          }
+        },
+        {
+          "id": "legacy.clothes_glossary.008",
+          "target": "categories/mode_accessories.json",
+          "alias": "coat",
+          "derja": {
+            "arabic": "مانطو",
+            "latin": null
+          },
+          "ar": "معطف",
+          "fr": "manteau",
+          "source": {
+            "file": "backend/data/clothes_glossary.json",
+            "entry_index": 8
+          }
+        }
+      ],
+      "distinct_translation_sets": 2
+    },
+    {
+      "normalized_alias": "lait",
+      "occurrences": [
+        {
+          "id": "legacy.translation_glossary.006",
+          "target": "categories/grocery_food.json",
+          "alias": "lait",
+          "derja": {
+            "arabic": "حليب",
+            "latin": null
+          },
+          "ar": "حليب",
+          "fr": "lait",
+          "source": {
+            "file": "backend/data/translation_glossary.json",
+            "entry_index": 6
+          }
+        },
+        {
+          "id": "legacy.translation_glossary.009",
+          "target": "categories/grocery_food.json",
+          "alias": "lait",
+          "derja": {
+            "arabic": "حليبة",
+            "latin": null
+          },
+          "ar": "حليب",
+          "fr": "lait",
+          "source": {
+            "file": "backend/data/translation_glossary.json",
+            "entry_index": 9
+          }
+        },
+        {
+          "id": "legacy.grocery_food.000",
+          "target": "categories/grocery_food.json",
+          "alias": "lait",
+          "derja": {
+            "arabic": "حليب",
+            "latin": null
+          },
+          "ar": "حليب",
+          "fr": "lait",
+          "source": {
+            "file": "backend/data/category_glossaries/grocery_food.json",
+            "entry_index": 0
+          }
+        }
+      ],
+      "distinct_translation_sets": 2
+    },
+    {
+      "normalized_alias": "milk",
+      "occurrences": [
+        {
+          "id": "legacy.translation_glossary.006",
+          "target": "categories/grocery_food.json",
+          "alias": "milk",
+          "derja": {
+            "arabic": "حليب",
+            "latin": null
+          },
+          "ar": "حليب",
+          "fr": "lait",
+          "source": {
+            "file": "backend/data/translation_glossary.json",
+            "entry_index": 6
+          }
+        },
+        {
+          "id": "legacy.translation_glossary.009",
+          "target": "categories/grocery_food.json",
+          "alias": "milk",
+          "derja": {
+            "arabic": "حليبة",
+            "latin": null
+          },
+          "ar": "حليب",
+          "fr": "lait",
+          "source": {
+            "file": "backend/data/translation_glossary.json",
+            "entry_index": 9
+          }
+        },
+        {
+          "id": "legacy.grocery_food.000",
+          "target": "categories/grocery_food.json",
+          "alias": "milk",
+          "derja": {
+            "arabic": "حليب",
+            "latin": null
+          },
+          "ar": "حليب",
+          "fr": "lait",
+          "source": {
+            "file": "backend/data/category_glossaries/grocery_food.json",
+            "entry_index": 0
+          }
+        }
+      ],
+      "distinct_translation_sets": 2
+    },
+    {
+      "normalized_alias": "mini",
+      "occurrences": [
+        {
+          "id": "legacy.translation_glossary.076",
+          "target": "categories/mode_accessories.json",
+          "alias": "mini",
+          "derja": {
+            "arabic": "ميني",
+            "latin": null
+          },
+          "ar": "صغيرة",
+          "fr": "mini",
+          "source": {
+            "file": "backend/data/translation_glossary.json",
+            "entry_index": 76
+          }
+        },
+        {
+          "id": "legacy.clothes_glossary.023",
+          "target": "categories/mode_accessories.json",
+          "alias": "mini",
+          "derja": {
+            "arabic": "ميني",
+            "latin": null
+          },
+          "ar": "صغير",
+          "fr": "mini",
+          "source": {
+            "file": "backend/data/clothes_glossary.json",
+            "entry_index": 23
+          }
+        },
+        {
+          "id": "legacy.fashion_glossary.014",
+          "target": "categories/mode_accessories.json",
+          "alias": "mini",
+          "derja": {
+            "arabic": "ميني",
+            "latin": null
+          },
+          "ar": "صغير",
+          "fr": "mini",
+          "source": {
+            "file": "frontend/data/fashion_glossary.json",
+            "entry_index": 14
+          }
+        },
+        {
+          "id": "legacy.mode_accessories.014",
+          "target": "categories/mode_accessories.json",
+          "alias": "mini",
+          "derja": {
+            "arabic": "ميني",
+            "latin": null
+          },
+          "ar": "صغير",
+          "fr": "mini",
+          "source": {
+            "file": "backend/data/category_glossaries/mode_accessories.json",
+            "entry_index": 14
+          }
+        },
+        {
+          "id": "legacy.other.003",
+          "target": "categories/other.json",
+          "alias": "mini",
+          "derja": {
+            "arabic": "ميني",
+            "latin": null
+          },
+          "ar": "صغير",
+          "fr": "mini",
+          "source": {
+            "file": "backend/data/category_glossaries/other.json",
+            "entry_index": 3
+          }
+        }
+      ],
+      "distinct_translation_sets": 2
+    },
+    {
+      "normalized_alias": "petite",
+      "occurrences": [
+        {
+          "id": "legacy.clothes_glossary.025",
+          "target": "common.json",
+          "alias": "petite",
+          "derja": {
+            "arabic": "صغير",
+            "latin": null
+          },
+          "ar": "صغير",
+          "fr": "petit",
+          "source": {
+            "file": "backend/data/clothes_glossary.json",
+            "entry_index": 25
+          }
+        },
+        {
+          "id": "legacy.translation_glossary.076",
+          "target": "categories/mode_accessories.json",
+          "alias": "petite",
+          "derja": {
+            "arabic": "ميني",
+            "latin": null
+          },
+          "ar": "صغيرة",
+          "fr": "mini",
+          "source": {
+            "file": "backend/data/translation_glossary.json",
+            "entry_index": 76
+          }
+        },
+        {
+          "id": "legacy.other.005",
+          "target": "categories/other.json",
+          "alias": "petite",
+          "derja": {
+            "arabic": "صغير",
+            "latin": null
+          },
+          "ar": "صغير",
+          "fr": "petit",
+          "source": {
+            "file": "backend/data/category_glossaries/other.json",
+            "entry_index": 5
+          }
+        }
+      ],
+      "distinct_translation_sets": 2
+    },
+    {
+      "normalized_alias": "promo",
+      "occurrences": [
+        {
+          "id": "legacy.translation_glossary.058",
+          "target": "promotions.json",
+          "alias": "promo",
+          "derja": {
+            "arabic": "عرض",
+            "latin": null
+          },
+          "ar": "عرض",
+          "fr": "promotion",
+          "source": {
+            "file": "backend/data/translation_glossary.json",
+            "entry_index": 58
+          }
+        },
+        {
+          "id": "legacy.clothes_glossary.035",
+          "target": "promotions.json",
+          "alias": "promo",
+          "derja": {
+            "arabic": "تخفيضات",
+            "latin": null
+          },
+          "ar": "تخفيضات",
+          "fr": "promotion",
+          "source": {
+            "file": "backend/data/clothes_glossary.json",
+            "entry_index": 35
+          }
+        },
+        {
+          "id": "legacy.fashion_glossary.015",
+          "target": "promotions.json",
+          "alias": "promo",
+          "derja": {
+            "arabic": "تخفيضات",
+            "latin": null
+          },
+          "ar": "تخفيضات",
+          "fr": "promotion",
+          "source": {
+            "file": "frontend/data/fashion_glossary.json",
+            "entry_index": 15
+          }
+        },
+        {
+          "id": "legacy.mode_accessories.015",
+          "target": "categories/mode_accessories.json",
+          "alias": "promo",
+          "derja": {
+            "arabic": "تخفيضات",
+            "latin": null
+          },
+          "ar": "تخفيضات",
+          "fr": "promotion",
+          "source": {
+            "file": "backend/data/category_glossaries/mode_accessories.json",
+            "entry_index": 15
+          }
+        },
+        {
+          "id": "legacy.other.001",
+          "target": "categories/other.json",
+          "alias": "promo",
+          "derja": {
+            "arabic": "عرض",
+            "latin": null
+          },
+          "ar": "عرض",
+          "fr": "promotion",
+          "source": {
+            "file": "backend/data/category_glossaries/other.json",
+            "entry_index": 1
+          }
+        }
+      ],
+      "distinct_translation_sets": 2
+    },
+    {
+      "normalized_alias": "promotion",
+      "occurrences": [
+        {
+          "id": "legacy.translation_glossary.058",
+          "target": "promotions.json",
+          "alias": "promotion",
+          "derja": {
+            "arabic": "عرض",
+            "latin": null
+          },
+          "ar": "عرض",
+          "fr": "promotion",
+          "source": {
+            "file": "backend/data/translation_glossary.json",
+            "entry_index": 58
+          }
+        },
+        {
+          "id": "legacy.clothes_glossary.035",
+          "target": "promotions.json",
+          "alias": "promotion",
+          "derja": {
+            "arabic": "تخفيضات",
+            "latin": null
+          },
+          "ar": "تخفيضات",
+          "fr": "promotion",
+          "source": {
+            "file": "backend/data/clothes_glossary.json",
+            "entry_index": 35
+          }
+        },
+        {
+          "id": "legacy.fashion_glossary.015",
+          "target": "promotions.json",
+          "alias": "promotion",
+          "derja": {
+            "arabic": "تخفيضات",
+            "latin": null
+          },
+          "ar": "تخفيضات",
+          "fr": "promotion",
+          "source": {
+            "file": "frontend/data/fashion_glossary.json",
+            "entry_index": 15
+          }
+        },
+        {
+          "id": "legacy.mode_accessories.015",
+          "target": "categories/mode_accessories.json",
+          "alias": "promotion",
+          "derja": {
+            "arabic": "تخفيضات",
+            "latin": null
+          },
+          "ar": "تخفيضات",
+          "fr": "promotion",
+          "source": {
+            "file": "backend/data/category_glossaries/mode_accessories.json",
+            "entry_index": 15
+          }
+        },
+        {
+          "id": "legacy.other.001",
+          "target": "categories/other.json",
+          "alias": "promotion",
+          "derja": {
+            "arabic": "عرض",
+            "latin": null
+          },
+          "ar": "عرض",
+          "fr": "promotion",
+          "source": {
+            "file": "backend/data/category_glossaries/other.json",
+            "entry_index": 1
+          }
+        }
+      ],
+      "distinct_translation_sets": 2
+    },
+    {
+      "normalized_alias": "sale",
+      "occurrences": [
+        {
+          "id": "legacy.translation_glossary.062",
+          "target": "promotions.json",
+          "alias": "sale",
+          "derja": {
+            "arabic": "تخفيضات",
+            "latin": null
+          },
+          "ar": "تخفيضات",
+          "fr": "soldes",
+          "source": {
+            "file": "backend/data/translation_glossary.json",
+            "entry_index": 62
+          }
+        },
+        {
+          "id": "legacy.clothes_glossary.035",
+          "target": "promotions.json",
+          "alias": "sale",
+          "derja": {
+            "arabic": "تخفيضات",
+            "latin": null
+          },
+          "ar": "تخفيضات",
+          "fr": "promotion",
+          "source": {
+            "file": "backend/data/clothes_glossary.json",
+            "entry_index": 35
+          }
+        }
+      ],
+      "distinct_translation_sets": 2
+    },
+    {
+      "normalized_alias": "solde",
+      "occurrences": [
+        {
+          "id": "legacy.translation_glossary.062",
+          "target": "promotions.json",
+          "alias": "solde",
+          "derja": {
+            "arabic": "تخفيضات",
+            "latin": null
+          },
+          "ar": "تخفيضات",
+          "fr": "soldes",
+          "source": {
+            "file": "backend/data/translation_glossary.json",
+            "entry_index": 62
+          }
+        },
+        {
+          "id": "legacy.clothes_glossary.035",
+          "target": "promotions.json",
+          "alias": "solde",
+          "derja": {
+            "arabic": "تخفيضات",
+            "latin": null
+          },
+          "ar": "تخفيضات",
+          "fr": "promotion",
+          "source": {
+            "file": "backend/data/clothes_glossary.json",
+            "entry_index": 35
+          }
+        }
+      ],
+      "distinct_translation_sets": 2
+    },
+    {
+      "normalized_alias": "soldes",
+      "occurrences": [
+        {
+          "id": "legacy.translation_glossary.062",
+          "target": "promotions.json",
+          "alias": "soldes",
+          "derja": {
+            "arabic": "تخفيضات",
+            "latin": null
+          },
+          "ar": "تخفيضات",
+          "fr": "soldes",
+          "source": {
+            "file": "backend/data/translation_glossary.json",
+            "entry_index": 62
+          }
+        },
+        {
+          "id": "legacy.clothes_glossary.035",
+          "target": "promotions.json",
+          "alias": "soldes",
+          "derja": {
+            "arabic": "تخفيضات",
+            "latin": null
+          },
+          "ar": "تخفيضات",
+          "fr": "promotion",
+          "source": {
+            "file": "backend/data/clothes_glossary.json",
+            "entry_index": 35
+          }
+        },
+        {
+          "id": "legacy.fashion_glossary.015",
+          "target": "promotions.json",
+          "alias": "soldes",
+          "derja": {
+            "arabic": "تخفيضات",
+            "latin": null
+          },
+          "ar": "تخفيضات",
+          "fr": "promotion",
+          "source": {
+            "file": "frontend/data/fashion_glossary.json",
+            "entry_index": 15
+          }
+        },
+        {
+          "id": "legacy.mode_accessories.015",
+          "target": "categories/mode_accessories.json",
+          "alias": "soldes",
+          "derja": {
+            "arabic": "تخفيضات",
+            "latin": null
+          },
+          "ar": "تخفيضات",
+          "fr": "promotion",
+          "source": {
+            "file": "backend/data/category_glossaries/mode_accessories.json",
+            "entry_index": 15
+          }
+        }
+      ],
+      "distinct_translation_sets": 2
+    },
+    {
+      "normalized_alias": "تخفيض",
+      "occurrences": [
+        {
+          "id": "legacy.translation_glossary.059",
+          "target": "promotions.json",
+          "alias": "تخفيض",
+          "derja": {
+            "arabic": "تخفيض",
+            "latin": null
+          },
+          "ar": "خصم",
+          "fr": "réduction",
+          "source": {
+            "file": "backend/data/translation_glossary.json",
+            "entry_index": 59
+          }
+        },
+        {
+          "id": "legacy.clothes_glossary.035",
+          "target": "promotions.json",
+          "alias": "تخفيض",
+          "derja": {
+            "arabic": "تخفيضات",
+            "latin": null
+          },
+          "ar": "تخفيضات",
+          "fr": "promotion",
+          "source": {
+            "file": "backend/data/clothes_glossary.json",
+            "entry_index": 35
+          }
+        },
+        {
+          "id": "legacy.other.001",
+          "target": "categories/other.json",
+          "alias": "تخفيض",
+          "derja": {
+            "arabic": "عرض",
+            "latin": null
+          },
+          "ar": "عرض",
+          "fr": "promotion",
+          "source": {
+            "file": "backend/data/category_glossaries/other.json",
+            "entry_index": 1
+          }
+        }
+      ],
+      "distinct_translation_sets": 3
+    },
+    {
+      "normalized_alias": "حليب",
+      "occurrences": [
+        {
+          "id": "legacy.translation_glossary.006",
+          "target": "categories/grocery_food.json",
+          "alias": "حليب",
+          "derja": {
+            "arabic": "حليب",
+            "latin": null
+          },
+          "ar": "حليب",
+          "fr": "lait",
+          "source": {
+            "file": "backend/data/translation_glossary.json",
+            "entry_index": 6
+          }
+        },
+        {
+          "id": "legacy.translation_glossary.009",
+          "target": "categories/grocery_food.json",
+          "alias": "حليب",
+          "derja": {
+            "arabic": "حليبة",
+            "latin": null
+          },
+          "ar": "حليب",
+          "fr": "lait",
+          "source": {
+            "file": "backend/data/translation_glossary.json",
+            "entry_index": 9
+          }
+        },
+        {
+          "id": "legacy.grocery_food.000",
+          "target": "categories/grocery_food.json",
+          "alias": "حليب",
+          "derja": {
+            "arabic": "حليب",
+            "latin": null
+          },
+          "ar": "حليب",
+          "fr": "lait",
+          "source": {
+            "file": "backend/data/category_glossaries/grocery_food.json",
+            "entry_index": 0
+          }
+        }
+      ],
+      "distinct_translation_sets": 2
+    },
+    {
+      "normalized_alias": "سبادري",
+      "occurrences": [
+        {
+          "id": "legacy.clothes_glossary.013",
+          "target": "categories/shoes.json",
+          "alias": "سبادري",
+          "derja": {
+            "arabic": "سبادري",
+            "latin": null
+          },
+          "ar": "حذاء رياضي",
+          "fr": "baskets",
+          "source": {
+            "file": "backend/data/clothes_glossary.json",
+            "entry_index": 13
+          }
+        },
+        {
+          "id": "legacy.sport_leisure.002",
+          "target": "categories/sport_leisure.json",
+          "alias": "سبادري",
+          "derja": {
+            "arabic": "سبادري",
+            "latin": null
+          },
+          "ar": "حذاء رياضي",
+          "fr": "chaussures de sport",
+          "source": {
+            "file": "backend/data/category_glossaries/sport_leisure.json",
+            "entry_index": 2
+          }
+        }
+      ],
+      "distinct_translation_sets": 2
+    },
+    {
+      "normalized_alias": "سباط",
+      "occurrences": [
+        {
+          "id": "legacy.clothes_glossary.012",
+          "target": "categories/shoes.json",
+          "alias": "سباط",
+          "derja": {
+            "arabic": "سباط",
+            "latin": null
+          },
+          "ar": "أحذية",
+          "fr": "chaussures",
+          "source": {
+            "file": "backend/data/clothes_glossary.json",
+            "entry_index": 12
+          }
+        },
+        {
+          "id": "legacy.fashion_glossary.012",
+          "target": "categories/shoes.json",
+          "alias": "سباط",
+          "derja": {
+            "arabic": "سباط",
+            "latin": null
+          },
+          "ar": "أحذية",
+          "fr": "chaussures",
+          "source": {
+            "file": "frontend/data/fashion_glossary.json",
+            "entry_index": 12
+          }
+        },
+        {
+          "id": "legacy.mode_accessories.012",
+          "target": "categories/shoes.json",
+          "alias": "سباط",
+          "derja": {
+            "arabic": "سباط",
+            "latin": null
+          },
+          "ar": "أحذية",
+          "fr": "chaussures",
+          "source": {
+            "file": "backend/data/category_glossaries/mode_accessories.json",
+            "entry_index": 12
+          }
+        },
+        {
+          "id": "legacy.business_categories.009",
+          "target": "categories/shoes.json",
+          "alias": "سباط",
+          "derja": {
+            "arabic": null,
+            "latin": "sabbat"
+          },
+          "ar": "محل أحذية",
+          "fr": "magasin de chaussures",
+          "source": {
+            "file": "backend/data/business_categories.json",
+            "entry_index": 9
+          }
+        }
+      ],
+      "distinct_translation_sets": 2
+    },
+    {
+      "normalized_alias": "صغيرة",
+      "occurrences": [
+        {
+          "id": "legacy.clothes_glossary.025",
+          "target": "common.json",
+          "alias": "صغيرة",
+          "derja": {
+            "arabic": "صغير",
+            "latin": null
+          },
+          "ar": "صغير",
+          "fr": "petit",
+          "source": {
+            "file": "backend/data/clothes_glossary.json",
+            "entry_index": 25
+          }
+        },
+        {
+          "id": "legacy.translation_glossary.076",
+          "target": "categories/mode_accessories.json",
+          "alias": "صغيرة",
+          "derja": {
+            "arabic": "ميني",
+            "latin": null
+          },
+          "ar": "صغيرة",
+          "fr": "mini",
+          "source": {
+            "file": "backend/data/translation_glossary.json",
+            "entry_index": 76
+          }
+        },
+        {
+          "id": "legacy.other.005",
+          "target": "categories/other.json",
+          "alias": "صغيرة",
+          "derja": {
+            "arabic": "صغير",
+            "latin": null
+          },
+          "ar": "صغير",
+          "fr": "petit",
+          "source": {
+            "file": "backend/data/category_glossaries/other.json",
+            "entry_index": 5
+          }
+        }
+      ],
+      "distinct_translation_sets": 2
+    },
+    {
+      "normalized_alias": "فستان",
+      "occurrences": [
+        {
+          "id": "legacy.clothes_glossary.005",
+          "target": "categories/mode_accessories.json",
+          "alias": "فستان",
+          "derja": {
+            "arabic": "فستان",
+            "latin": null
+          },
+          "ar": "فستان",
+          "fr": "robe",
+          "source": {
+            "file": "backend/data/clothes_glossary.json",
+            "entry_index": 5
+          }
+        },
+        {
+          "id": "legacy.fashion_glossary.002",
+          "target": "categories/mode_accessories.json",
+          "alias": "فستان",
+          "derja": {
+            "arabic": "فساتين",
+            "latin": null
+          },
+          "ar": "فساتين",
+          "fr": "robes",
+          "source": {
+            "file": "frontend/data/fashion_glossary.json",
+            "entry_index": 2
+          }
+        },
+        {
+          "id": "legacy.fashion_glossary.010",
+          "target": "categories/mode_accessories.json",
+          "alias": "فستان",
+          "derja": {
+            "arabic": "فستان",
+            "latin": null
+          },
+          "ar": "فستان",
+          "fr": "robe",
+          "source": {
+            "file": "frontend/data/fashion_glossary.json",
+            "entry_index": 10
+          }
+        },
+        {
+          "id": "legacy.mode_accessories.002",
+          "target": "categories/mode_accessories.json",
+          "alias": "فستان",
+          "derja": {
+            "arabic": "فساتين",
+            "latin": null
+          },
+          "ar": "فساتين",
+          "fr": "robes",
+          "source": {
+            "file": "backend/data/category_glossaries/mode_accessories.json",
+            "entry_index": 2
+          }
+        },
+        {
+          "id": "legacy.mode_accessories.010",
+          "target": "categories/mode_accessories.json",
+          "alias": "فستان",
+          "derja": {
+            "arabic": "فستان",
+            "latin": null
+          },
+          "ar": "فستان",
+          "fr": "robe",
+          "source": {
+            "file": "backend/data/category_glossaries/mode_accessories.json",
+            "entry_index": 10
+          }
+        }
+      ],
+      "distinct_translation_sets": 2
+    },
+    {
+      "normalized_alias": "ميني",
+      "occurrences": [
+        {
+          "id": "legacy.translation_glossary.076",
+          "target": "categories/mode_accessories.json",
+          "alias": "ميني",
+          "derja": {
+            "arabic": "ميني",
+            "latin": null
+          },
+          "ar": "صغيرة",
+          "fr": "mini",
+          "source": {
+            "file": "backend/data/translation_glossary.json",
+            "entry_index": 76
+          }
+        },
+        {
+          "id": "legacy.clothes_glossary.023",
+          "target": "categories/mode_accessories.json",
+          "alias": "ميني",
+          "derja": {
+            "arabic": "ميني",
+            "latin": null
+          },
+          "ar": "صغير",
+          "fr": "mini",
+          "source": {
+            "file": "backend/data/clothes_glossary.json",
+            "entry_index": 23
+          }
+        },
+        {
+          "id": "legacy.fashion_glossary.014",
+          "target": "categories/mode_accessories.json",
+          "alias": "ميني",
+          "derja": {
+            "arabic": "ميني",
+            "latin": null
+          },
+          "ar": "صغير",
+          "fr": "mini",
+          "source": {
+            "file": "frontend/data/fashion_glossary.json",
+            "entry_index": 14
+          }
+        },
+        {
+          "id": "legacy.mode_accessories.014",
+          "target": "categories/mode_accessories.json",
+          "alias": "ميني",
+          "derja": {
+            "arabic": "ميني",
+            "latin": null
+          },
+          "ar": "صغير",
+          "fr": "mini",
+          "source": {
+            "file": "backend/data/category_glossaries/mode_accessories.json",
+            "entry_index": 14
+          }
+        },
+        {
+          "id": "legacy.other.003",
+          "target": "categories/other.json",
+          "alias": "ميني",
+          "derja": {
+            "arabic": "ميني",
+            "latin": null
+          },
+          "ar": "صغير",
+          "fr": "mini",
+          "source": {
+            "file": "backend/data/category_glossaries/other.json",
+            "entry_index": 3
+          }
+        }
+      ],
+      "distinct_translation_sets": 2
+    }
+  ]
+}

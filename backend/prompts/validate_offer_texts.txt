@@ -1,0 +1,10 @@
+Compare each French, Arabic and Tunisian Derja text with the immutable offer facts.
+Check products, quantities, prices, promotion mechanics, dates and conditions.
+Return failed with a finding for every unsupported, omitted or changed commercial
+fact. Return passed only when every language preserves the same facts and adds none.
+Do not infer facts from vocabulary examples or world knowledge. The source facts are
+the complete allowed set. Quote the exact evidence from the generated language.
+Return only JSON matching the supplied schema.
+
+Immutable facts: {facts}
+Texts: {texts}

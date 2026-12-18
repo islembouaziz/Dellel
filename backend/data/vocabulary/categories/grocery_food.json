@@ -1,0 +1,1481 @@
+{
+  "schema_version": "1.0",
+  "scope": "category:grocery_food",
+  "entries": [
+    {
+      "id": "legacy.translation_glossary.000",
+      "kind": "product_or_food_term",
+      "aliases": [
+        {
+          "text": "gezoz",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "gazouz",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "gazoz",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "gazouze",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "soda",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "soft drink",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "boisson gazeuse",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "boisson gazeuses",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "مشروب غازي",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "مشروبات غازية",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "غازوز",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "قازوز",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "غازية",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "غازوز",
+        "latin": null
+      },
+      "ar": "مشروب غازي",
+      "fr": "boisson gazeuse",
+      "en": null,
+      "category": "grocery_food",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/translation_glossary.json",
+        "entry_index": 0
+      }
+    },
+    {
+      "id": "legacy.translation_glossary.004",
+      "kind": "product_or_food_term",
+      "aliases": [
+        {
+          "text": "ma",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "mé",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "may",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "eau",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "water",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "ماء",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "ما",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "ما",
+        "latin": null
+      },
+      "ar": "ماء",
+      "fr": "eau",
+      "en": null,
+      "category": "grocery_food",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/translation_glossary.json",
+        "entry_index": 4
+      }
+    },
+    {
+      "id": "legacy.translation_glossary.006",
+      "kind": "product_or_food_term",
+      "aliases": [
+        {
+          "text": "7lib",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "hlib",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "halib",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "lait",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "milk",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "حليب",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "حليب",
+        "latin": null
+      },
+      "ar": "حليب",
+      "fr": "lait",
+      "en": null,
+      "category": "grocery_food",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/translation_glossary.json",
+        "entry_index": 6
+      }
+    },
+    {
+      "id": "legacy.translation_glossary.007",
+      "kind": "product_or_food_term",
+      "aliases": [
+        {
+          "text": "5obz",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "khobz",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "khobze",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "pain",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "bread",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "خبز",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "خبزة",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "خبز",
+        "latin": null
+      },
+      "ar": "خبز",
+      "fr": "pain",
+      "en": null,
+      "category": "grocery_food",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/translation_glossary.json",
+        "entry_index": 7
+      }
+    },
+    {
+      "id": "legacy.translation_glossary.008",
+      "kind": "product_or_food_term",
+      "aliases": [
+        {
+          "text": "9ahwa",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "kahwa",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "qahwa",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "café",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "cafe",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "coffee",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "قهوة",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "قهوة",
+        "latin": null
+      },
+      "ar": "قهوة",
+      "fr": "café",
+      "en": null,
+      "category": "grocery_food",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/translation_glossary.json",
+        "entry_index": 8
+      }
+    },
+    {
+      "id": "legacy.translation_glossary.009",
+      "kind": "product_or_food_term",
+      "aliases": [
+        {
+          "text": "7liba",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "hliba",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "lait",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "milk",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "حليبة",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "حليب",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "حليبة",
+        "latin": null
+      },
+      "ar": "حليب",
+      "fr": "lait",
+      "en": null,
+      "category": "grocery_food",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/translation_glossary.json",
+        "entry_index": 9
+      }
+    },
+    {
+      "id": "legacy.translation_glossary.010",
+      "kind": "product_or_food_term",
+      "aliases": [
+        {
+          "text": "3asira",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "assira",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "3sir",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "jus",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "juice",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "عصير",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "عصير",
+        "latin": null
+      },
+      "ar": "عصير",
+      "fr": "jus",
+      "en": null,
+      "category": "grocery_food",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/translation_glossary.json",
+        "entry_index": 10
+      }
+    },
+    {
+      "id": "legacy.translation_glossary.011",
+      "kind": "product_or_food_term",
+      "aliases": [
+        {
+          "text": "tfa7",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "teffe7",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "pomme",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "apple",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "تفاح",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "تفاح",
+        "latin": null
+      },
+      "ar": "تفاح",
+      "fr": "pomme",
+      "en": null,
+      "category": "grocery_food",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/translation_glossary.json",
+        "entry_index": 11
+      }
+    },
+    {
+      "id": "legacy.translation_glossary.012",
+      "kind": "product_or_food_term",
+      "aliases": [
+        {
+          "text": "mouz",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "moz",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "banane",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "banana",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "موز",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "موز",
+        "latin": null
+      },
+      "ar": "موز",
+      "fr": "banane",
+      "en": null,
+      "category": "grocery_food",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/translation_glossary.json",
+        "entry_index": 12
+      }
+    },
+    {
+      "id": "legacy.translation_glossary.013",
+      "kind": "product_or_food_term",
+      "aliases": [
+        {
+          "text": "batata",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "patata",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "pomme de terre",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "potato",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "potatoes",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "بطاطا",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "بطاطس",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "بطاطا",
+        "latin": null
+      },
+      "ar": "بطاطا",
+      "fr": "pomme de terre",
+      "en": null,
+      "category": "grocery_food",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/translation_glossary.json",
+        "entry_index": 13
+      }
+    },
+    {
+      "id": "legacy.translation_glossary.014",
+      "kind": "product_or_food_term",
+      "aliases": [
+        {
+          "text": "3dham",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "3dhem",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "بيض",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "عظم",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "œuf",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "oeuf",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "oeufs",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "egg",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "eggs",
+          "language": "und",
+          "script": "latin"
+        }
+      ],
+      "derja": {
+        "arabic": "عظم",
+        "latin": null
+      },
+      "ar": "بيض",
+      "fr": "œufs",
+      "en": null,
+      "category": "grocery_food",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/translation_glossary.json",
+        "entry_index": 14
+      }
+    },
+    {
+      "id": "legacy.translation_glossary.016",
+      "kind": "product_or_food_term",
+      "aliases": [
+        {
+          "text": "djaj",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "jaj",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "jaaj",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "poulet",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "chicken",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "دجاج",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "دجاج",
+        "latin": null
+      },
+      "ar": "دجاج",
+      "fr": "poulet",
+      "en": null,
+      "category": "grocery_food",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/translation_glossary.json",
+        "entry_index": 16
+      }
+    },
+    {
+      "id": "legacy.translation_glossary.017",
+      "kind": "product_or_food_term",
+      "aliases": [
+        {
+          "text": "fromage",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "fromaj",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "cheese",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "جبن",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "فرماج",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "فرماج",
+        "latin": null
+      },
+      "ar": "جبن",
+      "fr": "fromage",
+      "en": null,
+      "category": "grocery_food",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/translation_glossary.json",
+        "entry_index": 17
+      }
+    },
+    {
+      "id": "legacy.translation_glossary.019",
+      "kind": "product_or_food_term",
+      "aliases": [
+        {
+          "text": "sokkar",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "sukar",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "sucre",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "sugar",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "سكر",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "سكر",
+        "latin": null
+      },
+      "ar": "سكر",
+      "fr": "sucre",
+      "en": null,
+      "category": "grocery_food",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/translation_glossary.json",
+        "entry_index": 19
+      }
+    },
+    {
+      "id": "legacy.translation_glossary.020",
+      "kind": "product_or_food_term",
+      "aliases": [
+        {
+          "text": "mel7",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "mil7",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "sel",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "salt",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "ملح",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "ملح",
+        "latin": null
+      },
+      "ar": "ملح",
+      "fr": "sel",
+      "en": null,
+      "category": "grocery_food",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/translation_glossary.json",
+        "entry_index": 20
+      }
+    },
+    {
+      "id": "legacy.translation_glossary.021",
+      "kind": "product_or_food_term",
+      "aliases": [
+        {
+          "text": "zit",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "zayt",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "huile",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "oil",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "زيت",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "زيت",
+        "latin": null
+      },
+      "ar": "زيت",
+      "fr": "huile",
+      "en": null,
+      "category": "grocery_food",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/translation_glossary.json",
+        "entry_index": 21
+      }
+    },
+    {
+      "id": "legacy.translation_glossary.022",
+      "kind": "product_or_food_term",
+      "aliases": [
+        {
+          "text": "tomatem",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "tomate",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "tomatoes",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "tomato",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "طماطم",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "طماطم",
+        "latin": null
+      },
+      "ar": "طماطم",
+      "fr": "tomate",
+      "en": null,
+      "category": "grocery_food",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/translation_glossary.json",
+        "entry_index": 22
+      }
+    },
+    {
+      "id": "legacy.translation_glossary.023",
+      "kind": "product_or_food_term",
+      "aliases": [
+        {
+          "text": "bsal",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "basal",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "oignon",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "onion",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "onions",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "بصل",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "بصل",
+        "latin": null
+      },
+      "ar": "بصل",
+      "fr": "oignon",
+      "en": null,
+      "category": "grocery_food",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/translation_glossary.json",
+        "entry_index": 23
+      }
+    },
+    {
+      "id": "legacy.translation_glossary.024",
+      "kind": "product_or_food_term",
+      "aliases": [
+        {
+          "text": "felfel",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "filfil",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "poivron",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "pepper",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "bell pepper",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "فلفل",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "فلفل",
+        "latin": null
+      },
+      "ar": "فلفل",
+      "fr": "poivron",
+      "en": null,
+      "category": "grocery_food",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/translation_glossary.json",
+        "entry_index": 24
+      }
+    },
+    {
+      "id": "legacy.translation_glossary.048",
+      "kind": "product_or_food_term",
+      "aliases": [
+        {
+          "text": "viande",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "meat",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "لحوم",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "لحم",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "لحم",
+        "latin": null
+      },
+      "ar": "لحم",
+      "fr": "viande",
+      "en": null,
+      "category": "grocery_food",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/translation_glossary.json",
+        "entry_index": 48
+      }
+    },
+    {
+      "id": "legacy.translation_glossary.049",
+      "kind": "product_or_food_term",
+      "aliases": [
+        {
+          "text": "agneau",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "lamb",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "خروف",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "غنم",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "خروف",
+        "latin": null
+      },
+      "ar": "لحم غنم",
+      "fr": "agneau",
+      "en": null,
+      "category": "grocery_food",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/translation_glossary.json",
+        "entry_index": 49
+      }
+    },
+    {
+      "id": "legacy.translation_glossary.050",
+      "kind": "product_or_food_term",
+      "aliases": [
+        {
+          "text": "boeuf",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "bœuf",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "beef",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "لحم بقر",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "بقر",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "لحم بقري",
+        "latin": null
+      },
+      "ar": "لحم بقر",
+      "fr": "bœuf",
+      "en": null,
+      "category": "grocery_food",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/translation_glossary.json",
+        "entry_index": 50
+      }
+    },
+    {
+      "id": "legacy.grocery_food.000",
+      "kind": "product_or_category_term",
+      "aliases": [
+        {
+          "text": "lait",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "milk",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "حليب",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "7lib",
+          "language": "und",
+          "script": "latin"
+        }
+      ],
+      "derja": {
+        "arabic": "حليب",
+        "latin": null
+      },
+      "ar": "حليب",
+      "fr": "lait",
+      "en": null,
+      "category": "grocery_food",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/category_glossaries/grocery_food.json",
+        "entry_index": 0
+      }
+    },
+    {
+      "id": "legacy.grocery_food.001",
+      "kind": "product_or_category_term",
+      "aliases": [
+        {
+          "text": "eau",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "water",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "ماء",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "ما",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "ما",
+        "latin": null
+      },
+      "ar": "ماء",
+      "fr": "eau",
+      "en": null,
+      "category": "grocery_food",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/category_glossaries/grocery_food.json",
+        "entry_index": 1
+      }
+    },
+    {
+      "id": "legacy.grocery_food.002",
+      "kind": "product_or_category_term",
+      "aliases": [
+        {
+          "text": "huile d'olive",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "olive oil",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "زيت زيتون",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "زيت زيتون",
+        "latin": null
+      },
+      "ar": "زيت زيتون",
+      "fr": "huile d'olive",
+      "en": null,
+      "category": "grocery_food",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/category_glossaries/grocery_food.json",
+        "entry_index": 2
+      }
+    },
+    {
+      "id": "legacy.grocery_food.003",
+      "kind": "product_or_category_term",
+      "aliases": [
+        {
+          "text": "sucre",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "sugar",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "سكر",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "sokkar",
+          "language": "und",
+          "script": "latin"
+        }
+      ],
+      "derja": {
+        "arabic": "سكر",
+        "latin": null
+      },
+      "ar": "سكر",
+      "fr": "sucre",
+      "en": null,
+      "category": "grocery_food",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/category_glossaries/grocery_food.json",
+        "entry_index": 3
+      }
+    },
+    {
+      "id": "legacy.grocery_food.004",
+      "kind": "product_or_category_term",
+      "aliases": [
+        {
+          "text": "farine",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "flour",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "دقيق",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "فارينة",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "فارينة",
+        "latin": null
+      },
+      "ar": "دقيق",
+      "fr": "farine",
+      "en": null,
+      "category": "grocery_food",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/category_glossaries/grocery_food.json",
+        "entry_index": 4
+      }
+    },
+    {
+      "id": "legacy.grocery_food.005",
+      "kind": "product_or_category_term",
+      "aliases": [
+        {
+          "text": "tomate",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "tomato",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "طماطم",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "طماطم",
+        "latin": null
+      },
+      "ar": "طماطم",
+      "fr": "tomate",
+      "en": null,
+      "category": "grocery_food",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/category_glossaries/grocery_food.json",
+        "entry_index": 5
+      }
+    },
+    {
+      "id": "legacy.grocery_food.006",
+      "kind": "product_or_category_term",
+      "aliases": [
+        {
+          "text": "pomme de terre",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "potato",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "بطاطا",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "بطاطا",
+        "latin": null
+      },
+      "ar": "بطاطا",
+      "fr": "pomme de terre",
+      "en": null,
+      "category": "grocery_food",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/category_glossaries/grocery_food.json",
+        "entry_index": 6
+      }
+    },
+    {
+      "id": "legacy.grocery_food.007",
+      "kind": "product_or_category_term",
+      "aliases": [
+        {
+          "text": "œufs",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "oeufs",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "eggs",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "بيض",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "عظم",
+        "latin": null
+      },
+      "ar": "بيض",
+      "fr": "œufs",
+      "en": null,
+      "category": "grocery_food",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/category_glossaries/grocery_food.json",
+        "entry_index": 7
+      }
+    }
+  ]
+}

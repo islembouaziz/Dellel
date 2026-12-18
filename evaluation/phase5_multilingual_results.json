@@ -1,0 +1,125 @@
+{
+  "summary": {
+    "generated_at": "2026-12-18T19:36:05.955472+00:00",
+    "model": "qwen2.5:3b-instruct-q4_K_M",
+    "total_cases": 5,
+    "successful_cases": 5,
+    "failed_cases": 0,
+    "field_accuracy_pct": 92.0,
+    "missing_accuracy_pct": 80.0,
+    "offers_with_invention": 2,
+    "misleading_recall_pct": 100.0,
+    "omitted_facts": 14,
+    "invented_claims": 0,
+    "changed_mechanics": 3,
+    "date_fidelity_pct": 60.0,
+    "cross_language_consistency_pct": 0.0,
+    "validator_uncertain_cases": 0,
+    "repeats_per_case": 1,
+    "ollama_seed": 42,
+    "average_duration_s": 16.343225019983947,
+    "power_watts": 65.0,
+    "electricity_price_tnd_kwh": 0.414,
+    "estimated_energy_wh_per_offer": 0.29508600730526574,
+    "estimated_cost_tnd_per_offer": 0.00012216560702438001,
+    "estimated_monthly_cost_tnd": 0.0024433121404876003
+  },
+  "cases": [
+    {
+      "id": "vocab-ar-cafe-01",
+      "repeat": 1,
+      "status": "ok",
+      "field_matches": {
+        "products": true,
+        "price": true,
+        "discount": true,
+        "start_date": true,
+        "end_date": true
+      },
+      "missing_fields_match": true,
+      "expected_alert_types": [],
+      "actual_alert_types": [],
+      "unsupported_numbers": [],
+      "duration_s": 18.661
+    },
+    {
+      "id": "vocab-mixed-restaurant-02",
+      "repeat": 1,
+      "status": "ok",
+      "field_matches": {
+        "products": true,
+        "price": true,
+        "discount": true,
+        "start_date": true,
+        "end_date": true
+      },
+      "missing_fields_match": true,
+      "expected_alert_types": [],
+      "actual_alert_types": [],
+      "unsupported_numbers": [],
+      "duration_s": 14.4955
+    },
+    {
+      "id": "vocab-ar-grocery-03",
+      "repeat": 1,
+      "status": "ok",
+      "field_matches": {
+        "products": true,
+        "price": true,
+        "discount": true,
+        "start_date": true,
+        "end_date": true
+      },
+      "missing_fields_match": true,
+      "expected_alert_types": [],
+      "actual_alert_types": [
+        "unsupported"
+      ],
+      "unsupported_numbers": [
+        "1"
+      ],
+      "duration_s": 16.8962
+    },
+    {
+      "id": "vocab-mixed-clothing-04",
+      "repeat": 1,
+      "status": "ok",
+      "field_matches": {
+        "products": true,
+        "price": true,
+        "discount": true,
+        "start_date": false,
+        "end_date": false
+      },
+      "missing_fields_match": false,
+      "expected_alert_types": [],
+      "actual_alert_types": [
+        "missing"
+      ],
+      "unsupported_numbers": [],
+      "duration_s": 9.4203
+    },
+    {
+      "id": "vocab-derja-clothing-05",
+      "repeat": 1,
+      "status": "ok",
+      "field_matches": {
+        "products": true,
+        "price": true,
+        "discount": true,
+        "start_date": true,
+        "end_date": true
+      },
+      "missing_fields_match": true,
+      "expected_alert_types": [],
+      "actual_alert_types": [
+        "unsupported"
+      ],
+      "unsupported_numbers": [
+        "1",
+        "2"
+      ],
+      "duration_s": 22.2431
+    }
+  ]
+}

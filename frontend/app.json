@@ -1,0 +1,13 @@
+{
+  "expo": {
+    "name": "Dellel",
+    "slug": "dellel",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "web": {
+      "bundler": "metro"
+    }
+  }
+}

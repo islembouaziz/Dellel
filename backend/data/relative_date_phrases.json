@@ -1,0 +1,147 @@
+[
+  {
+    "aliases": [
+      "ce week-end",
+      "ce weekend",
+      "ce week end",
+      "fin de semaine",
+      "weekend",
+      "week-end",
+      "e5ir ssimana",
+      "e5ir simana",
+      "e5ir lssimana",
+      "e5ir lssimena",
+      "e5ir il jom3a",
+      "e5ir ljom3a",
+      "wekand",
+      "ويك اند",
+      "ويك-اند",
+      "ويكند",
+      "عطلة نهاية الأسبوع",
+      "نهاية الأسبوع",
+      "آخر الأسبوع",
+      "اخر الاسبوع",
+      "الويكاند"
+    ],
+    "fr": "ce week-end",
+    "ar": "نهاية الأسبوع",
+    "derja": "ويكند"
+  },
+  {
+    "aliases": [
+      "aujourd'hui",
+      "aujourdhui",
+      "ce soir",
+      "ce matin",
+      "lyoum",
+      "lyom",
+      "lyouma",
+      "lyoma",
+      "el youm",
+      "el youma",
+      "ken lyoum",
+      "ken lyom",
+      "ken lyouma",
+      "ken lyoma",
+      "ken el lyoum",
+      "ken el lyom",
+      "ken el lyouma",
+      "ken el lyoma",
+      "اليوم",
+      "الليلة"
+    ],
+    "fr": "aujourd'hui",
+    "ar": "اليوم",
+    "derja": "اليوم"
+  },
+  {
+    "aliases": [
+      "après-demain",
+      "apres-demain",
+      "après demain",
+      "apres demain",
+      "ba3d ghodwa",
+      "ba3d ghodwa",
+      "ba3d ghedwa",
+      "بعد غد",
+      "بعد غدوة"
+    ],
+    "fr": "après-demain",
+    "ar": "بعد غد",
+    "derja": "بعد غدوة"
+  },
+  {
+    "aliases": [
+      "demain",
+      "غدوة",
+      "غدا",
+      "غداً",
+      "غدًا",
+      "8odwa",
+      "ghodwa"
+    ],
+    "fr": "demain",
+    "ar": "غدا",
+    "derja": "غدوة"
+  },
+  {
+    "aliases": [
+      "cette semaine",
+      "هذا الأسبوع",
+      "هاذا الأسبوع",
+      "هذه الأسبوع",
+      "هاذي الأسبوع",
+      "هذا السيمانة",
+      "هاذا السيمانة",
+      "هذه السيمانة",
+      "هاذي السيمانة",
+      "hedhi ssimana",
+      "hedha ssimana",
+      "hedha simana",
+      "hedhi simana",
+      "hedhi jom3a",
+      "hedha jom3a"
+    ],
+    "fr": "cette semaine",
+    "ar": "هذا الأسبوع",
+    "derja": "هاذي السيمانة"
+  },
+  {
+    "aliases": [
+      "semaine prochaine",
+      "la semaine prochaine",
+      "الأسبوع الجاي",
+      "الأسبوع الجاية",
+      "الأسبوع القادم",
+      "الأسبوع المقبل",
+      "السيمانة الجاي",
+      "السيمانة الجاية",
+      "السيمانة القادم",
+      "السيمانة المقبل",
+      "osbo3 el jayi",
+      "osbo3 el jaya",
+      "osbo3 el kadim",
+      "osbo3 el mo9bil"
+    ],
+    "fr": "la semaine prochaine",
+    "ar": "الأسبوع القادم",
+    "derja": "السيمانة الجاية"
+  },
+  {
+    "type": "weekday_end",
+    "weekday": 6,
+    "aliases": [
+      "jusqu'à dimanche",
+      "jusqu’au dimanche",
+      "dimanche",
+      "نهار الأحد",
+      "نهار الحد",
+      "حتى نهار الأحد",
+      "حتى يوم الأحد",
+      "العرض متواصل حتى نهار الأحد"
+    ],
+    "fr": "jusqu’à dimanche",
+    "ar": "حتى يوم الأحد",
+    "derja": "حتى نهار الأحد"
+  }
+]

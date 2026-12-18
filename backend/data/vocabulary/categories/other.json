@@ -1,0 +1,273 @@
+{
+  "schema_version": "1.0",
+  "scope": "category:other",
+  "entries": [
+    {
+      "id": "legacy.other.000",
+      "kind": "common_commercial_term",
+      "aliases": [
+        {
+          "text": "nouveau",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "nouvelle",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "new",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "جديد",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "جديدة",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "جديد",
+        "latin": null
+      },
+      "ar": "جديد",
+      "fr": "nouveau",
+      "en": null,
+      "category": "other",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/category_glossaries/other.json",
+        "entry_index": 0
+      }
+    },
+    {
+      "id": "legacy.other.001",
+      "kind": "promotion_or_description",
+      "aliases": [
+        {
+          "text": "promotion",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "promo",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "offer",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "عرض",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "تخفيض",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "عرض",
+        "latin": null
+      },
+      "ar": "عرض",
+      "fr": "promotion",
+      "en": null,
+      "category": "other",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/category_glossaries/other.json",
+        "entry_index": 1
+      }
+    },
+    {
+      "id": "legacy.other.002",
+      "kind": "common_commercial_term",
+      "aliases": [
+        {
+          "text": "prix",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "price",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "سعر",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "سوم",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "سوم",
+        "latin": null
+      },
+      "ar": "سعر",
+      "fr": "prix",
+      "en": null,
+      "category": "other",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/category_glossaries/other.json",
+        "entry_index": 2
+      }
+    },
+    {
+      "id": "legacy.other.003",
+      "kind": "promotion_or_description",
+      "aliases": [
+        {
+          "text": "mini",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "ميني",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "ميني",
+        "latin": null
+      },
+      "ar": "صغير",
+      "fr": "mini",
+      "en": null,
+      "category": "other",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/category_glossaries/other.json",
+        "entry_index": 3
+      }
+    },
+    {
+      "id": "legacy.other.004",
+      "kind": "promotion_or_description",
+      "aliases": [
+        {
+          "text": "grand",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "grande",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "large",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "big",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "كبير",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "كبيرة",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "كبير",
+        "latin": null
+      },
+      "ar": "كبير",
+      "fr": "grand",
+      "en": null,
+      "category": "other",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/category_glossaries/other.json",
+        "entry_index": 4
+      }
+    },
+    {
+      "id": "legacy.other.005",
+      "kind": "promotion_or_description",
+      "aliases": [
+        {
+          "text": "petit",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "petite",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "small",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "صغير",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "صغيرة",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "صغير",
+        "latin": null
+      },
+      "ar": "صغير",
+      "fr": "petit",
+      "en": null,
+      "category": "other",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/category_glossaries/other.json",
+        "entry_index": 5
+      }
+    }
+  ]
+}

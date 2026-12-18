@@ -1,0 +1,421 @@
+{
+  "schema_version": "1.0",
+  "scope": "category:services",
+  "entries": [
+    {
+      "id": "legacy.translation_glossary.067",
+      "kind": "service_or_condition",
+      "aliases": [
+        {
+          "text": "livraison",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "delivery",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "توصيل",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "يوصل",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "توصيل",
+        "latin": null
+      },
+      "ar": "توصيل",
+      "fr": "livraison",
+      "en": null,
+      "category": "services",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/translation_glossary.json",
+        "entry_index": 67
+      }
+    },
+    {
+      "id": "legacy.translation_glossary.068",
+      "kind": "service_or_condition",
+      "aliases": [
+        {
+          "text": "à emporter",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "take away",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "takeaway",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "carry out",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "على الخارجي",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "باكش",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "tal5rij",
+          "language": "und",
+          "script": "latin"
+        }
+      ],
+      "derja": {
+        "arabic": "تيك أواي",
+        "latin": null
+      },
+      "ar": "للأخذ",
+      "fr": "à emporter",
+      "en": null,
+      "category": "services",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/translation_glossary.json",
+        "entry_index": 68
+      }
+    },
+    {
+      "id": "legacy.translation_glossary.069",
+      "kind": "service_or_condition",
+      "aliases": [
+        {
+          "text": "sur place",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "dine in",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "على البلاصة",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "في المحل",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "في البلاصة",
+        "latin": null
+      },
+      "ar": "في المحل",
+      "fr": "sur place",
+      "en": null,
+      "category": "services",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/translation_glossary.json",
+        "entry_index": 69
+      }
+    },
+    {
+      "id": "legacy.services.000",
+      "kind": "service",
+      "aliases": [
+        {
+          "text": "livraison",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "delivery",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "توصيل",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "توصيل",
+        "latin": null
+      },
+      "ar": "توصيل",
+      "fr": "livraison",
+      "en": null,
+      "category": "services",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/category_glossaries/services.json",
+        "entry_index": 0
+      }
+    },
+    {
+      "id": "legacy.services.001",
+      "kind": "service",
+      "aliases": [
+        {
+          "text": "réparation",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "reparation",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "repair",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "تصليح",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "تصليح",
+        "latin": null
+      },
+      "ar": "إصلاح",
+      "fr": "réparation",
+      "en": null,
+      "category": "services",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/category_glossaries/services.json",
+        "entry_index": 1
+      }
+    },
+    {
+      "id": "legacy.services.002",
+      "kind": "service",
+      "aliases": [
+        {
+          "text": "installation",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "installation service",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "تركيب",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "تركيب",
+        "latin": null
+      },
+      "ar": "تركيب",
+      "fr": "installation",
+      "en": null,
+      "category": "services",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/category_glossaries/services.json",
+        "entry_index": 2
+      }
+    },
+    {
+      "id": "legacy.services.003",
+      "kind": "service",
+      "aliases": [
+        {
+          "text": "nettoyage",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "cleaning",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "تنظيف",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "تنظيف",
+        "latin": null
+      },
+      "ar": "تنظيف",
+      "fr": "nettoyage",
+      "en": null,
+      "category": "services",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/category_glossaries/services.json",
+        "entry_index": 3
+      }
+    },
+    {
+      "id": "legacy.services.004",
+      "kind": "service",
+      "aliases": [
+        {
+          "text": "réservation",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "reservation",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "booking",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "حجز",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "حجز",
+        "latin": null
+      },
+      "ar": "حجز",
+      "fr": "réservation",
+      "en": null,
+      "category": "services",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/category_glossaries/services.json",
+        "entry_index": 4
+      }
+    },
+    {
+      "id": "legacy.services.005",
+      "kind": "promotion_or_condition",
+      "aliases": [
+        {
+          "text": "gratuit",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "free",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "مجاني",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "بلاش",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "بلاش",
+        "latin": null
+      },
+      "ar": "مجاني",
+      "fr": "gratuit",
+      "en": null,
+      "category": "services",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/category_glossaries/services.json",
+        "entry_index": 5
+      }
+    },
+    {
+      "id": "legacy.services.006",
+      "kind": "promotion_or_condition",
+      "aliases": [
+        {
+          "text": "sur rendez-vous",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "by appointment",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "بموعد",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "بموعد",
+        "latin": null
+      },
+      "ar": "بموعد",
+      "fr": "sur rendez-vous",
+      "en": null,
+      "category": "services",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/category_glossaries/services.json",
+        "entry_index": 6
+      }
+    }
+  ]
+}

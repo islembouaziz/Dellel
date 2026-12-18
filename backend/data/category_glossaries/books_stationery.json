@@ -1,0 +1,9 @@
+[
+  {"aliases":["livre","book","كتاب","kteb"],"fr":"livre","ar":"كتاب","derja":"كتاب"},
+  {"aliases":["roman","novel","رواية"],"fr":"roman","ar":"رواية","derja":"رواية"},
+  {"aliases":["cahier","notebook","كراس"],"fr":"cahier","ar":"كراس","derja":"كراس"},
+  {"aliases":["stylo","pen","قلم"],"fr":"stylo","ar":"قلم","derja":"قلم"},
+  {"aliases":["crayon","pencil","قلم رصاص"],"fr":"crayon","ar":"قلم رصاص","derja":"قلم رصاص"},
+  {"aliases":["cartable","school bag","محفظة","محفظة مدرسية"],"fr":"cartable","ar":"محفظة مدرسية","derja":"محفظة"},
+  {"aliases":["fournitures scolaires","school supplies","أدوات مدرسية"],"fr":"fournitures scolaires","ar":"أدوات مدرسية","derja":"أدوات مدرسية"}
+]

@@ -1,0 +1,9 @@
+[
+  {"aliases":["livraison","delivery","توصيل"],"fr":"livraison","ar":"توصيل","derja":"توصيل"},
+  {"aliases":["réparation","reparation","repair","تصليح"],"fr":"réparation","ar":"إصلاح","derja":"تصليح"},
+  {"aliases":["installation","installation service","تركيب"],"fr":"installation","ar":"تركيب","derja":"تركيب"},
+  {"aliases":["nettoyage","cleaning","تنظيف"],"fr":"nettoyage","ar":"تنظيف","derja":"تنظيف"},
+  {"aliases":["réservation","reservation","booking","حجز"],"fr":"réservation","ar":"حجز","derja":"حجز"},
+  {"aliases":["gratuit","free","مجاني","بلاش"],"fr":"gratuit","ar":"مجاني","derja":"بلاش"},
+  {"aliases":["sur rendez-vous","by appointment","بموعد"],"fr":"sur rendez-vous","ar":"بموعد","derja":"بموعد"}
+]

@@ -1,0 +1,275 @@
+{
+  "schema_version": "1.0",
+  "scope": "category:beauty_wellness",
+  "entries": [
+    {
+      "id": "legacy.beauty_wellness.000",
+      "kind": "service_or_product",
+      "aliases": [
+        {
+          "text": "shampooing",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "shampoo",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "شامبو",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "شامبو",
+        "latin": null
+      },
+      "ar": "شامبو",
+      "fr": "shampooing",
+      "en": null,
+      "category": "beauty_wellness",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/category_glossaries/beauty_wellness.json",
+        "entry_index": 0
+      }
+    },
+    {
+      "id": "legacy.beauty_wellness.001",
+      "kind": "service_or_product",
+      "aliases": [
+        {
+          "text": "parfum",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "perfume",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "عطر",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "عطر",
+        "latin": null
+      },
+      "ar": "عطر",
+      "fr": "parfum",
+      "en": null,
+      "category": "beauty_wellness",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/category_glossaries/beauty_wellness.json",
+        "entry_index": 1
+      }
+    },
+    {
+      "id": "legacy.beauty_wellness.002",
+      "kind": "service_or_product",
+      "aliases": [
+        {
+          "text": "crème",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "creme",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "cream",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "كريم",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "كريم",
+        "latin": null
+      },
+      "ar": "كريم",
+      "fr": "crème",
+      "en": null,
+      "category": "beauty_wellness",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/category_glossaries/beauty_wellness.json",
+        "entry_index": 2
+      }
+    },
+    {
+      "id": "legacy.beauty_wellness.003",
+      "kind": "service_or_product",
+      "aliases": [
+        {
+          "text": "maquillage",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "makeup",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "مكياج",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "مكياج",
+        "latin": null
+      },
+      "ar": "مكياج",
+      "fr": "maquillage",
+      "en": null,
+      "category": "beauty_wellness",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/category_glossaries/beauty_wellness.json",
+        "entry_index": 3
+      }
+    },
+    {
+      "id": "legacy.beauty_wellness.004",
+      "kind": "service_or_product",
+      "aliases": [
+        {
+          "text": "soin du visage",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "facial treatment",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "عناية بالبشرة",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "عناية بالوجه",
+        "latin": null
+      },
+      "ar": "عناية بالوجه",
+      "fr": "soin du visage",
+      "en": null,
+      "category": "beauty_wellness",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/category_glossaries/beauty_wellness.json",
+        "entry_index": 4
+      }
+    },
+    {
+      "id": "legacy.beauty_wellness.005",
+      "kind": "service_or_product",
+      "aliases": [
+        {
+          "text": "coupe de cheveux",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "haircut",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "قص شعر",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "حلاقة",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "حلاقة",
+        "latin": null
+      },
+      "ar": "قص الشعر",
+      "fr": "coupe de cheveux",
+      "en": null,
+      "category": "beauty_wellness",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/category_glossaries/beauty_wellness.json",
+        "entry_index": 5
+      }
+    },
+    {
+      "id": "legacy.beauty_wellness.006",
+      "kind": "service_or_product",
+      "aliases": [
+        {
+          "text": "massage",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "مساج",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "تدليك",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "مساج",
+        "latin": null
+      },
+      "ar": "تدليك",
+      "fr": "massage",
+      "en": null,
+      "category": "beauty_wellness",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/category_glossaries/beauty_wellness.json",
+        "entry_index": 6
+      }
+    }
+  ]
+}

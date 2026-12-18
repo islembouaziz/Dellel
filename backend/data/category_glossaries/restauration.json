@@ -1,0 +1,10 @@
+[
+  {"aliases":["pizza","بيتزا"],"fr":"pizza","ar":"بيتزا","derja":"بيتزا"},
+  {"aliases":["thon","tuna","تن","تونة"],"fr":"thon","ar":"تونة","derja":"تن"},
+  {"aliases":["poulet","chicken","دجاج","djaj"],"fr":"poulet","ar":"دجاج","derja":"دجاج"},
+  {"aliases":["lablebi","lablabi","لبلابي"],"fr":"lablebi","ar":"لبلابي","derja":"لبلابي"},
+  {"aliases":["couscous","kosksi","كسكسي"],"fr":"couscous","ar":"كسكسي","derja":"كسكسي"},
+  {"aliases":["brik","brique","بريك"],"fr":"brik","ar":"بريك","derja":"بريك"},
+  {"aliases":["salade","salad","سلطة","slata"],"fr":"salade","ar":"سلطة","derja":"سلطة"},
+  {"aliases":["frites","fries","فريت","بطاطا مقلية"],"fr":"frites","ar":"بطاطا مقلية","derja":"فريت"}
+]

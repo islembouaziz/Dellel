@@ -1,0 +1,280 @@
+{
+  "schema_version": "1.0",
+  "scope": "category:sport_leisure",
+  "entries": [
+    {
+      "id": "legacy.sport_leisure.000",
+      "kind": "product_or_category_term",
+      "aliases": [
+        {
+          "text": "football",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "soccer",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "كرة قدم",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "كرة القدم",
+        "latin": null
+      },
+      "ar": "كرة القدم",
+      "fr": "football",
+      "en": null,
+      "category": "sport_leisure",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/category_glossaries/sport_leisure.json",
+        "entry_index": 0
+      }
+    },
+    {
+      "id": "legacy.sport_leisure.001",
+      "kind": "product_or_category_term",
+      "aliases": [
+        {
+          "text": "ballon",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "ball",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "كرة",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "بالون",
+        "latin": null
+      },
+      "ar": "كرة",
+      "fr": "ballon",
+      "en": null,
+      "category": "sport_leisure",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/category_glossaries/sport_leisure.json",
+        "entry_index": 1
+      }
+    },
+    {
+      "id": "legacy.sport_leisure.002",
+      "kind": "product_or_category_term",
+      "aliases": [
+        {
+          "text": "chaussures de sport",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "sports shoes",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "حذاء رياضي",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "سبادري",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "سبادري",
+        "latin": null
+      },
+      "ar": "حذاء رياضي",
+      "fr": "chaussures de sport",
+      "en": null,
+      "category": "sport_leisure",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/category_glossaries/sport_leisure.json",
+        "entry_index": 2
+      }
+    },
+    {
+      "id": "legacy.sport_leisure.003",
+      "kind": "product_or_category_term",
+      "aliases": [
+        {
+          "text": "tenue de sport",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "sportswear",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "ملابس رياضية",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "ملابس رياضية",
+        "latin": null
+      },
+      "ar": "ملابس رياضية",
+      "fr": "tenue de sport",
+      "en": null,
+      "category": "sport_leisure",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/category_glossaries/sport_leisure.json",
+        "entry_index": 3
+      }
+    },
+    {
+      "id": "legacy.sport_leisure.004",
+      "kind": "product_or_category_term",
+      "aliases": [
+        {
+          "text": "abonnement",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "membership",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "اشتراك",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "اشتراك",
+        "latin": null
+      },
+      "ar": "اشتراك",
+      "fr": "abonnement",
+      "en": null,
+      "category": "sport_leisure",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/category_glossaries/sport_leisure.json",
+        "entry_index": 4
+      }
+    },
+    {
+      "id": "legacy.sport_leisure.005",
+      "kind": "product_or_category_term",
+      "aliases": [
+        {
+          "text": "vélo",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "velo",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "bike",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "bicycle",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "دراجة",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "دراجة",
+        "latin": null
+      },
+      "ar": "دراجة",
+      "fr": "vélo",
+      "en": null,
+      "category": "sport_leisure",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/category_glossaries/sport_leisure.json",
+        "entry_index": 5
+      }
+    },
+    {
+      "id": "legacy.sport_leisure.006",
+      "kind": "product_or_category_term",
+      "aliases": [
+        {
+          "text": "raquette",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "racket",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "مضرب",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "مضرب",
+        "latin": null
+      },
+      "ar": "مضرب",
+      "fr": "raquette",
+      "en": null,
+      "category": "sport_leisure",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/category_glossaries/sport_leisure.json",
+        "entry_index": 6
+      }
+    }
+  ]
+}

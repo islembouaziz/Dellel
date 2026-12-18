@@ -1,0 +1,158 @@
+[
+  {
+    "aliases": ["restaurant", "resto", "restaurant food", "مطعم", "مطاعم", "maṭ3am", "mat3am"],
+    "fr": "restaurant",
+    "ar": "مطعم",
+    "derja": "restaurant"
+  },
+  {
+    "aliases": ["café", "cafe", "coffee shop", "coffee", "قهوة", "قهوة عربية", "9ahwa", "kahwa"],
+    "fr": "café",
+    "ar": "مقهى",
+    "derja": "9ahwa"
+  },
+  {
+    "aliases": ["fast food", "fastfood", "snack", "restauration rapide", "وجبات سريعة", "سناك", "snak"],
+    "fr": "restauration rapide",
+    "ar": "وجبات سريعة",
+    "derja": "snack"
+  },
+  {
+    "aliases": ["pizzeria", "pizza shop", "pizza restaurant", "pizzeria", "بيتزا", "بيزيريا", "pizza"],
+    "fr": "pizzeria",
+    "ar": "مطعم بيتزا",
+    "derja": "pizzeria"
+  },
+  {
+    "aliases": ["boulangerie", "bakery", "bread shop", "مخبزة", "مخبز", "5obz", "khobz"],
+    "fr": "boulangerie",
+    "ar": "مخبزة",
+    "derja": "5obz"
+  },
+  {
+    "aliases": ["pâtisserie", "patisserie", "pastry shop", "cake shop", "حلويات", "محل حلويات", "7lawi"],
+    "fr": "pâtisserie",
+    "ar": "محل حلويات",
+    "derja": "7lawi"
+  },
+  {
+    "aliases": ["librairie", "bookshop", "book store", "bookstore", "مكتبة", "مكتبة كتب", "librairi"],
+    "fr": "librairie",
+    "ar": "مكتبة",
+    "derja": "librairie"
+  },
+  {
+    "aliases": ["bibliothèque", "bibliotheque", "library", "مكتبة عمومية", "مكتبة مطالعة"],
+    "fr": "bibliothèque",
+    "ar": "مكتبة عمومية",
+    "derja": "bibliotheque"
+  },
+  {
+    "aliases": ["clothing store", "clothes shop", "magasin de vêtements", "boutique vêtements", "محل ملابس", "حانوت حوايج", "7weyej"],
+    "fr": "magasin de vêtements",
+    "ar": "محل ملابس",
+    "derja": "7weyej"
+  },
+  {
+    "aliases": ["shoe store", "shoe shop", "magasin de chaussures", "محل أحذية", "سباط", "sabbat"],
+    "fr": "magasin de chaussures",
+    "ar": "محل أحذية",
+    "derja": "sabbat"
+  },
+  {
+    "aliases": ["supermarket", "supermarché", "supermarché", "grocery store", "سوبر ماركت", "متجر مواد غذائية", "superette"],
+    "fr": "supermarché",
+    "ar": "متجر مواد غذائية",
+    "derja": "supermarket"
+  },
+  {
+    "aliases": ["épicerie", "epicerie", "grocery", "convenience store", "حانوت", "بقالة", "7anout"],
+    "fr": "épicerie",
+    "ar": "بقالة",
+    "derja": "7anout"
+  },
+  {
+    "aliases": ["pharmacie", "pharmacy", "drugstore", "صيدلية", "صيدلية", "pharmacie"],
+    "fr": "pharmacie",
+    "ar": "صيدلية",
+    "derja": "pharmacie"
+  },
+  {
+    "aliases": ["coiffeur", "barber", "barbershop", "hair salon", "salon de coiffure", "حلاق", "حلاقة", "7alle9"],
+    "fr": "salon de coiffure",
+    "ar": "صالون حلاقة",
+    "derja": "7alle9"
+  },
+  {
+    "aliases": ["salon de beauté", "beauty salon", "beauty center", "centre esthétique", "مركز تجميل", "صالون تجميل"],
+    "fr": "salon de beauté",
+    "ar": "صالون تجميل",
+    "derja": "salon de beauté"
+  },
+  {
+    "aliases": ["gym", "fitness center", "salle de sport", "fitness", "قاعة رياضة", "قاعة رياضية", "sallet sport"],
+    "fr": "salle de sport",
+    "ar": "قاعة رياضية",
+    "derja": "sallet sport"
+  },
+  {
+    "aliases": ["hotel", "hôtel", "hotels", "hotel booking", "فندق", "نزل", "fondok"],
+    "fr": "hôtel",
+    "ar": "فندق",
+    "derja": "fondok"
+  },
+  {
+    "aliases": ["restaurant de fruits de mer", "seafood restaurant", "poissonnerie", "fish shop", "محل سمك", "حوت", "7out"],
+    "fr": "poissonnerie",
+    "ar": "محل بيع السمك",
+    "derja": "7out"
+  },
+  {
+    "aliases": ["fleuriste", "flower shop", "florist", "محل زهور", "محل ورد", "ward"],
+    "fr": "fleuriste",
+    "ar": "محل زهور",
+    "derja": "ward"
+  },
+  {
+    "aliases": ["bijouterie", "jewelry store", "jewellery shop", "محل مجوهرات", "حانوت ذهب", "dhhab"],
+    "fr": "bijouterie",
+    "ar": "محل مجوهرات",
+    "derja": "dhhab"
+  },
+  {
+    "aliases": ["magasin informatique", "computer store", "electronics shop", "computer shop", "محل إعلامية", "محل إلكترونيات", "informatique"],
+    "fr": "magasin informatique",
+    "ar": "متجر إلكترونيات",
+    "derja": "informatique"
+  },
+  {
+    "aliases": ["laverie", "laundromat", "laundry", "pressing", "مغسلة", "مصبغة", "maghsla"],
+    "fr": "laverie",
+    "ar": "مغسلة",
+    "derja": "maghsla"
+  },
+  {
+    "aliases": ["garage", "auto repair shop", "car repair", "mécanicien", "ميكانيكي", "كراج", "garage"],
+    "fr": "garage automobile",
+    "ar": "مرآب سيارات",
+    "derja": "garage"
+  },
+  {
+    "aliases": ["station service", "gas station", "petrol station", "محطة وقود", "محطة بنزين", "station"],
+    "fr": "station-service",
+    "ar": "محطة وقود",
+    "derja": "station"
+  },
+  {
+    "aliases": ["fournitures scolaires", "stationery shop", "papeterie", "محل أدوات مدرسية", "مكتبة أدوات مدرسية"],
+    "fr": "papeterie",
+    "ar": "محل أدوات مدرسية",
+    "derja": "papeterie"
+  },
+  {
+    "aliases": ["marché", "market", "marketplace", "souq", "سوق", "سوق الخضرة", "souk"],
+    "fr": "marché",
+    "ar": "سوق",
+    "derja": "souk"
+  }
+]

@@ -1,0 +1,9 @@
+[
+  {"aliases":["football","soccer","كرة قدم"],"fr":"football","ar":"كرة القدم","derja":"كرة القدم"},
+  {"aliases":["ballon","ball","كرة"],"fr":"ballon","ar":"كرة","derja":"بالون"},
+  {"aliases":["chaussures de sport","sports shoes","حذاء رياضي","سبادري"],"fr":"chaussures de sport","ar":"حذاء رياضي","derja":"سبادري"},
+  {"aliases":["tenue de sport","sportswear","ملابس رياضية"],"fr":"tenue de sport","ar":"ملابس رياضية","derja":"ملابس رياضية"},
+  {"aliases":["abonnement","membership","اشتراك"],"fr":"abonnement","ar":"اشتراك","derja":"اشتراك"},
+  {"aliases":["vélo","velo","bike","bicycle","دراجة"],"fr":"vélo","ar":"دراجة","derja":"دراجة"},
+  {"aliases":["raquette","racket","مضرب"],"fr":"raquette","ar":"مضرب","derja":"مضرب"}
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "id": "vocab-ar-cafe-01",
+    "commerce": {"name": "Café El Bey", "category": "Café & salon de thé", "city": "Sousse"},
+    "ref_date": "2026-12-17",
+    "user_text": "تخفيض 20% على القهوة اليوم",
+    "expected": {"products": ["القهوة"], "price": null, "discount": "20%", "start_date": "2026-12-17", "end_date": "2026-12-17", "missing_fields": []},
+    "expected_alert_types": []
+  },
+  {
+    "id": "vocab-mixed-restaurant-02",
+    "commerce": {"name": "Pizzeria Medina", "category": "Restauration", "city": "Tunis"},
+    "ref_date": "2026-12-17",
+    "user_text": "pizza thon 2 achetées 1 offerte ghodwa",
+    "expected": {"products": ["pizza thon"], "price": null, "discount": "2 achetées = 1 offerte", "start_date": "2026-12-18", "end_date": "2026-12-18", "missing_fields": []},
+    "expected_alert_types": []
+  },
+  {
+    "id": "vocab-ar-grocery-03",
+    "commerce": {"name": "Épicerie Zitouna", "category": "Épicerie & alimentation", "city": "Sidi Bouzid"},
+    "ref_date": "2026-12-17",
+    "user_text": "زيت زيتون ب 25 دينار اليوم",
+    "expected": {"products": ["زيت زيتون"], "price": 25.0, "discount": null, "start_date": "2026-12-17", "end_date": "2026-12-17", "missing_fields": []},
+    "expected_alert_types": []
+  },
+  {
+    "id": "vocab-mixed-clothing-04",
+    "commerce": {"name": "Boutique Jasmin", "category": "Mode & accessoires", "city": "Sfax"},
+    "ref_date": "2026-12-17",
+    "user_text": "mini robe à 50 DT ghodwa",
+    "expected": {"products": ["mini robe"], "price": 50.0, "discount": null, "start_date": "2026-12-18", "end_date": "2026-12-18", "missing_fields": []},
+    "expected_alert_types": []
+  },
+  {
+    "id": "vocab-derja-clothing-05",
+    "commerce": {"name": "Boutique Jasmin", "category": "Mode & accessoires", "city": "Sfax"},
+    "ref_date": "2026-12-17",
+    "user_text": "فساتين بتخفيض 30% حتى نهار الأحد",
+    "expected": {"products": ["فساتين"], "price": null, "discount": "30%", "start_date": "2026-12-17", "end_date": "2026-12-20", "missing_fields": []},
+    "expected_alert_types": []
+  }
+]

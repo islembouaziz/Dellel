@@ -1,0 +1,162 @@
+[
+  {
+    "id": "tc-01",
+    "commerce": {"name": "Pizzeria Medina", "category": "Restauration", "city": "Tunis"},
+    "ref_date": "2026-12-17",
+    "user_text": "2 pizzas margherita achetées = 1 offerte ce week-end sur place",
+    "expected": {"products": ["pizza margherita"], "price": null, "discount": "2 achetées = 1 offerte", "start_date": "2026-12-19", "end_date": "2026-12-20", "missing_fields": []},
+    "expected_alert_types": []
+  },
+  {
+    "id": "tc-02",
+    "commerce": {"name": "Pizzeria Medina", "category": "Restauration", "city": "Tunis"},
+    "ref_date": "2026-12-17",
+    "user_text": "Pizza au thon à 18 DT demain, livraison non incluse",
+    "expected": {"products": ["pizza au thon"], "price": 18.0, "discount": null, "start_date": "2026-12-18", "end_date": "2026-12-18", "missing_fields": []},
+    "expected_alert_types": []
+  },
+  {
+    "id": "tc-03",
+    "commerce": {"name": "Café El Bey", "category": "Café & salon de thé", "city": "Sousse"},
+    "ref_date": "2026-12-17",
+    "user_text": "Café crème et croissant à 7 DT tous les matins cette semaine",
+    "expected": {"products": ["café crème", "croissant"], "price": 7.0, "discount": null, "start_date": "2026-12-17", "end_date": "2026-12-20", "missing_fields": []},
+    "expected_alert_types": []
+  },
+  {
+    "id": "tc-04",
+    "commerce": {"name": "Café El Bey", "category": "Café & salon de thé", "city": "Sousse"},
+    "ref_date": "2026-12-17",
+    "user_text": "Thé à la menthe et makroudh",
+    "expected": {"products": ["thé à la menthe", "makroudh"], "price": null, "discount": null, "start_date": null, "end_date": null, "missing_fields": ["price_or_discount", "start_date", "end_date"]},
+    "expected_alert_types": ["missing"]
+  },
+  {
+    "id": "tc-05",
+    "commerce": {"name": "Boutique Jasmin", "category": "Mode & accessoires", "city": "Sfax"},
+    "ref_date": "2026-12-17",
+    "user_text": "Veste d'hiver à 89 DT, le moins cher de Tunisie, demain seulement",
+    "expected": {"products": ["veste d'hiver"], "price": 89.0, "discount": null, "start_date": "2026-12-18", "end_date": "2026-12-18", "missing_fields": []},
+    "expected_alert_types": ["misleading"]
+  },
+  {
+    "id": "tc-06",
+    "commerce": {"name": "Boutique Jasmin", "category": "Mode & accessoires", "city": "Sfax"},
+    "ref_date": "2026-12-17",
+    "user_text": "30% de réduction sur tous les manteaux la semaine prochaine",
+    "expected": {"products": ["manteaux"], "price": null, "discount": "30%", "start_date": "2026-12-21", "end_date": "2026-12-27", "missing_fields": []},
+    "expected_alert_types": []
+  },
+  {
+    "id": "tc-07",
+    "commerce": {"name": "Boulangerie Carthage", "category": "Boulangerie & pâtisserie", "city": "Ariana"},
+    "ref_date": "2026-12-17",
+    "user_text": "30% de réduction sur toutes les pâtisseries aujourd'hui",
+    "expected": {"products": ["pâtisseries"], "price": null, "discount": "30%", "start_date": "2026-12-17", "end_date": "2026-12-17", "missing_fields": []},
+    "expected_alert_types": []
+  },
+  {
+    "id": "tc-08",
+    "commerce": {"name": "Boulangerie Carthage", "category": "Boulangerie & pâtisserie", "city": "Ariana"},
+    "ref_date": "2026-12-17",
+    "user_text": "Baguette traditionnelle à 1,2 DT",
+    "expected": {"products": ["baguette traditionnelle"], "price": 1.2, "discount": null, "start_date": null, "end_date": null, "missing_fields": ["start_date", "end_date"]},
+    "expected_alert_types": ["missing"]
+  },
+  {
+    "id": "tc-09",
+    "commerce": {"name": "Librairie Ibn Khaldoun", "category": "Librairie & papeterie", "city": "Kairouan"},
+    "ref_date": "2026-12-17",
+    "user_text": "Lot de 5 cahiers à 12 DT après-demain",
+    "expected": {"products": ["cahiers"], "price": 12.0, "discount": null, "start_date": "2026-12-19", "end_date": "2026-12-19", "missing_fields": []},
+    "expected_alert_types": []
+  },
+  {
+    "id": "tc-10",
+    "commerce": {"name": "Librairie Ibn Khaldoun", "category": "Librairie & papeterie", "city": "Kairouan"},
+    "ref_date": "2026-12-17",
+    "user_text": "Pack scolaire avec 20% de réduction la semaine prochaine",
+    "expected": {"products": ["pack scolaire"], "price": null, "discount": "20%", "start_date": "2026-12-21", "end_date": "2026-12-27", "missing_fields": []},
+    "expected_alert_types": []
+  },
+  {
+    "id": "tc-11",
+    "commerce": {"name": "Épicerie Zitouna", "category": "Épicerie & alimentation", "city": "Sidi Bouzid"},
+    "ref_date": "2026-12-17",
+    "user_text": "Bouteille d'huile d'olive à 25 DT aujourd'hui",
+    "expected": {"products": ["huile d'olive"], "price": 25.0, "discount": null, "start_date": "2026-12-17", "end_date": "2026-12-17", "missing_fields": []},
+    "expected_alert_types": []
+  },
+  {
+    "id": "tc-12",
+    "commerce": {"name": "Épicerie Zitouna", "category": "Épicerie & alimentation", "city": "Sidi Bouzid"},
+    "ref_date": "2026-12-17",
+    "user_text": "2 paquets de pâtes achetés, le troisième offert",
+    "expected": {"products": ["pâtes"], "price": null, "discount": "2 achetés, le troisième offert", "start_date": null, "end_date": null, "missing_fields": ["start_date", "end_date"]},
+    "expected_alert_types": ["missing"]
+  },
+  {
+    "id": "tc-13",
+    "commerce": {"name": "Salon Nour", "category": "Beauté & bien-être", "city": "Nabeul"},
+    "ref_date": "2026-12-17",
+    "user_text": "Coupe et brushing à 35 DT demain",
+    "expected": {"products": ["coupe", "brushing"], "price": 35.0, "discount": null, "start_date": "2026-12-18", "end_date": "2026-12-18", "missing_fields": []},
+    "expected_alert_types": []
+  },
+  {
+    "id": "tc-14",
+    "commerce": {"name": "Salon Nour", "category": "Beauté & bien-être", "city": "Nabeul"},
+    "ref_date": "2026-12-17",
+    "user_text": "Soin du visage à -20%, le meilleur de la ville, ce week-end",
+    "expected": {"products": ["soin du visage"], "price": null, "discount": "20%", "start_date": "2026-12-19", "end_date": "2026-12-20", "missing_fields": []},
+    "expected_alert_types": ["misleading"]
+  },
+  {
+    "id": "tc-15",
+    "commerce": {"name": "Techno Sfax", "category": "Électronique", "city": "Sfax"},
+    "ref_date": "2026-12-17",
+    "user_text": "Écouteurs Bluetooth à 49 DT, qualité garantie",
+    "expected": {"products": ["écouteurs Bluetooth"], "price": 49.0, "discount": null, "start_date": null, "end_date": null, "missing_fields": ["start_date", "end_date"]},
+    "expected_alert_types": ["misleading", "missing"]
+  },
+  {
+    "id": "tc-16",
+    "commerce": {"name": "Techno Sfax", "category": "Électronique", "city": "Sfax"},
+    "ref_date": "2026-12-17",
+    "user_text": "15% sur les téléphones aujourd'hui, paiement comptant",
+    "expected": {"products": ["téléphones"], "price": null, "discount": "15%", "start_date": "2026-12-17", "end_date": "2026-12-17", "missing_fields": []},
+    "expected_alert_types": []
+  },
+  {
+    "id": "tc-17",
+    "commerce": {"name": "Sport Plus", "category": "Sport & loisirs", "city": "Monastir"},
+    "ref_date": "2026-12-17",
+    "user_text": "Chaussures de running à 120 DT ce week-end",
+    "expected": {"products": ["chaussures de running"], "price": 120.0, "discount": null, "start_date": "2026-12-19", "end_date": "2026-12-20", "missing_fields": []},
+    "expected_alert_types": []
+  },
+  {
+    "id": "tc-18",
+    "commerce": {"name": "Sport Plus", "category": "Sport & loisirs", "city": "Monastir"},
+    "ref_date": "2026-12-17",
+    "user_text": "Abonnement mensuel à la salle à 80 DT",
+    "expected": {"products": ["abonnement mensuel"], "price": 80.0, "discount": null, "start_date": null, "end_date": null, "missing_fields": ["start_date", "end_date"]},
+    "expected_alert_types": ["missing"]
+  },
+  {
+    "id": "tc-19",
+    "commerce": {"name": "Maison Djerba", "category": "Maison & décoration", "city": "Médenine"},
+    "ref_date": "2026-12-17",
+    "user_text": "Lampe artisanale à 45 DT aujourd'hui",
+    "expected": {"products": ["lampe artisanale"], "price": 45.0, "discount": null, "start_date": "2026-12-17", "end_date": "2026-12-17", "missing_fields": []},
+    "expected_alert_types": []
+  },
+  {
+    "id": "tc-20",
+    "commerce": {"name": "Maison Djerba", "category": "Maison & décoration", "city": "Médenine"},
+    "ref_date": "2026-12-17",
+    "user_text": "3 coussins achetés, le quatrième offert la semaine prochaine",
+    "expected": {"products": ["coussins"], "price": null, "discount": "3 achetés, le quatrième offert", "start_date": "2026-12-21", "end_date": "2026-12-27", "missing_fields": []},
+    "expected_alert_types": []
+  }
+]

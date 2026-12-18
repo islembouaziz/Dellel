@@ -1,0 +1,280 @@
+{
+  "schema_version": "1.0",
+  "scope": "category:bakery_pastry",
+  "entries": [
+    {
+      "id": "legacy.bakery_pastry.000",
+      "kind": "product_or_category_term",
+      "aliases": [
+        {
+          "text": "pain",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "bread",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "خبز",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "khobz",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "5obz",
+          "language": "und",
+          "script": "latin"
+        }
+      ],
+      "derja": {
+        "arabic": "خبز",
+        "latin": null
+      },
+      "ar": "خبز",
+      "fr": "pain",
+      "en": null,
+      "category": "bakery_pastry",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/category_glossaries/bakery_pastry.json",
+        "entry_index": 0
+      }
+    },
+    {
+      "id": "legacy.bakery_pastry.001",
+      "kind": "product_or_category_term",
+      "aliases": [
+        {
+          "text": "baguette",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "baguette",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "باغيت",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "باغيت",
+        "latin": null
+      },
+      "ar": "باغيت",
+      "fr": "baguette",
+      "en": null,
+      "category": "bakery_pastry",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/category_glossaries/bakery_pastry.json",
+        "entry_index": 1
+      }
+    },
+    {
+      "id": "legacy.bakery_pastry.002",
+      "kind": "product_or_category_term",
+      "aliases": [
+        {
+          "text": "croissant",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "كرواسان",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "كرواسان",
+        "latin": null
+      },
+      "ar": "كرواسان",
+      "fr": "croissant",
+      "en": null,
+      "category": "bakery_pastry",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/category_glossaries/bakery_pastry.json",
+        "entry_index": 2
+      }
+    },
+    {
+      "id": "legacy.bakery_pastry.003",
+      "kind": "product_or_category_term",
+      "aliases": [
+        {
+          "text": "gâteau",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "gateau",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "cake",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "قاطو",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "كيك",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "قاطو",
+        "latin": null
+      },
+      "ar": "كعكة",
+      "fr": "gâteau",
+      "en": null,
+      "category": "bakery_pastry",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/category_glossaries/bakery_pastry.json",
+        "entry_index": 3
+      }
+    },
+    {
+      "id": "legacy.bakery_pastry.004",
+      "kind": "product_or_category_term",
+      "aliases": [
+        {
+          "text": "pâtisserie",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "pastry",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "حلويات",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "7lawi",
+          "language": "und",
+          "script": "latin"
+        }
+      ],
+      "derja": {
+        "arabic": "حلويات",
+        "latin": null
+      },
+      "ar": "حلويات",
+      "fr": "pâtisserie",
+      "en": null,
+      "category": "bakery_pastry",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/category_glossaries/bakery_pastry.json",
+        "entry_index": 4
+      }
+    },
+    {
+      "id": "legacy.bakery_pastry.005",
+      "kind": "product_or_category_term",
+      "aliases": [
+        {
+          "text": "mille-feuille",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "mille feuille",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "ميل فوي",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "ميل فوي",
+        "latin": null
+      },
+      "ar": "ميل فوي",
+      "fr": "mille-feuille",
+      "en": null,
+      "category": "bakery_pastry",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/category_glossaries/bakery_pastry.json",
+        "entry_index": 5
+      }
+    },
+    {
+      "id": "legacy.bakery_pastry.006",
+      "kind": "product_or_category_term",
+      "aliases": [
+        {
+          "text": "makroudh",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "مقروض",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "مقروض",
+        "latin": null
+      },
+      "ar": "مقروض",
+      "fr": "makroudh",
+      "en": null,
+      "category": "bakery_pastry",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/category_glossaries/bakery_pastry.json",
+        "entry_index": 6
+      }
+    }
+  ]
+}

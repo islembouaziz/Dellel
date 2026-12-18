@@ -1,0 +1,58 @@
+{
+  "schema_version": "1.0",
+  "scope": "category:pharmacy",
+  "entries": [
+    {
+      "id": "legacy.business_categories.012",
+      "kind": "business_type",
+      "aliases": [
+        {
+          "text": "pharmacie",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "pharmacy",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "drugstore",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "صيدلية",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "صيدلية",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "pharmacie",
+          "language": "und",
+          "script": "latin"
+        }
+      ],
+      "derja": {
+        "arabic": null,
+        "latin": "pharmacie"
+      },
+      "ar": "صيدلية",
+      "fr": "pharmacie",
+      "en": null,
+      "category": "pharmacy",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/business_categories.json",
+        "entry_index": 12
+      }
+    }
+  ]
+}

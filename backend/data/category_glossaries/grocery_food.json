@@ -1,0 +1,10 @@
+[
+  {"aliases":["lait","milk","حليب","7lib"],"fr":"lait","ar":"حليب","derja":"حليب"},
+  {"aliases":["eau","water","ماء","ما"],"fr":"eau","ar":"ماء","derja":"ما"},
+  {"aliases":["huile d'olive","olive oil","زيت زيتون"],"fr":"huile d'olive","ar":"زيت زيتون","derja":"زيت زيتون"},
+  {"aliases":["sucre","sugar","سكر","sokkar"],"fr":"sucre","ar":"سكر","derja":"سكر"},
+  {"aliases":["farine","flour","دقيق","فارينة"],"fr":"farine","ar":"دقيق","derja":"فارينة"},
+  {"aliases":["tomate","tomato","طماطم"],"fr":"tomate","ar":"طماطم","derja":"طماطم"},
+  {"aliases":["pomme de terre","potato","بطاطا"],"fr":"pomme de terre","ar":"بطاطا","derja":"بطاطا"},
+  {"aliases":["œufs","oeufs","eggs","بيض"],"fr":"œufs","ar":"بيض","derja":"عظم"}
+]

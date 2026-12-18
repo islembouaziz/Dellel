@@ -1,0 +1,1505 @@
+{
+  "schema_version": "1.0",
+  "scope": "category:restauration",
+  "entries": [
+    {
+      "id": "legacy.translation_glossary.001",
+      "kind": "product_or_food_term",
+      "aliases": [
+        {
+          "text": "fricasse",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "fricassé",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "fricassee",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "فريكاسي",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "فريكاسي",
+        "latin": null
+      },
+      "ar": "فريكاسي",
+      "fr": "fricassé",
+      "en": null,
+      "category": "restauration",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/translation_glossary.json",
+        "entry_index": 1
+      }
+    },
+    {
+      "id": "legacy.translation_glossary.002",
+      "kind": "product_or_food_term",
+      "aliases": [
+        {
+          "text": "kafteji",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "kaftaji",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "كفتاجي",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "كفتجي",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "كفتاجي",
+        "latin": null
+      },
+      "ar": "كفتاجي",
+      "fr": "kafteji",
+      "en": null,
+      "category": "restauration",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/translation_glossary.json",
+        "entry_index": 2
+      }
+    },
+    {
+      "id": "legacy.translation_glossary.003",
+      "kind": "product_or_food_term",
+      "aliases": [
+        {
+          "text": "mlawi",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "mlaoui",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "ملاوي",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "ملاوي",
+        "latin": null
+      },
+      "ar": "ملاوي",
+      "fr": "mlawi",
+      "en": null,
+      "category": "restauration",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/translation_glossary.json",
+        "entry_index": 3
+      }
+    },
+    {
+      "id": "legacy.translation_glossary.005",
+      "kind": "product_or_food_term",
+      "aliases": [
+        {
+          "text": "lablebi",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "lablabi",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "لبلابي",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "لبلابي",
+        "latin": null
+      },
+      "ar": "لبلابي",
+      "fr": "lablebi",
+      "en": null,
+      "category": "restauration",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/translation_glossary.json",
+        "entry_index": 5
+      }
+    },
+    {
+      "id": "legacy.translation_glossary.015",
+      "kind": "product_or_food_term",
+      "aliases": [
+        {
+          "text": "7out",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "hout",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "poisson",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "fish",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "حوت",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "سمك",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "حوت",
+        "latin": null
+      },
+      "ar": "سمك",
+      "fr": "poisson",
+      "en": null,
+      "category": "restauration",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/translation_glossary.json",
+        "entry_index": 15
+      }
+    },
+    {
+      "id": "legacy.translation_glossary.018",
+      "kind": "product_or_food_term",
+      "aliases": [
+        {
+          "text": "thon",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "ton",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "tuna",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "تن",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "تونة",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "تن",
+        "latin": null
+      },
+      "ar": "تونة",
+      "fr": "thon",
+      "en": null,
+      "category": "restauration",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/translation_glossary.json",
+        "entry_index": 18
+      }
+    },
+    {
+      "id": "legacy.translation_glossary.025",
+      "kind": "product_or_food_term",
+      "aliases": [
+        {
+          "text": "ojja",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "ojja merguez",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "عجة",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "أجة",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "عجة",
+        "latin": null
+      },
+      "ar": "عجة",
+      "fr": "ojja",
+      "en": null,
+      "category": "restauration",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/translation_glossary.json",
+        "entry_index": 25
+      }
+    },
+    {
+      "id": "legacy.translation_glossary.026",
+      "kind": "product_or_food_term",
+      "aliases": [
+        {
+          "text": "couscous",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "kosksi",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "كسكسي",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "كُسْكُس",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "كسكسي",
+        "latin": null
+      },
+      "ar": "كسكسي",
+      "fr": "couscous",
+      "en": null,
+      "category": "restauration",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/translation_glossary.json",
+        "entry_index": 26
+      }
+    },
+    {
+      "id": "legacy.translation_glossary.027",
+      "kind": "product_or_food_term",
+      "aliases": [
+        {
+          "text": "frites",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "fried potatoes",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "fries",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "بطاطا مقلية",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "فريت",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "frit",
+          "language": "und",
+          "script": "latin"
+        }
+      ],
+      "derja": {
+        "arabic": "فريت",
+        "latin": null
+      },
+      "ar": "بطاطا مقلية",
+      "fr": "frites",
+      "en": null,
+      "category": "restauration",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/translation_glossary.json",
+        "entry_index": 27
+      }
+    },
+    {
+      "id": "legacy.translation_glossary.028",
+      "kind": "product_or_food_term",
+      "aliases": [
+        {
+          "text": "salade",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "salad",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "سلطة",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "slata",
+          "language": "und",
+          "script": "latin"
+        }
+      ],
+      "derja": {
+        "arabic": "سلطة",
+        "latin": null
+      },
+      "ar": "سلطة",
+      "fr": "salade",
+      "en": null,
+      "category": "restauration",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/translation_glossary.json",
+        "entry_index": 28
+      }
+    },
+    {
+      "id": "legacy.translation_glossary.035",
+      "kind": "product_or_food_term",
+      "aliases": [
+        {
+          "text": "pizza",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "بيتزا",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "بيتزا",
+        "latin": null
+      },
+      "ar": "بيتزا",
+      "fr": "pizza",
+      "en": null,
+      "category": "restauration",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/translation_glossary.json",
+        "entry_index": 35
+      }
+    },
+    {
+      "id": "legacy.translation_glossary.036",
+      "kind": "product_or_food_term",
+      "aliases": [
+        {
+          "text": "burger",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "hamburger",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "برجر",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "همبرغر",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "برغر",
+        "latin": null
+      },
+      "ar": "برغر",
+      "fr": "burger",
+      "en": null,
+      "category": "restauration",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/translation_glossary.json",
+        "entry_index": 36
+      }
+    },
+    {
+      "id": "legacy.translation_glossary.037",
+      "kind": "product_or_food_term",
+      "aliases": [
+        {
+          "text": "sandwich",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "ساندويتش",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "ساندويش",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "ساندويتش",
+        "latin": null
+      },
+      "ar": "ساندويتش",
+      "fr": "sandwich",
+      "en": null,
+      "category": "restauration",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/translation_glossary.json",
+        "entry_index": 37
+      }
+    },
+    {
+      "id": "legacy.translation_glossary.038",
+      "kind": "product_or_food_term",
+      "aliases": [
+        {
+          "text": "panini",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "بانيني",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "بانيني",
+        "latin": null
+      },
+      "ar": "بانيني",
+      "fr": "panini",
+      "en": null,
+      "category": "restauration",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/translation_glossary.json",
+        "entry_index": 38
+      }
+    },
+    {
+      "id": "legacy.translation_glossary.039",
+      "kind": "product_or_food_term",
+      "aliases": [
+        {
+          "text": "tacos",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "تاكوس",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "تاكوس",
+        "latin": null
+      },
+      "ar": "تاكوس",
+      "fr": "tacos",
+      "en": null,
+      "category": "restauration",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/translation_glossary.json",
+        "entry_index": 39
+      }
+    },
+    {
+      "id": "legacy.translation_glossary.040",
+      "kind": "product_or_food_term",
+      "aliases": [
+        {
+          "text": "shawarma",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "chawarma",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "شاورما",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "شوارما",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "شاورما",
+        "latin": null
+      },
+      "ar": "شاورما",
+      "fr": "shawarma",
+      "en": null,
+      "category": "restauration",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/translation_glossary.json",
+        "entry_index": 40
+      }
+    },
+    {
+      "id": "legacy.translation_glossary.041",
+      "kind": "product_or_food_term",
+      "aliases": [
+        {
+          "text": "makloub",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "maklouba",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "مقلوب",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "مكلوب",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "مقلوب",
+        "latin": null
+      },
+      "ar": "مقلوب",
+      "fr": "makloub",
+      "en": null,
+      "category": "restauration",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/translation_glossary.json",
+        "entry_index": 41
+      }
+    },
+    {
+      "id": "legacy.translation_glossary.042",
+      "kind": "product_or_food_term",
+      "aliases": [
+        {
+          "text": "chapati",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "chapatti",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "شباتي",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "شفاتي",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "شاباتي",
+        "latin": null
+      },
+      "ar": "شاباتي",
+      "fr": "chapati",
+      "en": null,
+      "category": "restauration",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/translation_glossary.json",
+        "entry_index": 42
+      }
+    },
+    {
+      "id": "legacy.translation_glossary.043",
+      "kind": "product_or_food_term",
+      "aliases": [
+        {
+          "text": "brik",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "brique",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "بريك",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "بريك",
+        "latin": null
+      },
+      "ar": "بريك",
+      "fr": "brik",
+      "en": null,
+      "category": "restauration",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/translation_glossary.json",
+        "entry_index": 43
+      }
+    },
+    {
+      "id": "legacy.translation_glossary.044",
+      "kind": "product_or_food_term",
+      "aliases": [
+        {
+          "text": "bambalouni",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "bambaloune",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "بنبلاوني",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "بمبلوني",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "بمبالوني",
+        "latin": null
+      },
+      "ar": "بمبالوني",
+      "fr": "bambalouni",
+      "en": null,
+      "category": "restauration",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/translation_glossary.json",
+        "entry_index": 44
+      }
+    },
+    {
+      "id": "legacy.translation_glossary.045",
+      "kind": "product_or_food_term",
+      "aliases": [
+        {
+          "text": "sushi",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "سوشي",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "سوشي",
+        "latin": null
+      },
+      "ar": "سوشي",
+      "fr": "sushi",
+      "en": null,
+      "category": "restauration",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/translation_glossary.json",
+        "entry_index": 45
+      }
+    },
+    {
+      "id": "legacy.translation_glossary.046",
+      "kind": "product_or_food_term",
+      "aliases": [
+        {
+          "text": "pates",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "pâtes",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "pasta",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "pastas",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "معكرونة",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "مكرونة",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "مقرونة",
+        "latin": null
+      },
+      "ar": "معكرونة",
+      "fr": "pâtes",
+      "en": null,
+      "category": "restauration",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/translation_glossary.json",
+        "entry_index": 46
+      }
+    },
+    {
+      "id": "legacy.translation_glossary.047",
+      "kind": "product_or_food_term",
+      "aliases": [
+        {
+          "text": "riz",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "rice",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "أرز",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "روز",
+        "latin": null
+      },
+      "ar": "أرز",
+      "fr": "riz",
+      "en": null,
+      "category": "restauration",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/translation_glossary.json",
+        "entry_index": 47
+      }
+    },
+    {
+      "id": "legacy.translation_glossary.051",
+      "kind": "product_or_food_term",
+      "aliases": [
+        {
+          "text": "merguez",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "مرقاز",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "مرقاس",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "مرقاز",
+        "latin": null
+      },
+      "ar": "مرقاز",
+      "fr": "merguez",
+      "en": null,
+      "category": "restauration",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/translation_glossary.json",
+        "entry_index": 51
+      }
+    },
+    {
+      "id": "legacy.translation_glossary.052",
+      "kind": "product_or_food_term",
+      "aliases": [
+        {
+          "text": "soupe",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "soup",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "حساء",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "شوربة",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "شربة",
+        "latin": null
+      },
+      "ar": "شوربة",
+      "fr": "soupe",
+      "en": null,
+      "category": "restauration",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/translation_glossary.json",
+        "entry_index": 52
+      }
+    },
+    {
+      "id": "legacy.translation_glossary.066",
+      "kind": "product_or_food_term",
+      "aliases": [
+        {
+          "text": "menu",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "combination",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "composé",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "قائمة",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "منيو",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "منيو",
+        "latin": null
+      },
+      "ar": "وجبة",
+      "fr": "menu",
+      "en": null,
+      "category": "restauration",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/translation_glossary.json",
+        "entry_index": 66
+      }
+    },
+    {
+      "id": "legacy.translation_glossary.077",
+      "kind": "product_or_food_term",
+      "aliases": [
+        {
+          "text": "mini pizza",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "بيتزا صغيرة",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "بيتزا ميني",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "pizza mini",
+          "language": "und",
+          "script": "latin"
+        }
+      ],
+      "derja": {
+        "arabic": "ميني بيتزا",
+        "latin": null
+      },
+      "ar": "بيتزا صغيرة",
+      "fr": "mini pizza",
+      "en": null,
+      "category": "restauration",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/translation_glossary.json",
+        "entry_index": 77
+      }
+    },
+    {
+      "id": "legacy.translation_glossary.078",
+      "kind": "product_or_food_term",
+      "aliases": [
+        {
+          "text": "medium pizza",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "بيتزا متوسطة",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "بيتزا وسط",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "pizza moyenne",
+          "language": "und",
+          "script": "latin"
+        }
+      ],
+      "derja": {
+        "arabic": "بيتزا وسط",
+        "latin": null
+      },
+      "ar": "بيتزا متوسطة",
+      "fr": "pizza moyenne",
+      "en": null,
+      "category": "restauration",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/translation_glossary.json",
+        "entry_index": 78
+      }
+    },
+    {
+      "id": "legacy.translation_glossary.079",
+      "kind": "product_or_food_term",
+      "aliases": [
+        {
+          "text": "large pizza",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "بيتزا كبيرة",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "بيتزا غليظة",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "pizza grande",
+          "language": "und",
+          "script": "latin"
+        }
+      ],
+      "derja": {
+        "arabic": "بيتزا كبيرة",
+        "latin": null
+      },
+      "ar": "بيتزا كبيرة",
+      "fr": "pizza grande",
+      "en": null,
+      "category": "restauration",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/translation_glossary.json",
+        "entry_index": 79
+      }
+    },
+    {
+      "id": "legacy.restauration.000",
+      "kind": "product_or_category_term",
+      "aliases": [
+        {
+          "text": "pizza",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "بيتزا",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "بيتزا",
+        "latin": null
+      },
+      "ar": "بيتزا",
+      "fr": "pizza",
+      "en": null,
+      "category": "restauration",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/category_glossaries/restauration.json",
+        "entry_index": 0
+      }
+    },
+    {
+      "id": "legacy.restauration.001",
+      "kind": "product_or_category_term",
+      "aliases": [
+        {
+          "text": "thon",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "tuna",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "تن",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "تونة",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "تن",
+        "latin": null
+      },
+      "ar": "تونة",
+      "fr": "thon",
+      "en": null,
+      "category": "restauration",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/category_glossaries/restauration.json",
+        "entry_index": 1
+      }
+    },
+    {
+      "id": "legacy.restauration.002",
+      "kind": "product_or_category_term",
+      "aliases": [
+        {
+          "text": "poulet",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "chicken",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "دجاج",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "djaj",
+          "language": "und",
+          "script": "latin"
+        }
+      ],
+      "derja": {
+        "arabic": "دجاج",
+        "latin": null
+      },
+      "ar": "دجاج",
+      "fr": "poulet",
+      "en": null,
+      "category": "restauration",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/category_glossaries/restauration.json",
+        "entry_index": 2
+      }
+    },
+    {
+      "id": "legacy.restauration.003",
+      "kind": "product_or_category_term",
+      "aliases": [
+        {
+          "text": "lablebi",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "lablabi",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "لبلابي",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "لبلابي",
+        "latin": null
+      },
+      "ar": "لبلابي",
+      "fr": "lablebi",
+      "en": null,
+      "category": "restauration",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/category_glossaries/restauration.json",
+        "entry_index": 3
+      }
+    },
+    {
+      "id": "legacy.restauration.004",
+      "kind": "product_or_category_term",
+      "aliases": [
+        {
+          "text": "couscous",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "kosksi",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "كسكسي",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "كسكسي",
+        "latin": null
+      },
+      "ar": "كسكسي",
+      "fr": "couscous",
+      "en": null,
+      "category": "restauration",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/category_glossaries/restauration.json",
+        "entry_index": 4
+      }
+    },
+    {
+      "id": "legacy.restauration.005",
+      "kind": "product_or_category_term",
+      "aliases": [
+        {
+          "text": "brik",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "brique",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "بريك",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "بريك",
+        "latin": null
+      },
+      "ar": "بريك",
+      "fr": "brik",
+      "en": null,
+      "category": "restauration",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/category_glossaries/restauration.json",
+        "entry_index": 5
+      }
+    },
+    {
+      "id": "legacy.restauration.006",
+      "kind": "product_or_category_term",
+      "aliases": [
+        {
+          "text": "salade",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "salad",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "سلطة",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "slata",
+          "language": "und",
+          "script": "latin"
+        }
+      ],
+      "derja": {
+        "arabic": "سلطة",
+        "latin": null
+      },
+      "ar": "سلطة",
+      "fr": "salade",
+      "en": null,
+      "category": "restauration",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/category_glossaries/restauration.json",
+        "entry_index": 6
+      }
+    },
+    {
+      "id": "legacy.restauration.007",
+      "kind": "product_or_category_term",
+      "aliases": [
+        {
+          "text": "frites",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "fries",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "فريت",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "بطاطا مقلية",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "فريت",
+        "latin": null
+      },
+      "ar": "بطاطا مقلية",
+      "fr": "frites",
+      "en": null,
+      "category": "restauration",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/category_glossaries/restauration.json",
+        "entry_index": 7
+      }
+    }
+  ]
+}

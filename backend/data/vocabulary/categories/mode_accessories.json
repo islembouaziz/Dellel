@@ -1,0 +1,1924 @@
+{
+  "schema_version": "1.0",
+  "scope": "category:mode_accessories",
+  "entries": [
+    {
+      "id": "legacy.translation_glossary.076",
+      "kind": "adjective_or_description",
+      "aliases": [
+        {
+          "text": "mini",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "petite",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "صغيرة",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "ميني",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "ميني",
+        "latin": null
+      },
+      "ar": "صغيرة",
+      "fr": "mini",
+      "en": null,
+      "category": "mode_accessories",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/translation_glossary.json",
+        "entry_index": 76
+      }
+    },
+    {
+      "id": "legacy.clothes_glossary.000",
+      "kind": "clothing_product",
+      "aliases": [
+        {
+          "text": "vêtement",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "vetement",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "vêtements",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "vetements",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "clothes",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "لباس",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "ملابس",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "حوايج",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "حوايج",
+        "latin": null
+      },
+      "ar": "ملابس",
+      "fr": "vêtement",
+      "en": null,
+      "category": "mode_accessories",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/clothes_glossary.json",
+        "entry_index": 0
+      }
+    },
+    {
+      "id": "legacy.clothes_glossary.001",
+      "kind": "clothing_product",
+      "aliases": [
+        {
+          "text": "t-shirt",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "tee shirt",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "tee-shirt",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "تي شيرت",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "تيشيرت",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "t-shirt",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "تي شورت",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "تي شيرت",
+        "latin": null
+      },
+      "ar": "قميص",
+      "fr": "t-shirt",
+      "en": null,
+      "category": "mode_accessories",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/clothes_glossary.json",
+        "entry_index": 1
+      }
+    },
+    {
+      "id": "legacy.clothes_glossary.002",
+      "kind": "clothing_product",
+      "aliases": [
+        {
+          "text": "chemise",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "shirt",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "قميص",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "chemise homme",
+          "language": "und",
+          "script": "latin"
+        }
+      ],
+      "derja": {
+        "arabic": "قميجة",
+        "latin": null
+      },
+      "ar": "قميص",
+      "fr": "chemise",
+      "en": null,
+      "category": "mode_accessories",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/clothes_glossary.json",
+        "entry_index": 2
+      }
+    },
+    {
+      "id": "legacy.clothes_glossary.003",
+      "kind": "clothing_product",
+      "aliases": [
+        {
+          "text": "pantalon",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "pants",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "trousers",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "سروال",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "sarwel",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "sarouel",
+          "language": "und",
+          "script": "latin"
+        }
+      ],
+      "derja": {
+        "arabic": "سروال",
+        "latin": null
+      },
+      "ar": "سروال",
+      "fr": "pantalon",
+      "en": null,
+      "category": "mode_accessories",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/clothes_glossary.json",
+        "entry_index": 3
+      }
+    },
+    {
+      "id": "legacy.clothes_glossary.004",
+      "kind": "clothing_product",
+      "aliases": [
+        {
+          "text": "jean",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "jeans",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "جينز",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "جين",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "جينز",
+        "latin": null
+      },
+      "ar": "جينز",
+      "fr": "jean",
+      "en": null,
+      "category": "mode_accessories",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/clothes_glossary.json",
+        "entry_index": 4
+      }
+    },
+    {
+      "id": "legacy.clothes_glossary.005",
+      "kind": "clothing_product",
+      "aliases": [
+        {
+          "text": "robe",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "dress",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "فستان",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "fustan",
+          "language": "und",
+          "script": "latin"
+        }
+      ],
+      "derja": {
+        "arabic": "فستان",
+        "latin": null
+      },
+      "ar": "فستان",
+      "fr": "robe",
+      "en": null,
+      "category": "mode_accessories",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/clothes_glossary.json",
+        "entry_index": 5
+      }
+    },
+    {
+      "id": "legacy.clothes_glossary.006",
+      "kind": "clothing_product",
+      "aliases": [
+        {
+          "text": "jupe",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "skirt",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "تنورة",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "تنورة قصيرة",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "تنورة",
+        "latin": null
+      },
+      "ar": "تنورة",
+      "fr": "jupe",
+      "en": null,
+      "category": "mode_accessories",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/clothes_glossary.json",
+        "entry_index": 6
+      }
+    },
+    {
+      "id": "legacy.clothes_glossary.007",
+      "kind": "clothing_product",
+      "aliases": [
+        {
+          "text": "veste",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "jacket",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "coat",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "جاكيت",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "سترة",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "جاكيت",
+        "latin": null
+      },
+      "ar": "سترة",
+      "fr": "veste",
+      "en": null,
+      "category": "mode_accessories",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/clothes_glossary.json",
+        "entry_index": 7
+      }
+    },
+    {
+      "id": "legacy.clothes_glossary.008",
+      "kind": "clothing_product",
+      "aliases": [
+        {
+          "text": "manteau",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "coat",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "معطف",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "مريول شتوي",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "مانطو",
+        "latin": null
+      },
+      "ar": "معطف",
+      "fr": "manteau",
+      "en": null,
+      "category": "mode_accessories",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/clothes_glossary.json",
+        "entry_index": 8
+      }
+    },
+    {
+      "id": "legacy.clothes_glossary.009",
+      "kind": "clothing_product",
+      "aliases": [
+        {
+          "text": "pull",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "sweater",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "pullover",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "كنزة",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "بلوزة",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "بول",
+        "latin": null
+      },
+      "ar": "كنزة",
+      "fr": "pull",
+      "en": null,
+      "category": "mode_accessories",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/clothes_glossary.json",
+        "entry_index": 9
+      }
+    },
+    {
+      "id": "legacy.clothes_glossary.010",
+      "kind": "clothing_product",
+      "aliases": [
+        {
+          "text": "sweat",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "sweatshirt",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "hoodie",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "سويت شيرت",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "هودي",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "سويت بقبعة",
+        "latin": null
+      },
+      "ar": "كنزة بقبعة",
+      "fr": "sweat à capuche",
+      "en": null,
+      "category": "mode_accessories",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/clothes_glossary.json",
+        "entry_index": 10
+      }
+    },
+    {
+      "id": "legacy.clothes_glossary.011",
+      "kind": "clothing_product",
+      "aliases": [
+        {
+          "text": "short",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "shorts",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "شورت",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "سروال قصير",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "شورت",
+        "latin": null
+      },
+      "ar": "سروال قصير",
+      "fr": "short",
+      "en": null,
+      "category": "mode_accessories",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/clothes_glossary.json",
+        "entry_index": 11
+      }
+    },
+    {
+      "id": "legacy.clothes_glossary.017",
+      "kind": "clothing_product",
+      "aliases": [
+        {
+          "text": "casquette",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "cap",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "hat",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "قبعة",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "كاسكيت",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "كاسكيت",
+        "latin": null
+      },
+      "ar": "قبعة",
+      "fr": "casquette",
+      "en": null,
+      "category": "mode_accessories",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/clothes_glossary.json",
+        "entry_index": 17
+      }
+    },
+    {
+      "id": "legacy.clothes_glossary.018",
+      "kind": "clothing_product",
+      "aliases": [
+        {
+          "text": "ceinture",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "belt",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "حزام",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "سير",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "سير",
+        "latin": null
+      },
+      "ar": "حزام",
+      "fr": "ceinture",
+      "en": null,
+      "category": "mode_accessories",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/clothes_glossary.json",
+        "entry_index": 18
+      }
+    },
+    {
+      "id": "legacy.clothes_glossary.019",
+      "kind": "clothing_product",
+      "aliases": [
+        {
+          "text": "sac",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "bag",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "handbag",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "حقيبة",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "ساك",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "ساك",
+        "latin": null
+      },
+      "ar": "حقيبة",
+      "fr": "sac",
+      "en": null,
+      "category": "mode_accessories",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/clothes_glossary.json",
+        "entry_index": 19
+      }
+    },
+    {
+      "id": "legacy.clothes_glossary.020",
+      "kind": "clothing_product",
+      "aliases": [
+        {
+          "text": "maillot",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "swimsuit",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "bathing suit",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "مايوه",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "لباس سباحة",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "مايوه",
+        "latin": null
+      },
+      "ar": "لباس سباحة",
+      "fr": "maillot de bain",
+      "en": null,
+      "category": "mode_accessories",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/clothes_glossary.json",
+        "entry_index": 20
+      }
+    },
+    {
+      "id": "legacy.clothes_glossary.021",
+      "kind": "clothing_product",
+      "aliases": [
+        {
+          "text": "pyjama",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "pajamas",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "بيجاما",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "بيجامة",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "بيجاما",
+        "latin": null
+      },
+      "ar": "بيجاما",
+      "fr": "pyjama",
+      "en": null,
+      "category": "mode_accessories",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/clothes_glossary.json",
+        "entry_index": 21
+      }
+    },
+    {
+      "id": "legacy.clothes_glossary.022",
+      "kind": "clothing_product",
+      "aliases": [
+        {
+          "text": "sous-vêtement",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "sous vetement",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "underwear",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "ملابس داخلية",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "سليب",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "سليب",
+        "latin": null
+      },
+      "ar": "ملابس داخلية",
+      "fr": "sous-vêtement",
+      "en": null,
+      "category": "mode_accessories",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/clothes_glossary.json",
+        "entry_index": 22
+      }
+    },
+    {
+      "id": "legacy.clothes_glossary.023",
+      "kind": "adjective_or_description",
+      "aliases": [
+        {
+          "text": "mini",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "ميني",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "ميني",
+        "latin": null
+      },
+      "ar": "صغير",
+      "fr": "mini",
+      "en": null,
+      "category": "mode_accessories",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/clothes_glossary.json",
+        "entry_index": 23
+      }
+    },
+    {
+      "id": "legacy.fashion_glossary.001",
+      "kind": "product_description",
+      "aliases": [
+        {
+          "text": "جميع الملابس النسائية",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "الملابس النسائية",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "ملابس نسائية",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "الحوايج النسائية الكل",
+        "latin": null
+      },
+      "ar": "جميع الملابس النسائية",
+      "fr": "tous les vêtements pour femmes",
+      "en": null,
+      "category": "mode_accessories",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "frontend/data/fashion_glossary.json",
+        "entry_index": 1
+      }
+    },
+    {
+      "id": "legacy.fashion_glossary.002",
+      "kind": "clothing_product_or_phrase",
+      "aliases": [
+        {
+          "text": "الفساتين",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "فستان",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "فساتين",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "فساتين",
+        "latin": null
+      },
+      "ar": "فساتين",
+      "fr": "robes",
+      "en": null,
+      "category": "mode_accessories",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "frontend/data/fashion_glossary.json",
+        "entry_index": 2
+      }
+    },
+    {
+      "id": "legacy.fashion_glossary.006",
+      "kind": "clothing_product_or_phrase",
+      "aliases": [
+        {
+          "text": "vêtement",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "vetement",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "clothes",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "لباس",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "ملابس",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "حوايج",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "حوايج",
+        "latin": null
+      },
+      "ar": "ملابس",
+      "fr": "vêtement",
+      "en": null,
+      "category": "mode_accessories",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "frontend/data/fashion_glossary.json",
+        "entry_index": 6
+      }
+    },
+    {
+      "id": "legacy.fashion_glossary.007",
+      "kind": "clothing_product_or_phrase",
+      "aliases": [
+        {
+          "text": "t-shirt",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "tee shirt",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "تي شيرت",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "تي شيرت",
+        "latin": null
+      },
+      "ar": "قميص",
+      "fr": "t-shirt",
+      "en": null,
+      "category": "mode_accessories",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "frontend/data/fashion_glossary.json",
+        "entry_index": 7
+      }
+    },
+    {
+      "id": "legacy.fashion_glossary.008",
+      "kind": "clothing_product_or_phrase",
+      "aliases": [
+        {
+          "text": "pantalon",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "pants",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "سروال",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "sarwel",
+          "language": "und",
+          "script": "latin"
+        }
+      ],
+      "derja": {
+        "arabic": "سروال",
+        "latin": null
+      },
+      "ar": "سروال",
+      "fr": "pantalon",
+      "en": null,
+      "category": "mode_accessories",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "frontend/data/fashion_glossary.json",
+        "entry_index": 8
+      }
+    },
+    {
+      "id": "legacy.fashion_glossary.009",
+      "kind": "clothing_product_or_phrase",
+      "aliases": [
+        {
+          "text": "jean",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "jeans",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "جينز",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "جينز",
+        "latin": null
+      },
+      "ar": "جينز",
+      "fr": "jean",
+      "en": null,
+      "category": "mode_accessories",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "frontend/data/fashion_glossary.json",
+        "entry_index": 9
+      }
+    },
+    {
+      "id": "legacy.fashion_glossary.010",
+      "kind": "clothing_product_or_phrase",
+      "aliases": [
+        {
+          "text": "robe",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "dress",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "فستان",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "فستان",
+        "latin": null
+      },
+      "ar": "فستان",
+      "fr": "robe",
+      "en": null,
+      "category": "mode_accessories",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "frontend/data/fashion_glossary.json",
+        "entry_index": 10
+      }
+    },
+    {
+      "id": "legacy.fashion_glossary.011",
+      "kind": "clothing_product_or_phrase",
+      "aliases": [
+        {
+          "text": "veste",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "jacket",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "جاكيت",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "جاكيت",
+        "latin": null
+      },
+      "ar": "سترة",
+      "fr": "veste",
+      "en": null,
+      "category": "mode_accessories",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "frontend/data/fashion_glossary.json",
+        "entry_index": 11
+      }
+    },
+    {
+      "id": "legacy.fashion_glossary.013",
+      "kind": "clothing_product_or_phrase",
+      "aliases": [
+        {
+          "text": "sac",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "bag",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "حقيبة",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "ساك",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "ساك",
+        "latin": null
+      },
+      "ar": "حقيبة",
+      "fr": "sac",
+      "en": null,
+      "category": "mode_accessories",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "frontend/data/fashion_glossary.json",
+        "entry_index": 13
+      }
+    },
+    {
+      "id": "legacy.fashion_glossary.014",
+      "kind": "adjective_or_description",
+      "aliases": [
+        {
+          "text": "mini",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "ميني",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "ميني",
+        "latin": null
+      },
+      "ar": "صغير",
+      "fr": "mini",
+      "en": null,
+      "category": "mode_accessories",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "frontend/data/fashion_glossary.json",
+        "entry_index": 14
+      }
+    },
+    {
+      "id": "legacy.mode_accessories.000",
+      "kind": "clothing_product",
+      "aliases": [
+        {
+          "text": "بمناسبة افتتاح المحل الجديد",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "افتتاح المحل الجديد",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "بمناسبة افتتاح الحانوت الجديد",
+        "latin": null
+      },
+      "ar": "بمناسبة افتتاح المحل الجديد",
+      "fr": "à l’occasion de l’ouverture du nouveau magasin",
+      "en": null,
+      "category": "mode_accessories",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/category_glossaries/mode_accessories.json",
+        "entry_index": 0
+      }
+    },
+    {
+      "id": "legacy.mode_accessories.001",
+      "kind": "clothing_product",
+      "aliases": [
+        {
+          "text": "جميع الملابس النسائية",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "الملابس النسائية",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "ملابس نسائية",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "الحوايج النسائية الكل",
+        "latin": null
+      },
+      "ar": "جميع الملابس النسائية",
+      "fr": "tous les vêtements pour femmes",
+      "en": null,
+      "category": "mode_accessories",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/category_glossaries/mode_accessories.json",
+        "entry_index": 1
+      }
+    },
+    {
+      "id": "legacy.mode_accessories.002",
+      "kind": "clothing_product",
+      "aliases": [
+        {
+          "text": "الفساتين",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "فستان",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "فساتين",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "فساتين",
+        "latin": null
+      },
+      "ar": "فساتين",
+      "fr": "robes",
+      "en": null,
+      "category": "mode_accessories",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/category_glossaries/mode_accessories.json",
+        "entry_index": 2
+      }
+    },
+    {
+      "id": "legacy.mode_accessories.003",
+      "kind": "clothing_product",
+      "aliases": [
+        {
+          "text": "توصيل مجاني للطلبات اللي تفوت 100 دينار",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "توصيل مجاني عند تجاوز 100 دينار",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "توصيل مجاني",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "توصيل ببلاش",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "التوصيل ببلاش",
+        "latin": null
+      },
+      "ar": "توصيل مجاني",
+      "fr": "livraison gratuite",
+      "en": null,
+      "category": "mode_accessories",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/category_glossaries/mode_accessories.json",
+        "entry_index": 3
+      }
+    },
+    {
+      "id": "legacy.mode_accessories.004",
+      "kind": "clothing_product",
+      "aliases": [
+        {
+          "text": "الطلبات اللي تفوت 100 دينار",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "الطلبات التي تتجاوز 100 دينار",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "الطلبات اللي تفوت 100 دينار",
+        "latin": null
+      },
+      "ar": "الطلبات التي تتجاوز 100 دينار",
+      "fr": "les commandes de plus de 100 dinars",
+      "en": null,
+      "category": "mode_accessories",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/category_glossaries/mode_accessories.json",
+        "entry_index": 4
+      }
+    },
+    {
+      "id": "legacy.mode_accessories.005",
+      "kind": "clothing_product",
+      "aliases": [
+        {
+          "text": "العرض متواصل حتى نهار الأحد",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "حتى نهار الأحد",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "نهار الأحد",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "نهار الحد",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "العرض متواصل حتى نهار الأحد",
+        "latin": null
+      },
+      "ar": "العرض متواصل حتى يوم الأحد",
+      "fr": "offre valable jusqu’à dimanche",
+      "en": null,
+      "category": "mode_accessories",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/category_glossaries/mode_accessories.json",
+        "entry_index": 5
+      }
+    },
+    {
+      "id": "legacy.mode_accessories.006",
+      "kind": "clothing_product",
+      "aliases": [
+        {
+          "text": "vêtement",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "vetement",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "clothes",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "لباس",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "ملابس",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "حوايج",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "حوايج",
+        "latin": null
+      },
+      "ar": "ملابس",
+      "fr": "vêtement",
+      "en": null,
+      "category": "mode_accessories",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/category_glossaries/mode_accessories.json",
+        "entry_index": 6
+      }
+    },
+    {
+      "id": "legacy.mode_accessories.007",
+      "kind": "clothing_product",
+      "aliases": [
+        {
+          "text": "t-shirt",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "tee shirt",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "تي شيرت",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "تي شيرت",
+        "latin": null
+      },
+      "ar": "قميص",
+      "fr": "t-shirt",
+      "en": null,
+      "category": "mode_accessories",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/category_glossaries/mode_accessories.json",
+        "entry_index": 7
+      }
+    },
+    {
+      "id": "legacy.mode_accessories.008",
+      "kind": "clothing_product",
+      "aliases": [
+        {
+          "text": "pantalon",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "pants",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "سروال",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "sarwel",
+          "language": "und",
+          "script": "latin"
+        }
+      ],
+      "derja": {
+        "arabic": "سروال",
+        "latin": null
+      },
+      "ar": "سروال",
+      "fr": "pantalon",
+      "en": null,
+      "category": "mode_accessories",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/category_glossaries/mode_accessories.json",
+        "entry_index": 8
+      }
+    },
+    {
+      "id": "legacy.mode_accessories.009",
+      "kind": "clothing_product",
+      "aliases": [
+        {
+          "text": "jean",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "jeans",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "جينز",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "جينز",
+        "latin": null
+      },
+      "ar": "جينز",
+      "fr": "jean",
+      "en": null,
+      "category": "mode_accessories",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/category_glossaries/mode_accessories.json",
+        "entry_index": 9
+      }
+    },
+    {
+      "id": "legacy.mode_accessories.010",
+      "kind": "clothing_product",
+      "aliases": [
+        {
+          "text": "robe",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "dress",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "فستان",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "فستان",
+        "latin": null
+      },
+      "ar": "فستان",
+      "fr": "robe",
+      "en": null,
+      "category": "mode_accessories",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/category_glossaries/mode_accessories.json",
+        "entry_index": 10
+      }
+    },
+    {
+      "id": "legacy.mode_accessories.011",
+      "kind": "clothing_product",
+      "aliases": [
+        {
+          "text": "veste",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "jacket",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "جاكيت",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "جاكيت",
+        "latin": null
+      },
+      "ar": "سترة",
+      "fr": "veste",
+      "en": null,
+      "category": "mode_accessories",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/category_glossaries/mode_accessories.json",
+        "entry_index": 11
+      }
+    },
+    {
+      "id": "legacy.mode_accessories.013",
+      "kind": "clothing_product",
+      "aliases": [
+        {
+          "text": "sac",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "bag",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "حقيبة",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "ساك",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "ساك",
+        "latin": null
+      },
+      "ar": "حقيبة",
+      "fr": "sac",
+      "en": null,
+      "category": "mode_accessories",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/category_glossaries/mode_accessories.json",
+        "entry_index": 13
+      }
+    },
+    {
+      "id": "legacy.mode_accessories.014",
+      "kind": "adjective_or_description",
+      "aliases": [
+        {
+          "text": "mini",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "ميني",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "ميني",
+        "latin": null
+      },
+      "ar": "صغير",
+      "fr": "mini",
+      "en": null,
+      "category": "mode_accessories",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/category_glossaries/mode_accessories.json",
+        "entry_index": 14
+      }
+    },
+    {
+      "id": "legacy.mode_accessories.015",
+      "kind": "promotion",
+      "aliases": [
+        {
+          "text": "promotion",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "promo",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "soldes",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "تخفيضات",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "تخفيضات",
+        "latin": null
+      },
+      "ar": "تخفيضات",
+      "fr": "promotion",
+      "en": null,
+      "category": "mode_accessories",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/category_glossaries/mode_accessories.json",
+        "entry_index": 15
+      }
+    },
+    {
+      "id": "clothing.mini_robe_context",
+      "kind": "product_expression",
+      "aliases": [
+        {
+          "text": "mini robe",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "mini-robe",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "robe mini",
+          "language": "und",
+          "script": "latin"
+        }
+      ],
+      "derja": {
+        "arabic": null,
+        "latin": null
+      },
+      "ar": null,
+      "fr": null,
+      "en": null,
+      "category": "mode_accessories",
+      "meaning": "Clothing expression to interpret as a phrase, not as a generic size adjective plus an independently translated product.",
+      "context": [
+        "clothing product phrase"
+      ],
+      "notes": "Added from the user requirement. Do not translate literally without human review.",
+      "review_status": "needs_review",
+      "source": {
+        "user_requirement": true
+      }
+    }
+  ]
+}

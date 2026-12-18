@@ -1,0 +1,8 @@
+[
+  {"aliases":["café","cafe","coffee","قهوة","9ahwa","kahwa"],"fr":"café","ar":"قهوة","derja":"قهوة"},
+  {"aliases":["thé","the","tea","شاي","atay"],"fr":"thé","ar":"شاي","derja":"أتاي"},
+  {"aliases":["café crème","coffee with cream","قهوة كريمة"],"fr":"café crème","ar":"قهوة بالكريمة","derja":"قهوة بالكريمة"},
+  {"aliases":["capuccino","cappuccino","كابتشينو"],"fr":"cappuccino","ar":"كابتشينو","derja":"كابتشينو"},
+  {"aliases":["chocolat chaud","hot chocolate","شوكولاتة ساخنة"],"fr":"chocolat chaud","ar":"شوكولاتة ساخنة","derja":"شوكولاتة سخونة"},
+  {"aliases":["croissant","كرواسان"],"fr":"croissant","ar":"كرواسان","derja":"كرواسان"}
+]

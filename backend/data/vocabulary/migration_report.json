@@ -1,0 +1,3674 @@
+{
+  "schema_version": "1.0",
+  "source_entry_count": 259,
+  "entries": [
+    {
+      "source_file": "backend/data/translation_glossary.json",
+      "source_entry_index": 0,
+      "source_id": "legacy.translation_glossary.000",
+      "aliases": [
+        "gezoz",
+        "gazouz",
+        "gazoz",
+        "gazouze",
+        "soda",
+        "soft drink",
+        "boisson gazeuse",
+        "boisson gazeuses",
+        "مشروب غازي",
+        "مشروبات غازية",
+        "غازوز",
+        "قازوز",
+        "غازية"
+      ],
+      "destination": "backend/data/vocabulary/categories/grocery_food.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/translation_glossary.json",
+      "source_entry_index": 1,
+      "source_id": "legacy.translation_glossary.001",
+      "aliases": [
+        "fricasse",
+        "fricassé",
+        "fricassee",
+        "فريكاسي"
+      ],
+      "destination": "backend/data/vocabulary/categories/restauration.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/translation_glossary.json",
+      "source_entry_index": 2,
+      "source_id": "legacy.translation_glossary.002",
+      "aliases": [
+        "kafteji",
+        "kaftaji",
+        "كفتاجي",
+        "كفتجي"
+      ],
+      "destination": "backend/data/vocabulary/categories/restauration.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/translation_glossary.json",
+      "source_entry_index": 3,
+      "source_id": "legacy.translation_glossary.003",
+      "aliases": [
+        "mlawi",
+        "mlaoui",
+        "ملاوي"
+      ],
+      "destination": "backend/data/vocabulary/categories/restauration.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/translation_glossary.json",
+      "source_entry_index": 4,
+      "source_id": "legacy.translation_glossary.004",
+      "aliases": [
+        "ma",
+        "mé",
+        "may",
+        "eau",
+        "water",
+        "ماء",
+        "ما"
+      ],
+      "destination": "backend/data/vocabulary/categories/grocery_food.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/translation_glossary.json",
+      "source_entry_index": 5,
+      "source_id": "legacy.translation_glossary.005",
+      "aliases": [
+        "lablebi",
+        "lablabi",
+        "لبلابي"
+      ],
+      "destination": "backend/data/vocabulary/categories/restauration.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/translation_glossary.json",
+      "source_entry_index": 6,
+      "source_id": "legacy.translation_glossary.006",
+      "aliases": [
+        "7lib",
+        "hlib",
+        "halib",
+        "lait",
+        "milk",
+        "حليب"
+      ],
+      "destination": "backend/data/vocabulary/categories/grocery_food.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/translation_glossary.json",
+      "source_entry_index": 7,
+      "source_id": "legacy.translation_glossary.007",
+      "aliases": [
+        "5obz",
+        "khobz",
+        "khobze",
+        "pain",
+        "bread",
+        "خبز",
+        "خبزة"
+      ],
+      "destination": "backend/data/vocabulary/categories/grocery_food.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/translation_glossary.json",
+      "source_entry_index": 8,
+      "source_id": "legacy.translation_glossary.008",
+      "aliases": [
+        "9ahwa",
+        "kahwa",
+        "qahwa",
+        "café",
+        "cafe",
+        "coffee",
+        "قهوة"
+      ],
+      "destination": "backend/data/vocabulary/categories/grocery_food.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/translation_glossary.json",
+      "source_entry_index": 9,
+      "source_id": "legacy.translation_glossary.009",
+      "aliases": [
+        "7liba",
+        "hliba",
+        "lait",
+        "milk",
+        "حليبة",
+        "حليب"
+      ],
+      "destination": "backend/data/vocabulary/categories/grocery_food.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/translation_glossary.json",
+      "source_entry_index": 10,
+      "source_id": "legacy.translation_glossary.010",
+      "aliases": [
+        "3asira",
+        "assira",
+        "3sir",
+        "jus",
+        "juice",
+        "عصير"
+      ],
+      "destination": "backend/data/vocabulary/categories/grocery_food.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/translation_glossary.json",
+      "source_entry_index": 11,
+      "source_id": "legacy.translation_glossary.011",
+      "aliases": [
+        "tfa7",
+        "teffe7",
+        "pomme",
+        "apple",
+        "تفاح"
+      ],
+      "destination": "backend/data/vocabulary/categories/grocery_food.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/translation_glossary.json",
+      "source_entry_index": 12,
+      "source_id": "legacy.translation_glossary.012",
+      "aliases": [
+        "mouz",
+        "moz",
+        "banane",
+        "banana",
+        "موز"
+      ],
+      "destination": "backend/data/vocabulary/categories/grocery_food.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/translation_glossary.json",
+      "source_entry_index": 13,
+      "source_id": "legacy.translation_glossary.013",
+      "aliases": [
+        "batata",
+        "patata",
+        "pomme de terre",
+        "potato",
+        "potatoes",
+        "بطاطا",
+        "بطاطس"
+      ],
+      "destination": "backend/data/vocabulary/categories/grocery_food.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/translation_glossary.json",
+      "source_entry_index": 14,
+      "source_id": "legacy.translation_glossary.014",
+      "aliases": [
+        "3dham",
+        "3dhem",
+        "بيض",
+        "عظم",
+        "œuf",
+        "oeuf",
+        "oeufs",
+        "egg",
+        "eggs"
+      ],
+      "destination": "backend/data/vocabulary/categories/grocery_food.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/translation_glossary.json",
+      "source_entry_index": 15,
+      "source_id": "legacy.translation_glossary.015",
+      "aliases": [
+        "7out",
+        "hout",
+        "poisson",
+        "fish",
+        "حوت",
+        "سمك"
+      ],
+      "destination": "backend/data/vocabulary/categories/restauration.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/translation_glossary.json",
+      "source_entry_index": 16,
+      "source_id": "legacy.translation_glossary.016",
+      "aliases": [
+        "djaj",
+        "jaj",
+        "jaaj",
+        "poulet",
+        "chicken",
+        "دجاج"
+      ],
+      "destination": "backend/data/vocabulary/categories/grocery_food.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/translation_glossary.json",
+      "source_entry_index": 17,
+      "source_id": "legacy.translation_glossary.017",
+      "aliases": [
+        "fromage",
+        "fromaj",
+        "cheese",
+        "جبن",
+        "فرماج"
+      ],
+      "destination": "backend/data/vocabulary/categories/grocery_food.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/translation_glossary.json",
+      "source_entry_index": 18,
+      "source_id": "legacy.translation_glossary.018",
+      "aliases": [
+        "thon",
+        "ton",
+        "tuna",
+        "تن",
+        "تونة"
+      ],
+      "destination": "backend/data/vocabulary/categories/restauration.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/translation_glossary.json",
+      "source_entry_index": 19,
+      "source_id": "legacy.translation_glossary.019",
+      "aliases": [
+        "sokkar",
+        "sukar",
+        "sucre",
+        "sugar",
+        "سكر"
+      ],
+      "destination": "backend/data/vocabulary/categories/grocery_food.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/translation_glossary.json",
+      "source_entry_index": 20,
+      "source_id": "legacy.translation_glossary.020",
+      "aliases": [
+        "mel7",
+        "mil7",
+        "sel",
+        "salt",
+        "ملح"
+      ],
+      "destination": "backend/data/vocabulary/categories/grocery_food.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/translation_glossary.json",
+      "source_entry_index": 21,
+      "source_id": "legacy.translation_glossary.021",
+      "aliases": [
+        "zit",
+        "zayt",
+        "huile",
+        "oil",
+        "زيت"
+      ],
+      "destination": "backend/data/vocabulary/categories/grocery_food.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/translation_glossary.json",
+      "source_entry_index": 22,
+      "source_id": "legacy.translation_glossary.022",
+      "aliases": [
+        "tomatem",
+        "tomate",
+        "tomatoes",
+        "tomato",
+        "طماطم"
+      ],
+      "destination": "backend/data/vocabulary/categories/grocery_food.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/translation_glossary.json",
+      "source_entry_index": 23,
+      "source_id": "legacy.translation_glossary.023",
+      "aliases": [
+        "bsal",
+        "basal",
+        "oignon",
+        "onion",
+        "onions",
+        "بصل"
+      ],
+      "destination": "backend/data/vocabulary/categories/grocery_food.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/translation_glossary.json",
+      "source_entry_index": 24,
+      "source_id": "legacy.translation_glossary.024",
+      "aliases": [
+        "felfel",
+        "filfil",
+        "poivron",
+        "pepper",
+        "bell pepper",
+        "فلفل"
+      ],
+      "destination": "backend/data/vocabulary/categories/grocery_food.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/translation_glossary.json",
+      "source_entry_index": 25,
+      "source_id": "legacy.translation_glossary.025",
+      "aliases": [
+        "ojja",
+        "ojja merguez",
+        "عجة",
+        "أجة"
+      ],
+      "destination": "backend/data/vocabulary/categories/restauration.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/translation_glossary.json",
+      "source_entry_index": 26,
+      "source_id": "legacy.translation_glossary.026",
+      "aliases": [
+        "couscous",
+        "kosksi",
+        "كسكسي",
+        "كُسْكُس"
+      ],
+      "destination": "backend/data/vocabulary/categories/restauration.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/translation_glossary.json",
+      "source_entry_index": 27,
+      "source_id": "legacy.translation_glossary.027",
+      "aliases": [
+        "frites",
+        "fried potatoes",
+        "fries",
+        "بطاطا مقلية",
+        "فريت",
+        "frit"
+      ],
+      "destination": "backend/data/vocabulary/categories/restauration.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/translation_glossary.json",
+      "source_entry_index": 28,
+      "source_id": "legacy.translation_glossary.028",
+      "aliases": [
+        "salade",
+        "salad",
+        "سلطة",
+        "slata"
+      ],
+      "destination": "backend/data/vocabulary/categories/restauration.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/translation_glossary.json",
+      "source_entry_index": 29,
+      "source_id": "legacy.translation_glossary.029",
+      "aliases": [
+        "crepe",
+        "crêpe",
+        "كريب"
+      ],
+      "destination": "backend/data/vocabulary/categories/cafe_tea.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/translation_glossary.json",
+      "source_entry_index": 30,
+      "source_id": "legacy.translation_glossary.030",
+      "aliases": [
+        "glace",
+        "ice cream",
+        "gelato",
+        "مثلجات",
+        "بوظة"
+      ],
+      "destination": "backend/data/vocabulary/categories/cafe_tea.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/translation_glossary.json",
+      "source_entry_index": 31,
+      "source_id": "legacy.translation_glossary.031",
+      "aliases": [
+        "chocolat",
+        "chocolate",
+        "شوكولاتة",
+        "شوكولا"
+      ],
+      "destination": "backend/data/vocabulary/categories/cafe_tea.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/translation_glossary.json",
+      "source_entry_index": 32,
+      "source_id": "legacy.translation_glossary.032",
+      "aliases": [
+        "gateau",
+        "gâteau",
+        "cake",
+        "كيك",
+        "gatto",
+        "قاطو"
+      ],
+      "destination": "backend/data/vocabulary/categories/cafe_tea.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/translation_glossary.json",
+      "source_entry_index": 33,
+      "source_id": "legacy.translation_glossary.033",
+      "aliases": [
+        "donut",
+        "doughnut",
+        "دونات"
+      ],
+      "destination": "backend/data/vocabulary/categories/cafe_tea.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/translation_glossary.json",
+      "source_entry_index": 34,
+      "source_id": "legacy.translation_glossary.034",
+      "aliases": [
+        "croissant",
+        "كرواسان"
+      ],
+      "destination": "backend/data/vocabulary/categories/cafe_tea.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/translation_glossary.json",
+      "source_entry_index": 35,
+      "source_id": "legacy.translation_glossary.035",
+      "aliases": [
+        "pizza",
+        "بيتزا"
+      ],
+      "destination": "backend/data/vocabulary/categories/restauration.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/translation_glossary.json",
+      "source_entry_index": 36,
+      "source_id": "legacy.translation_glossary.036",
+      "aliases": [
+        "burger",
+        "hamburger",
+        "برجر",
+        "همبرغر"
+      ],
+      "destination": "backend/data/vocabulary/categories/restauration.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/translation_glossary.json",
+      "source_entry_index": 37,
+      "source_id": "legacy.translation_glossary.037",
+      "aliases": [
+        "sandwich",
+        "ساندويتش",
+        "ساندويش"
+      ],
+      "destination": "backend/data/vocabulary/categories/restauration.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/translation_glossary.json",
+      "source_entry_index": 38,
+      "source_id": "legacy.translation_glossary.038",
+      "aliases": [
+        "panini",
+        "بانيني"
+      ],
+      "destination": "backend/data/vocabulary/categories/restauration.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/translation_glossary.json",
+      "source_entry_index": 39,
+      "source_id": "legacy.translation_glossary.039",
+      "aliases": [
+        "tacos",
+        "تاكوس"
+      ],
+      "destination": "backend/data/vocabulary/categories/restauration.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/translation_glossary.json",
+      "source_entry_index": 40,
+      "source_id": "legacy.translation_glossary.040",
+      "aliases": [
+        "shawarma",
+        "chawarma",
+        "شاورما",
+        "شوارما"
+      ],
+      "destination": "backend/data/vocabulary/categories/restauration.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/translation_glossary.json",
+      "source_entry_index": 41,
+      "source_id": "legacy.translation_glossary.041",
+      "aliases": [
+        "makloub",
+        "maklouba",
+        "مقلوب",
+        "مكلوب"
+      ],
+      "destination": "backend/data/vocabulary/categories/restauration.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/translation_glossary.json",
+      "source_entry_index": 42,
+      "source_id": "legacy.translation_glossary.042",
+      "aliases": [
+        "chapati",
+        "chapatti",
+        "شباتي",
+        "شفاتي"
+      ],
+      "destination": "backend/data/vocabulary/categories/restauration.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/translation_glossary.json",
+      "source_entry_index": 43,
+      "source_id": "legacy.translation_glossary.043",
+      "aliases": [
+        "brik",
+        "brique",
+        "بريك"
+      ],
+      "destination": "backend/data/vocabulary/categories/restauration.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/translation_glossary.json",
+      "source_entry_index": 44,
+      "source_id": "legacy.translation_glossary.044",
+      "aliases": [
+        "bambalouni",
+        "bambaloune",
+        "بنبلاوني",
+        "بمبلوني"
+      ],
+      "destination": "backend/data/vocabulary/categories/restauration.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/translation_glossary.json",
+      "source_entry_index": 45,
+      "source_id": "legacy.translation_glossary.045",
+      "aliases": [
+        "sushi",
+        "سوشي"
+      ],
+      "destination": "backend/data/vocabulary/categories/restauration.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/translation_glossary.json",
+      "source_entry_index": 46,
+      "source_id": "legacy.translation_glossary.046",
+      "aliases": [
+        "pates",
+        "pâtes",
+        "pasta",
+        "pastas",
+        "معكرونة",
+        "مكرونة"
+      ],
+      "destination": "backend/data/vocabulary/categories/restauration.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/translation_glossary.json",
+      "source_entry_index": 47,
+      "source_id": "legacy.translation_glossary.047",
+      "aliases": [
+        "riz",
+        "rice",
+        "أرز"
+      ],
+      "destination": "backend/data/vocabulary/categories/restauration.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/translation_glossary.json",
+      "source_entry_index": 48,
+      "source_id": "legacy.translation_glossary.048",
+      "aliases": [
+        "viande",
+        "meat",
+        "لحوم",
+        "لحم"
+      ],
+      "destination": "backend/data/vocabulary/categories/grocery_food.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/translation_glossary.json",
+      "source_entry_index": 49,
+      "source_id": "legacy.translation_glossary.049",
+      "aliases": [
+        "agneau",
+        "lamb",
+        "خروف",
+        "غنم"
+      ],
+      "destination": "backend/data/vocabulary/categories/grocery_food.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/translation_glossary.json",
+      "source_entry_index": 50,
+      "source_id": "legacy.translation_glossary.050",
+      "aliases": [
+        "boeuf",
+        "bœuf",
+        "beef",
+        "لحم بقر",
+        "بقر"
+      ],
+      "destination": "backend/data/vocabulary/categories/grocery_food.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/translation_glossary.json",
+      "source_entry_index": 51,
+      "source_id": "legacy.translation_glossary.051",
+      "aliases": [
+        "merguez",
+        "مرقاز",
+        "مرقاس"
+      ],
+      "destination": "backend/data/vocabulary/categories/restauration.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/translation_glossary.json",
+      "source_entry_index": 52,
+      "source_id": "legacy.translation_glossary.052",
+      "aliases": [
+        "soupe",
+        "soup",
+        "حساء",
+        "شوربة"
+      ],
+      "destination": "backend/data/vocabulary/categories/restauration.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/translation_glossary.json",
+      "source_entry_index": 53,
+      "source_id": "legacy.translation_glossary.053",
+      "aliases": [
+        "the",
+        "thé",
+        "tea",
+        "شاي"
+      ],
+      "destination": "backend/data/vocabulary/categories/cafe_tea.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/translation_glossary.json",
+      "source_entry_index": 54,
+      "source_id": "legacy.translation_glossary.054",
+      "aliases": [
+        "limonade",
+        "ليمونادة",
+        "lemonade"
+      ],
+      "destination": "backend/data/vocabulary/categories/cafe_tea.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/translation_glossary.json",
+      "source_entry_index": 55,
+      "source_id": "legacy.translation_glossary.055",
+      "aliases": [
+        "lait glace",
+        "milkshake",
+        "milk shake",
+        "ميكشاك",
+        "ميلك شيك"
+      ],
+      "destination": "backend/data/vocabulary/categories/cafe_tea.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/translation_glossary.json",
+      "source_entry_index": 56,
+      "source_id": "legacy.translation_glossary.056",
+      "aliases": [
+        "bouteille",
+        "bottle",
+        "قارورة",
+        "زجاجة"
+      ],
+      "destination": "backend/data/vocabulary/common.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/translation_glossary.json",
+      "source_entry_index": 57,
+      "source_id": "legacy.translation_glossary.057",
+      "aliases": [
+        "canette",
+        "can",
+        "علبة",
+        "كانيطة"
+      ],
+      "destination": "backend/data/vocabulary/common.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/translation_glossary.json",
+      "source_entry_index": 58,
+      "source_id": "legacy.translation_glossary.058",
+      "aliases": [
+        "promo",
+        "promotion",
+        "ترويج",
+        "عرض"
+      ],
+      "destination": "backend/data/vocabulary/promotions.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/translation_glossary.json",
+      "source_entry_index": 59,
+      "source_id": "legacy.translation_glossary.059",
+      "aliases": [
+        "remise",
+        "reduction",
+        "réduction",
+        "discount",
+        "خصم",
+        "تخفيض"
+      ],
+      "destination": "backend/data/vocabulary/promotions.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/translation_glossary.json",
+      "source_entry_index": 60,
+      "source_id": "legacy.translation_glossary.060",
+      "aliases": [
+        "gratuit",
+        "free",
+        "مجاني",
+        "بلاش",
+        "par gratuit"
+      ],
+      "destination": "backend/data/vocabulary/promotions.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/translation_glossary.json",
+      "source_entry_index": 61,
+      "source_id": "legacy.translation_glossary.061",
+      "aliases": [
+        "offert",
+        "cadeau",
+        "freebie",
+        "هدية",
+        "مهدي",
+        "مصوّر"
+      ],
+      "destination": "backend/data/vocabulary/promotions.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/translation_glossary.json",
+      "source_entry_index": 62,
+      "source_id": "legacy.translation_glossary.062",
+      "aliases": [
+        "solde",
+        "soldes",
+        "sale",
+        "تصفية",
+        "سولد"
+      ],
+      "destination": "backend/data/vocabulary/promotions.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/translation_glossary.json",
+      "source_entry_index": 63,
+      "source_id": "legacy.translation_glossary.063",
+      "aliases": [
+        "prix",
+        "price",
+        "ثمن",
+        "سعر"
+      ],
+      "destination": "backend/data/vocabulary/common.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/translation_glossary.json",
+      "source_entry_index": 64,
+      "source_id": "legacy.translation_glossary.064",
+      "aliases": [
+        "2 pour 1",
+        "deux pour un",
+        "buy one get one",
+        "bogo",
+        "اثنين بواحد",
+        "واحد على واحد"
+      ],
+      "destination": "backend/data/vocabulary/promotions.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/translation_glossary.json",
+      "source_entry_index": 65,
+      "source_id": "legacy.translation_glossary.065",
+      "aliases": [
+        "pack",
+        "package",
+        "باك",
+        "طقم"
+      ],
+      "destination": "backend/data/vocabulary/promotions.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/translation_glossary.json",
+      "source_entry_index": 66,
+      "source_id": "legacy.translation_glossary.066",
+      "aliases": [
+        "menu",
+        "combination",
+        "composé",
+        "قائمة",
+        "منيو"
+      ],
+      "destination": "backend/data/vocabulary/categories/restauration.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/translation_glossary.json",
+      "source_entry_index": 67,
+      "source_id": "legacy.translation_glossary.067",
+      "aliases": [
+        "livraison",
+        "delivery",
+        "توصيل",
+        "يوصل"
+      ],
+      "destination": "backend/data/vocabulary/categories/services.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/translation_glossary.json",
+      "source_entry_index": 68,
+      "source_id": "legacy.translation_glossary.068",
+      "aliases": [
+        "à emporter",
+        "take away",
+        "takeaway",
+        "carry out",
+        "على الخارجي",
+        "باكش",
+        "tal5rij"
+      ],
+      "destination": "backend/data/vocabulary/categories/services.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/translation_glossary.json",
+      "source_entry_index": 69,
+      "source_id": "legacy.translation_glossary.069",
+      "aliases": [
+        "sur place",
+        "dine in",
+        "على البلاصة",
+        "في المحل"
+      ],
+      "destination": "backend/data/vocabulary/categories/services.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/translation_glossary.json",
+      "source_entry_index": 70,
+      "source_id": "legacy.translation_glossary.070",
+      "aliases": [
+        "nouveau",
+        "nouvelle",
+        "new",
+        "جديد",
+        "جديدة",
+        "jdid"
+      ],
+      "destination": "backend/data/vocabulary/common.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/translation_glossary.json",
+      "source_entry_index": 71,
+      "source_id": "legacy.translation_glossary.071",
+      "aliases": [
+        "special",
+        "spécial",
+        "special offer",
+        "خاص",
+        "سبسيال"
+      ],
+      "destination": "backend/data/vocabulary/promotions.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/translation_glossary.json",
+      "source_entry_index": 72,
+      "source_id": "legacy.translation_glossary.072",
+      "aliases": [
+        "7ar",
+        "har",
+        "حار",
+        "spicy",
+        "épicé"
+      ],
+      "destination": "backend/data/vocabulary/common.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/translation_glossary.json",
+      "source_entry_index": 73,
+      "source_id": "legacy.translation_glossary.073",
+      "aliases": [
+        "7lou",
+        "hlou",
+        "حلو",
+        "sweet",
+        "sucré"
+      ],
+      "destination": "backend/data/vocabulary/common.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/translation_glossary.json",
+      "source_entry_index": 74,
+      "source_id": "legacy.translation_glossary.074",
+      "aliases": [
+        "kbira",
+        "kbir",
+        "كبير",
+        "كبيرة",
+        "grand",
+        "large",
+        "big"
+      ],
+      "destination": "backend/data/vocabulary/common.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/translation_glossary.json",
+      "source_entry_index": 75,
+      "source_id": "legacy.translation_glossary.075",
+      "aliases": [
+        "sghir",
+        "sghira",
+        "صغير",
+        "petit",
+        "small"
+      ],
+      "destination": "backend/data/vocabulary/common.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/translation_glossary.json",
+      "source_entry_index": 76,
+      "source_id": "legacy.translation_glossary.076",
+      "aliases": [
+        "mini",
+        "petite",
+        "صغيرة",
+        "ميني"
+      ],
+      "destination": "backend/data/vocabulary/categories/mode_accessories.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/translation_glossary.json",
+      "source_entry_index": 77,
+      "source_id": "legacy.translation_glossary.077",
+      "aliases": [
+        "mini pizza",
+        "بيتزا صغيرة",
+        "بيتزا ميني",
+        "pizza mini"
+      ],
+      "destination": "backend/data/vocabulary/categories/restauration.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/translation_glossary.json",
+      "source_entry_index": 78,
+      "source_id": "legacy.translation_glossary.078",
+      "aliases": [
+        "medium pizza",
+        "بيتزا متوسطة",
+        "بيتزا وسط",
+        "pizza moyenne"
+      ],
+      "destination": "backend/data/vocabulary/categories/restauration.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/translation_glossary.json",
+      "source_entry_index": 79,
+      "source_id": "legacy.translation_glossary.079",
+      "aliases": [
+        "large pizza",
+        "بيتزا كبيرة",
+        "بيتزا غليظة",
+        "pizza grande"
+      ],
+      "destination": "backend/data/vocabulary/categories/restauration.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/clothes_glossary.json",
+      "source_entry_index": 0,
+      "source_id": "legacy.clothes_glossary.000",
+      "aliases": [
+        "vêtement",
+        "vetement",
+        "vêtements",
+        "vetements",
+        "clothes",
+        "لباس",
+        "ملابس",
+        "حوايج"
+      ],
+      "destination": "backend/data/vocabulary/categories/mode_accessories.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/clothes_glossary.json",
+      "source_entry_index": 1,
+      "source_id": "legacy.clothes_glossary.001",
+      "aliases": [
+        "t-shirt",
+        "tee shirt",
+        "tee-shirt",
+        "تي شيرت",
+        "تيشيرت",
+        "t-shirt",
+        "تي شورت"
+      ],
+      "destination": "backend/data/vocabulary/categories/mode_accessories.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/clothes_glossary.json",
+      "source_entry_index": 2,
+      "source_id": "legacy.clothes_glossary.002",
+      "aliases": [
+        "chemise",
+        "shirt",
+        "قميص",
+        "chemise homme"
+      ],
+      "destination": "backend/data/vocabulary/categories/mode_accessories.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/clothes_glossary.json",
+      "source_entry_index": 3,
+      "source_id": "legacy.clothes_glossary.003",
+      "aliases": [
+        "pantalon",
+        "pants",
+        "trousers",
+        "سروال",
+        "sarwel",
+        "sarouel"
+      ],
+      "destination": "backend/data/vocabulary/categories/mode_accessories.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/clothes_glossary.json",
+      "source_entry_index": 4,
+      "source_id": "legacy.clothes_glossary.004",
+      "aliases": [
+        "jean",
+        "jeans",
+        "جينز",
+        "جين"
+      ],
+      "destination": "backend/data/vocabulary/categories/mode_accessories.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/clothes_glossary.json",
+      "source_entry_index": 5,
+      "source_id": "legacy.clothes_glossary.005",
+      "aliases": [
+        "robe",
+        "dress",
+        "فستان",
+        "fustan"
+      ],
+      "destination": "backend/data/vocabulary/categories/mode_accessories.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/clothes_glossary.json",
+      "source_entry_index": 6,
+      "source_id": "legacy.clothes_glossary.006",
+      "aliases": [
+        "jupe",
+        "skirt",
+        "تنورة",
+        "تنورة قصيرة"
+      ],
+      "destination": "backend/data/vocabulary/categories/mode_accessories.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/clothes_glossary.json",
+      "source_entry_index": 7,
+      "source_id": "legacy.clothes_glossary.007",
+      "aliases": [
+        "veste",
+        "jacket",
+        "coat",
+        "جاكيت",
+        "سترة"
+      ],
+      "destination": "backend/data/vocabulary/categories/mode_accessories.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/clothes_glossary.json",
+      "source_entry_index": 8,
+      "source_id": "legacy.clothes_glossary.008",
+      "aliases": [
+        "manteau",
+        "coat",
+        "معطف",
+        "مريول شتوي"
+      ],
+      "destination": "backend/data/vocabulary/categories/mode_accessories.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/clothes_glossary.json",
+      "source_entry_index": 9,
+      "source_id": "legacy.clothes_glossary.009",
+      "aliases": [
+        "pull",
+        "sweater",
+        "pullover",
+        "كنزة",
+        "بلوزة"
+      ],
+      "destination": "backend/data/vocabulary/categories/mode_accessories.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/clothes_glossary.json",
+      "source_entry_index": 10,
+      "source_id": "legacy.clothes_glossary.010",
+      "aliases": [
+        "sweat",
+        "sweatshirt",
+        "hoodie",
+        "سويت شيرت",
+        "هودي"
+      ],
+      "destination": "backend/data/vocabulary/categories/mode_accessories.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/clothes_glossary.json",
+      "source_entry_index": 11,
+      "source_id": "legacy.clothes_glossary.011",
+      "aliases": [
+        "short",
+        "shorts",
+        "شورت",
+        "سروال قصير"
+      ],
+      "destination": "backend/data/vocabulary/categories/mode_accessories.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/clothes_glossary.json",
+      "source_entry_index": 12,
+      "source_id": "legacy.clothes_glossary.012",
+      "aliases": [
+        "chaussure",
+        "chaussures",
+        "shoes",
+        "sabat",
+        "سباط",
+        "أحذية"
+      ],
+      "destination": "backend/data/vocabulary/categories/shoes.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/clothes_glossary.json",
+      "source_entry_index": 13,
+      "source_id": "legacy.clothes_glossary.013",
+      "aliases": [
+        "baskets",
+        "sneakers",
+        "trainers",
+        "سبادري",
+        "سبادريّة"
+      ],
+      "destination": "backend/data/vocabulary/categories/shoes.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/clothes_glossary.json",
+      "source_entry_index": 14,
+      "source_id": "legacy.clothes_glossary.014",
+      "aliases": [
+        "sandale",
+        "sandales",
+        "sandals",
+        "صندل",
+        "صباط صيفي"
+      ],
+      "destination": "backend/data/vocabulary/categories/shoes.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/clothes_glossary.json",
+      "source_entry_index": 15,
+      "source_id": "legacy.clothes_glossary.015",
+      "aliases": [
+        "botte",
+        "bottes",
+        "boots",
+        "بوت",
+        "جزمة"
+      ],
+      "destination": "backend/data/vocabulary/categories/shoes.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/clothes_glossary.json",
+      "source_entry_index": 16,
+      "source_id": "legacy.clothes_glossary.016",
+      "aliases": [
+        "chaussette",
+        "chaussettes",
+        "socks",
+        "جوارب",
+        "تقاشر"
+      ],
+      "destination": "backend/data/vocabulary/categories/shoes.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/clothes_glossary.json",
+      "source_entry_index": 17,
+      "source_id": "legacy.clothes_glossary.017",
+      "aliases": [
+        "casquette",
+        "cap",
+        "hat",
+        "قبعة",
+        "كاسكيت"
+      ],
+      "destination": "backend/data/vocabulary/categories/mode_accessories.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/clothes_glossary.json",
+      "source_entry_index": 18,
+      "source_id": "legacy.clothes_glossary.018",
+      "aliases": [
+        "ceinture",
+        "belt",
+        "حزام",
+        "سير"
+      ],
+      "destination": "backend/data/vocabulary/categories/mode_accessories.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/clothes_glossary.json",
+      "source_entry_index": 19,
+      "source_id": "legacy.clothes_glossary.019",
+      "aliases": [
+        "sac",
+        "bag",
+        "handbag",
+        "حقيبة",
+        "ساك"
+      ],
+      "destination": "backend/data/vocabulary/categories/mode_accessories.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/clothes_glossary.json",
+      "source_entry_index": 20,
+      "source_id": "legacy.clothes_glossary.020",
+      "aliases": [
+        "maillot",
+        "swimsuit",
+        "bathing suit",
+        "مايوه",
+        "لباس سباحة"
+      ],
+      "destination": "backend/data/vocabulary/categories/mode_accessories.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/clothes_glossary.json",
+      "source_entry_index": 21,
+      "source_id": "legacy.clothes_glossary.021",
+      "aliases": [
+        "pyjama",
+        "pajamas",
+        "بيجاما",
+        "بيجامة"
+      ],
+      "destination": "backend/data/vocabulary/categories/mode_accessories.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/clothes_glossary.json",
+      "source_entry_index": 22,
+      "source_id": "legacy.clothes_glossary.022",
+      "aliases": [
+        "sous-vêtement",
+        "sous vetement",
+        "underwear",
+        "ملابس داخلية",
+        "سليب"
+      ],
+      "destination": "backend/data/vocabulary/categories/mode_accessories.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/clothes_glossary.json",
+      "source_entry_index": 23,
+      "source_id": "legacy.clothes_glossary.023",
+      "aliases": [
+        "mini",
+        "ميني"
+      ],
+      "destination": "backend/data/vocabulary/categories/mode_accessories.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/clothes_glossary.json",
+      "source_entry_index": 24,
+      "source_id": "legacy.clothes_glossary.024",
+      "aliases": [
+        "grand",
+        "grande",
+        "large",
+        "big",
+        "كبير",
+        "كبيرة",
+        "kbir",
+        "kbira"
+      ],
+      "destination": "backend/data/vocabulary/common.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/clothes_glossary.json",
+      "source_entry_index": 25,
+      "source_id": "legacy.clothes_glossary.025",
+      "aliases": [
+        "petit",
+        "petite",
+        "small",
+        "sghir",
+        "sghira",
+        "صغير",
+        "صغيرة"
+      ],
+      "destination": "backend/data/vocabulary/common.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/clothes_glossary.json",
+      "source_entry_index": 26,
+      "source_id": "legacy.clothes_glossary.026",
+      "aliases": [
+        "noir",
+        "noire",
+        "black",
+        "أسود",
+        "كحل",
+        "ak7el"
+      ],
+      "destination": "backend/data/vocabulary/common.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/clothes_glossary.json",
+      "source_entry_index": 27,
+      "source_id": "legacy.clothes_glossary.027",
+      "aliases": [
+        "blanc",
+        "blanche",
+        "white",
+        "أبيض",
+        "بيضاء",
+        "abyedh"
+      ],
+      "destination": "backend/data/vocabulary/common.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/clothes_glossary.json",
+      "source_entry_index": 28,
+      "source_id": "legacy.clothes_glossary.028",
+      "aliases": [
+        "rouge",
+        "red",
+        "أحمر",
+        "حمراء",
+        "a7mer"
+      ],
+      "destination": "backend/data/vocabulary/common.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/clothes_glossary.json",
+      "source_entry_index": 29,
+      "source_id": "legacy.clothes_glossary.029",
+      "aliases": [
+        "bleu",
+        "bleue",
+        "blue",
+        "أزرق",
+        "زرقاء",
+        "azra9"
+      ],
+      "destination": "backend/data/vocabulary/common.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/clothes_glossary.json",
+      "source_entry_index": 30,
+      "source_id": "legacy.clothes_glossary.030",
+      "aliases": [
+        "vert",
+        "verte",
+        "green",
+        "أخضر",
+        "خضراء",
+        "akhther"
+      ],
+      "destination": "backend/data/vocabulary/common.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/clothes_glossary.json",
+      "source_entry_index": 31,
+      "source_id": "legacy.clothes_glossary.031",
+      "aliases": [
+        "jaune",
+        "yellow",
+        "أصفر",
+        "صفراء",
+        "asfar"
+      ],
+      "destination": "backend/data/vocabulary/common.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/clothes_glossary.json",
+      "source_entry_index": 32,
+      "source_id": "legacy.clothes_glossary.032",
+      "aliases": [
+        "rose",
+        "pink",
+        "وردي",
+        "زهري"
+      ],
+      "destination": "backend/data/vocabulary/common.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/clothes_glossary.json",
+      "source_entry_index": 33,
+      "source_id": "legacy.clothes_glossary.033",
+      "aliases": [
+        "gris",
+        "grise",
+        "grey",
+        "gray",
+        "رمادي",
+        "رمادية"
+      ],
+      "destination": "backend/data/vocabulary/common.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/clothes_glossary.json",
+      "source_entry_index": 34,
+      "source_id": "legacy.clothes_glossary.034",
+      "aliases": [
+        "taille",
+        "size",
+        "مقاس",
+        "قياس",
+        "taille vêtement"
+      ],
+      "destination": "backend/data/vocabulary/common.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/clothes_glossary.json",
+      "source_entry_index": 35,
+      "source_id": "legacy.clothes_glossary.035",
+      "aliases": [
+        "promotion",
+        "promo",
+        "soldes",
+        "sale",
+        "تخفيض",
+        "تخفيضات",
+        "solde"
+      ],
+      "destination": "backend/data/vocabulary/promotions.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "frontend/data/fashion_glossary.json",
+      "source_entry_index": 0,
+      "source_id": "legacy.fashion_glossary.000",
+      "aliases": [
+        "بمناسبة افتتاح المحل الجديد",
+        "افتتاح المحل الجديد"
+      ],
+      "destination": "backend/data/vocabulary/promotions.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "frontend/data/fashion_glossary.json",
+      "source_entry_index": 1,
+      "source_id": "legacy.fashion_glossary.001",
+      "aliases": [
+        "جميع الملابس النسائية",
+        "الملابس النسائية",
+        "ملابس نسائية"
+      ],
+      "destination": "backend/data/vocabulary/categories/mode_accessories.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "frontend/data/fashion_glossary.json",
+      "source_entry_index": 2,
+      "source_id": "legacy.fashion_glossary.002",
+      "aliases": [
+        "الفساتين",
+        "فستان",
+        "فساتين"
+      ],
+      "destination": "backend/data/vocabulary/categories/mode_accessories.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "frontend/data/fashion_glossary.json",
+      "source_entry_index": 3,
+      "source_id": "legacy.fashion_glossary.003",
+      "aliases": [
+        "توصيل مجاني للطلبات اللي تفوت 100 دينار",
+        "توصيل مجاني عند تجاوز 100 دينار",
+        "توصيل مجاني",
+        "توصيل ببلاش"
+      ],
+      "destination": "backend/data/vocabulary/promotions.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "frontend/data/fashion_glossary.json",
+      "source_entry_index": 4,
+      "source_id": "legacy.fashion_glossary.004",
+      "aliases": [
+        "الطلبات اللي تفوت 100 دينار",
+        "الطلبات التي تتجاوز 100 دينار"
+      ],
+      "destination": "backend/data/vocabulary/promotions.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "frontend/data/fashion_glossary.json",
+      "source_entry_index": 5,
+      "aliases": [
+        "العرض متواصل حتى نهار الأحد",
+        "حتى نهار الأحد",
+        "نهار الأحد",
+        "نهار الحد"
+      ],
+      "destination": "backend/data/relative_date_phrases.json",
+      "status": "retained_special_resource"
+    },
+    {
+      "source_file": "frontend/data/fashion_glossary.json",
+      "source_entry_index": 6,
+      "source_id": "legacy.fashion_glossary.006",
+      "aliases": [
+        "vêtement",
+        "vetement",
+        "clothes",
+        "لباس",
+        "ملابس",
+        "حوايج"
+      ],
+      "destination": "backend/data/vocabulary/categories/mode_accessories.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "frontend/data/fashion_glossary.json",
+      "source_entry_index": 7,
+      "source_id": "legacy.fashion_glossary.007",
+      "aliases": [
+        "t-shirt",
+        "tee shirt",
+        "تي شيرت"
+      ],
+      "destination": "backend/data/vocabulary/categories/mode_accessories.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "frontend/data/fashion_glossary.json",
+      "source_entry_index": 8,
+      "source_id": "legacy.fashion_glossary.008",
+      "aliases": [
+        "pantalon",
+        "pants",
+        "سروال",
+        "sarwel"
+      ],
+      "destination": "backend/data/vocabulary/categories/mode_accessories.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "frontend/data/fashion_glossary.json",
+      "source_entry_index": 9,
+      "source_id": "legacy.fashion_glossary.009",
+      "aliases": [
+        "jean",
+        "jeans",
+        "جينز"
+      ],
+      "destination": "backend/data/vocabulary/categories/mode_accessories.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "frontend/data/fashion_glossary.json",
+      "source_entry_index": 10,
+      "source_id": "legacy.fashion_glossary.010",
+      "aliases": [
+        "robe",
+        "dress",
+        "فستان"
+      ],
+      "destination": "backend/data/vocabulary/categories/mode_accessories.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "frontend/data/fashion_glossary.json",
+      "source_entry_index": 11,
+      "source_id": "legacy.fashion_glossary.011",
+      "aliases": [
+        "veste",
+        "jacket",
+        "جاكيت"
+      ],
+      "destination": "backend/data/vocabulary/categories/mode_accessories.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "frontend/data/fashion_glossary.json",
+      "source_entry_index": 12,
+      "source_id": "legacy.fashion_glossary.012",
+      "aliases": [
+        "chaussures",
+        "shoes",
+        "سباط"
+      ],
+      "destination": "backend/data/vocabulary/categories/shoes.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "frontend/data/fashion_glossary.json",
+      "source_entry_index": 13,
+      "source_id": "legacy.fashion_glossary.013",
+      "aliases": [
+        "sac",
+        "bag",
+        "حقيبة",
+        "ساك"
+      ],
+      "destination": "backend/data/vocabulary/categories/mode_accessories.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "frontend/data/fashion_glossary.json",
+      "source_entry_index": 14,
+      "source_id": "legacy.fashion_glossary.014",
+      "aliases": [
+        "mini",
+        "ميني"
+      ],
+      "destination": "backend/data/vocabulary/categories/mode_accessories.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "frontend/data/fashion_glossary.json",
+      "source_entry_index": 15,
+      "source_id": "legacy.fashion_glossary.015",
+      "aliases": [
+        "promotion",
+        "promo",
+        "soldes",
+        "تخفيضات"
+      ],
+      "destination": "backend/data/vocabulary/promotions.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/category_glossaries/bakery_pastry.json",
+      "source_entry_index": 0,
+      "source_id": "legacy.bakery_pastry.000",
+      "aliases": [
+        "pain",
+        "bread",
+        "خبز",
+        "khobz",
+        "5obz"
+      ],
+      "destination": "backend/data/vocabulary/categories/bakery_pastry.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/category_glossaries/bakery_pastry.json",
+      "source_entry_index": 1,
+      "source_id": "legacy.bakery_pastry.001",
+      "aliases": [
+        "baguette",
+        "baguette",
+        "باغيت"
+      ],
+      "destination": "backend/data/vocabulary/categories/bakery_pastry.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/category_glossaries/bakery_pastry.json",
+      "source_entry_index": 2,
+      "source_id": "legacy.bakery_pastry.002",
+      "aliases": [
+        "croissant",
+        "كرواسان"
+      ],
+      "destination": "backend/data/vocabulary/categories/bakery_pastry.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/category_glossaries/bakery_pastry.json",
+      "source_entry_index": 3,
+      "source_id": "legacy.bakery_pastry.003",
+      "aliases": [
+        "gâteau",
+        "gateau",
+        "cake",
+        "قاطو",
+        "كيك"
+      ],
+      "destination": "backend/data/vocabulary/categories/bakery_pastry.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/category_glossaries/bakery_pastry.json",
+      "source_entry_index": 4,
+      "source_id": "legacy.bakery_pastry.004",
+      "aliases": [
+        "pâtisserie",
+        "pastry",
+        "حلويات",
+        "7lawi"
+      ],
+      "destination": "backend/data/vocabulary/categories/bakery_pastry.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/category_glossaries/bakery_pastry.json",
+      "source_entry_index": 5,
+      "source_id": "legacy.bakery_pastry.005",
+      "aliases": [
+        "mille-feuille",
+        "mille feuille",
+        "ميل فوي"
+      ],
+      "destination": "backend/data/vocabulary/categories/bakery_pastry.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/category_glossaries/bakery_pastry.json",
+      "source_entry_index": 6,
+      "source_id": "legacy.bakery_pastry.006",
+      "aliases": [
+        "makroudh",
+        "مقروض"
+      ],
+      "destination": "backend/data/vocabulary/categories/bakery_pastry.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/category_glossaries/beauty_wellness.json",
+      "source_entry_index": 0,
+      "source_id": "legacy.beauty_wellness.000",
+      "aliases": [
+        "shampooing",
+        "shampoo",
+        "شامبو"
+      ],
+      "destination": "backend/data/vocabulary/categories/beauty_wellness.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/category_glossaries/beauty_wellness.json",
+      "source_entry_index": 1,
+      "source_id": "legacy.beauty_wellness.001",
+      "aliases": [
+        "parfum",
+        "perfume",
+        "عطر"
+      ],
+      "destination": "backend/data/vocabulary/categories/beauty_wellness.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/category_glossaries/beauty_wellness.json",
+      "source_entry_index": 2,
+      "source_id": "legacy.beauty_wellness.002",
+      "aliases": [
+        "crème",
+        "creme",
+        "cream",
+        "كريم"
+      ],
+      "destination": "backend/data/vocabulary/categories/beauty_wellness.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/category_glossaries/beauty_wellness.json",
+      "source_entry_index": 3,
+      "source_id": "legacy.beauty_wellness.003",
+      "aliases": [
+        "maquillage",
+        "makeup",
+        "مكياج"
+      ],
+      "destination": "backend/data/vocabulary/categories/beauty_wellness.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/category_glossaries/beauty_wellness.json",
+      "source_entry_index": 4,
+      "source_id": "legacy.beauty_wellness.004",
+      "aliases": [
+        "soin du visage",
+        "facial treatment",
+        "عناية بالبشرة"
+      ],
+      "destination": "backend/data/vocabulary/categories/beauty_wellness.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/category_glossaries/beauty_wellness.json",
+      "source_entry_index": 5,
+      "source_id": "legacy.beauty_wellness.005",
+      "aliases": [
+        "coupe de cheveux",
+        "haircut",
+        "قص شعر",
+        "حلاقة"
+      ],
+      "destination": "backend/data/vocabulary/categories/beauty_wellness.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/category_glossaries/beauty_wellness.json",
+      "source_entry_index": 6,
+      "source_id": "legacy.beauty_wellness.006",
+      "aliases": [
+        "massage",
+        "مساج",
+        "تدليك"
+      ],
+      "destination": "backend/data/vocabulary/categories/beauty_wellness.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/category_glossaries/books_stationery.json",
+      "source_entry_index": 0,
+      "source_id": "legacy.books_stationery.000",
+      "aliases": [
+        "livre",
+        "book",
+        "كتاب",
+        "kteb"
+      ],
+      "destination": "backend/data/vocabulary/categories/books_stationery.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/category_glossaries/books_stationery.json",
+      "source_entry_index": 1,
+      "source_id": "legacy.books_stationery.001",
+      "aliases": [
+        "roman",
+        "novel",
+        "رواية"
+      ],
+      "destination": "backend/data/vocabulary/categories/books_stationery.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/category_glossaries/books_stationery.json",
+      "source_entry_index": 2,
+      "source_id": "legacy.books_stationery.002",
+      "aliases": [
+        "cahier",
+        "notebook",
+        "كراس"
+      ],
+      "destination": "backend/data/vocabulary/categories/books_stationery.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/category_glossaries/books_stationery.json",
+      "source_entry_index": 3,
+      "source_id": "legacy.books_stationery.003",
+      "aliases": [
+        "stylo",
+        "pen",
+        "قلم"
+      ],
+      "destination": "backend/data/vocabulary/categories/books_stationery.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/category_glossaries/books_stationery.json",
+      "source_entry_index": 4,
+      "source_id": "legacy.books_stationery.004",
+      "aliases": [
+        "crayon",
+        "pencil",
+        "قلم رصاص"
+      ],
+      "destination": "backend/data/vocabulary/categories/books_stationery.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/category_glossaries/books_stationery.json",
+      "source_entry_index": 5,
+      "source_id": "legacy.books_stationery.005",
+      "aliases": [
+        "cartable",
+        "school bag",
+        "محفظة",
+        "محفظة مدرسية"
+      ],
+      "destination": "backend/data/vocabulary/categories/books_stationery.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/category_glossaries/books_stationery.json",
+      "source_entry_index": 6,
+      "source_id": "legacy.books_stationery.006",
+      "aliases": [
+        "fournitures scolaires",
+        "school supplies",
+        "أدوات مدرسية"
+      ],
+      "destination": "backend/data/vocabulary/categories/books_stationery.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/category_glossaries/cafe_tea.json",
+      "source_entry_index": 0,
+      "source_id": "legacy.cafe_tea.000",
+      "aliases": [
+        "café",
+        "cafe",
+        "coffee",
+        "قهوة",
+        "9ahwa",
+        "kahwa"
+      ],
+      "destination": "backend/data/vocabulary/categories/cafe_tea.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/category_glossaries/cafe_tea.json",
+      "source_entry_index": 1,
+      "source_id": "legacy.cafe_tea.001",
+      "aliases": [
+        "thé",
+        "the",
+        "tea",
+        "شاي",
+        "atay"
+      ],
+      "destination": "backend/data/vocabulary/categories/cafe_tea.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/category_glossaries/cafe_tea.json",
+      "source_entry_index": 2,
+      "source_id": "legacy.cafe_tea.002",
+      "aliases": [
+        "café crème",
+        "coffee with cream",
+        "قهوة كريمة"
+      ],
+      "destination": "backend/data/vocabulary/categories/cafe_tea.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/category_glossaries/cafe_tea.json",
+      "source_entry_index": 3,
+      "source_id": "legacy.cafe_tea.003",
+      "aliases": [
+        "capuccino",
+        "cappuccino",
+        "كابتشينو"
+      ],
+      "destination": "backend/data/vocabulary/categories/cafe_tea.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/category_glossaries/cafe_tea.json",
+      "source_entry_index": 4,
+      "source_id": "legacy.cafe_tea.004",
+      "aliases": [
+        "chocolat chaud",
+        "hot chocolate",
+        "شوكولاتة ساخنة"
+      ],
+      "destination": "backend/data/vocabulary/categories/cafe_tea.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/category_glossaries/cafe_tea.json",
+      "source_entry_index": 5,
+      "source_id": "legacy.cafe_tea.005",
+      "aliases": [
+        "croissant",
+        "كرواسان"
+      ],
+      "destination": "backend/data/vocabulary/categories/cafe_tea.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/category_glossaries/electronics.json",
+      "source_entry_index": 0,
+      "source_id": "legacy.electronics.000",
+      "aliases": [
+        "téléphone",
+        "telephone",
+        "phone",
+        "smartphone",
+        "هاتف",
+        "تليفون"
+      ],
+      "destination": "backend/data/vocabulary/categories/electronics.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/category_glossaries/electronics.json",
+      "source_entry_index": 1,
+      "source_id": "legacy.electronics.001",
+      "aliases": [
+        "ordinateur",
+        "computer",
+        "laptop",
+        "حاسوب",
+        "كمبيوتر"
+      ],
+      "destination": "backend/data/vocabulary/categories/electronics.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/category_glossaries/electronics.json",
+      "source_entry_index": 2,
+      "source_id": "legacy.electronics.002",
+      "aliases": [
+        "écouteurs",
+        "ecouteurs",
+        "headphones",
+        "earbuds",
+        "سماعات"
+      ],
+      "destination": "backend/data/vocabulary/categories/electronics.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/category_glossaries/electronics.json",
+      "source_entry_index": 3,
+      "source_id": "legacy.electronics.003",
+      "aliases": [
+        "chargeur",
+        "charger",
+        "شاحن"
+      ],
+      "destination": "backend/data/vocabulary/categories/electronics.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/category_glossaries/electronics.json",
+      "source_entry_index": 4,
+      "source_id": "legacy.electronics.004",
+      "aliases": [
+        "télévision",
+        "television",
+        "TV",
+        "تلفاز",
+        "تلفزة"
+      ],
+      "destination": "backend/data/vocabulary/categories/electronics.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/category_glossaries/electronics.json",
+      "source_entry_index": 5,
+      "source_id": "legacy.electronics.005",
+      "aliases": [
+        "tablette",
+        "tablet",
+        "تابلت"
+      ],
+      "destination": "backend/data/vocabulary/categories/electronics.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/category_glossaries/electronics.json",
+      "source_entry_index": 6,
+      "source_id": "legacy.electronics.006",
+      "aliases": [
+        "appareil photo",
+        "camera",
+        "كاميرا"
+      ],
+      "destination": "backend/data/vocabulary/categories/electronics.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/category_glossaries/grocery_food.json",
+      "source_entry_index": 0,
+      "source_id": "legacy.grocery_food.000",
+      "aliases": [
+        "lait",
+        "milk",
+        "حليب",
+        "7lib"
+      ],
+      "destination": "backend/data/vocabulary/categories/grocery_food.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/category_glossaries/grocery_food.json",
+      "source_entry_index": 1,
+      "source_id": "legacy.grocery_food.001",
+      "aliases": [
+        "eau",
+        "water",
+        "ماء",
+        "ما"
+      ],
+      "destination": "backend/data/vocabulary/categories/grocery_food.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/category_glossaries/grocery_food.json",
+      "source_entry_index": 2,
+      "source_id": "legacy.grocery_food.002",
+      "aliases": [
+        "huile d'olive",
+        "olive oil",
+        "زيت زيتون"
+      ],
+      "destination": "backend/data/vocabulary/categories/grocery_food.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/category_glossaries/grocery_food.json",
+      "source_entry_index": 3,
+      "source_id": "legacy.grocery_food.003",
+      "aliases": [
+        "sucre",
+        "sugar",
+        "سكر",
+        "sokkar"
+      ],
+      "destination": "backend/data/vocabulary/categories/grocery_food.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/category_glossaries/grocery_food.json",
+      "source_entry_index": 4,
+      "source_id": "legacy.grocery_food.004",
+      "aliases": [
+        "farine",
+        "flour",
+        "دقيق",
+        "فارينة"
+      ],
+      "destination": "backend/data/vocabulary/categories/grocery_food.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/category_glossaries/grocery_food.json",
+      "source_entry_index": 5,
+      "source_id": "legacy.grocery_food.005",
+      "aliases": [
+        "tomate",
+        "tomato",
+        "طماطم"
+      ],
+      "destination": "backend/data/vocabulary/categories/grocery_food.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/category_glossaries/grocery_food.json",
+      "source_entry_index": 6,
+      "source_id": "legacy.grocery_food.006",
+      "aliases": [
+        "pomme de terre",
+        "potato",
+        "بطاطا"
+      ],
+      "destination": "backend/data/vocabulary/categories/grocery_food.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/category_glossaries/grocery_food.json",
+      "source_entry_index": 7,
+      "source_id": "legacy.grocery_food.007",
+      "aliases": [
+        "œufs",
+        "oeufs",
+        "eggs",
+        "بيض"
+      ],
+      "destination": "backend/data/vocabulary/categories/grocery_food.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/category_glossaries/home_decor.json",
+      "source_entry_index": 0,
+      "source_id": "legacy.home_decor.000",
+      "aliases": [
+        "meuble",
+        "furniture",
+        "أثاث",
+        "موبليا"
+      ],
+      "destination": "backend/data/vocabulary/categories/home_decor.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/category_glossaries/home_decor.json",
+      "source_entry_index": 1,
+      "source_id": "legacy.home_decor.001",
+      "aliases": [
+        "canapé",
+        "canape",
+        "sofa",
+        "كنبة",
+        "صالون"
+      ],
+      "destination": "backend/data/vocabulary/categories/home_decor.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/category_glossaries/home_decor.json",
+      "source_entry_index": 2,
+      "source_id": "legacy.home_decor.002",
+      "aliases": [
+        "table",
+        "طاولة",
+        "طاوله"
+      ],
+      "destination": "backend/data/vocabulary/categories/home_decor.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/category_glossaries/home_decor.json",
+      "source_entry_index": 3,
+      "source_id": "legacy.home_decor.003",
+      "aliases": [
+        "chaise",
+        "chair",
+        "كرسي"
+      ],
+      "destination": "backend/data/vocabulary/categories/home_decor.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/category_glossaries/home_decor.json",
+      "source_entry_index": 4,
+      "source_id": "legacy.home_decor.004",
+      "aliases": [
+        "lampe",
+        "lamp",
+        "مصباح",
+        "لامبة"
+      ],
+      "destination": "backend/data/vocabulary/categories/home_decor.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/category_glossaries/home_decor.json",
+      "source_entry_index": 5,
+      "source_id": "legacy.home_decor.005",
+      "aliases": [
+        "rideau",
+        "curtain",
+        "ستارة"
+      ],
+      "destination": "backend/data/vocabulary/categories/home_decor.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/category_glossaries/home_decor.json",
+      "source_entry_index": 6,
+      "source_id": "legacy.home_decor.006",
+      "aliases": [
+        "tapis",
+        "carpet",
+        "rug",
+        "زربية",
+        "بساط"
+      ],
+      "destination": "backend/data/vocabulary/categories/home_decor.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/category_glossaries/home_decor.json",
+      "source_entry_index": 7,
+      "source_id": "legacy.home_decor.007",
+      "aliases": [
+        "décoration",
+        "decoration",
+        "decor",
+        "ديكور"
+      ],
+      "destination": "backend/data/vocabulary/categories/home_decor.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/category_glossaries/mode_accessories.json",
+      "source_entry_index": 0,
+      "source_id": "legacy.mode_accessories.000",
+      "aliases": [
+        "بمناسبة افتتاح المحل الجديد",
+        "افتتاح المحل الجديد"
+      ],
+      "destination": "backend/data/vocabulary/categories/mode_accessories.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/category_glossaries/mode_accessories.json",
+      "source_entry_index": 1,
+      "source_id": "legacy.mode_accessories.001",
+      "aliases": [
+        "جميع الملابس النسائية",
+        "الملابس النسائية",
+        "ملابس نسائية"
+      ],
+      "destination": "backend/data/vocabulary/categories/mode_accessories.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/category_glossaries/mode_accessories.json",
+      "source_entry_index": 2,
+      "source_id": "legacy.mode_accessories.002",
+      "aliases": [
+        "الفساتين",
+        "فستان",
+        "فساتين"
+      ],
+      "destination": "backend/data/vocabulary/categories/mode_accessories.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/category_glossaries/mode_accessories.json",
+      "source_entry_index": 3,
+      "source_id": "legacy.mode_accessories.003",
+      "aliases": [
+        "توصيل مجاني للطلبات اللي تفوت 100 دينار",
+        "توصيل مجاني عند تجاوز 100 دينار",
+        "توصيل مجاني",
+        "توصيل ببلاش"
+      ],
+      "destination": "backend/data/vocabulary/categories/mode_accessories.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/category_glossaries/mode_accessories.json",
+      "source_entry_index": 4,
+      "source_id": "legacy.mode_accessories.004",
+      "aliases": [
+        "الطلبات اللي تفوت 100 دينار",
+        "الطلبات التي تتجاوز 100 دينار"
+      ],
+      "destination": "backend/data/vocabulary/categories/mode_accessories.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/category_glossaries/mode_accessories.json",
+      "source_entry_index": 5,
+      "source_id": "legacy.mode_accessories.005",
+      "aliases": [
+        "العرض متواصل حتى نهار الأحد",
+        "حتى نهار الأحد",
+        "نهار الأحد",
+        "نهار الحد"
+      ],
+      "destination": "backend/data/vocabulary/categories/mode_accessories.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/category_glossaries/mode_accessories.json",
+      "source_entry_index": 6,
+      "source_id": "legacy.mode_accessories.006",
+      "aliases": [
+        "vêtement",
+        "vetement",
+        "clothes",
+        "لباس",
+        "ملابس",
+        "حوايج"
+      ],
+      "destination": "backend/data/vocabulary/categories/mode_accessories.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/category_glossaries/mode_accessories.json",
+      "source_entry_index": 7,
+      "source_id": "legacy.mode_accessories.007",
+      "aliases": [
+        "t-shirt",
+        "tee shirt",
+        "تي شيرت"
+      ],
+      "destination": "backend/data/vocabulary/categories/mode_accessories.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/category_glossaries/mode_accessories.json",
+      "source_entry_index": 8,
+      "source_id": "legacy.mode_accessories.008",
+      "aliases": [
+        "pantalon",
+        "pants",
+        "سروال",
+        "sarwel"
+      ],
+      "destination": "backend/data/vocabulary/categories/mode_accessories.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/category_glossaries/mode_accessories.json",
+      "source_entry_index": 9,
+      "source_id": "legacy.mode_accessories.009",
+      "aliases": [
+        "jean",
+        "jeans",
+        "جينز"
+      ],
+      "destination": "backend/data/vocabulary/categories/mode_accessories.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/category_glossaries/mode_accessories.json",
+      "source_entry_index": 10,
+      "source_id": "legacy.mode_accessories.010",
+      "aliases": [
+        "robe",
+        "dress",
+        "فستان"
+      ],
+      "destination": "backend/data/vocabulary/categories/mode_accessories.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/category_glossaries/mode_accessories.json",
+      "source_entry_index": 11,
+      "source_id": "legacy.mode_accessories.011",
+      "aliases": [
+        "veste",
+        "jacket",
+        "جاكيت"
+      ],
+      "destination": "backend/data/vocabulary/categories/mode_accessories.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/category_glossaries/mode_accessories.json",
+      "source_entry_index": 12,
+      "source_id": "legacy.mode_accessories.012",
+      "aliases": [
+        "chaussures",
+        "shoes",
+        "سباط"
+      ],
+      "destination": "backend/data/vocabulary/categories/shoes.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/category_glossaries/mode_accessories.json",
+      "source_entry_index": 13,
+      "source_id": "legacy.mode_accessories.013",
+      "aliases": [
+        "sac",
+        "bag",
+        "حقيبة",
+        "ساك"
+      ],
+      "destination": "backend/data/vocabulary/categories/mode_accessories.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/category_glossaries/mode_accessories.json",
+      "source_entry_index": 14,
+      "source_id": "legacy.mode_accessories.014",
+      "aliases": [
+        "mini",
+        "ميني"
+      ],
+      "destination": "backend/data/vocabulary/categories/mode_accessories.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/category_glossaries/mode_accessories.json",
+      "source_entry_index": 15,
+      "source_id": "legacy.mode_accessories.015",
+      "aliases": [
+        "promotion",
+        "promo",
+        "soldes",
+        "تخفيضات"
+      ],
+      "destination": "backend/data/vocabulary/categories/mode_accessories.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/category_glossaries/other.json",
+      "source_entry_index": 0,
+      "source_id": "legacy.other.000",
+      "aliases": [
+        "nouveau",
+        "nouvelle",
+        "new",
+        "جديد",
+        "جديدة"
+      ],
+      "destination": "backend/data/vocabulary/categories/other.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/category_glossaries/other.json",
+      "source_entry_index": 1,
+      "source_id": "legacy.other.001",
+      "aliases": [
+        "promotion",
+        "promo",
+        "offer",
+        "عرض",
+        "تخفيض"
+      ],
+      "destination": "backend/data/vocabulary/categories/other.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/category_glossaries/other.json",
+      "source_entry_index": 2,
+      "source_id": "legacy.other.002",
+      "aliases": [
+        "prix",
+        "price",
+        "سعر",
+        "سوم"
+      ],
+      "destination": "backend/data/vocabulary/categories/other.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/category_glossaries/other.json",
+      "source_entry_index": 3,
+      "source_id": "legacy.other.003",
+      "aliases": [
+        "mini",
+        "ميني"
+      ],
+      "destination": "backend/data/vocabulary/categories/other.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/category_glossaries/other.json",
+      "source_entry_index": 4,
+      "source_id": "legacy.other.004",
+      "aliases": [
+        "grand",
+        "grande",
+        "large",
+        "big",
+        "كبير",
+        "كبيرة"
+      ],
+      "destination": "backend/data/vocabulary/categories/other.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/category_glossaries/other.json",
+      "source_entry_index": 5,
+      "source_id": "legacy.other.005",
+      "aliases": [
+        "petit",
+        "petite",
+        "small",
+        "صغير",
+        "صغيرة"
+      ],
+      "destination": "backend/data/vocabulary/categories/other.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/category_glossaries/restauration.json",
+      "source_entry_index": 0,
+      "source_id": "legacy.restauration.000",
+      "aliases": [
+        "pizza",
+        "بيتزا"
+      ],
+      "destination": "backend/data/vocabulary/categories/restauration.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/category_glossaries/restauration.json",
+      "source_entry_index": 1,
+      "source_id": "legacy.restauration.001",
+      "aliases": [
+        "thon",
+        "tuna",
+        "تن",
+        "تونة"
+      ],
+      "destination": "backend/data/vocabulary/categories/restauration.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/category_glossaries/restauration.json",
+      "source_entry_index": 2,
+      "source_id": "legacy.restauration.002",
+      "aliases": [
+        "poulet",
+        "chicken",
+        "دجاج",
+        "djaj"
+      ],
+      "destination": "backend/data/vocabulary/categories/restauration.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/category_glossaries/restauration.json",
+      "source_entry_index": 3,
+      "source_id": "legacy.restauration.003",
+      "aliases": [
+        "lablebi",
+        "lablabi",
+        "لبلابي"
+      ],
+      "destination": "backend/data/vocabulary/categories/restauration.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/category_glossaries/restauration.json",
+      "source_entry_index": 4,
+      "source_id": "legacy.restauration.004",
+      "aliases": [
+        "couscous",
+        "kosksi",
+        "كسكسي"
+      ],
+      "destination": "backend/data/vocabulary/categories/restauration.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/category_glossaries/restauration.json",
+      "source_entry_index": 5,
+      "source_id": "legacy.restauration.005",
+      "aliases": [
+        "brik",
+        "brique",
+        "بريك"
+      ],
+      "destination": "backend/data/vocabulary/categories/restauration.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/category_glossaries/restauration.json",
+      "source_entry_index": 6,
+      "source_id": "legacy.restauration.006",
+      "aliases": [
+        "salade",
+        "salad",
+        "سلطة",
+        "slata"
+      ],
+      "destination": "backend/data/vocabulary/categories/restauration.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/category_glossaries/restauration.json",
+      "source_entry_index": 7,
+      "source_id": "legacy.restauration.007",
+      "aliases": [
+        "frites",
+        "fries",
+        "فريت",
+        "بطاطا مقلية"
+      ],
+      "destination": "backend/data/vocabulary/categories/restauration.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/category_glossaries/services.json",
+      "source_entry_index": 0,
+      "source_id": "legacy.services.000",
+      "aliases": [
+        "livraison",
+        "delivery",
+        "توصيل"
+      ],
+      "destination": "backend/data/vocabulary/categories/services.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/category_glossaries/services.json",
+      "source_entry_index": 1,
+      "source_id": "legacy.services.001",
+      "aliases": [
+        "réparation",
+        "reparation",
+        "repair",
+        "تصليح"
+      ],
+      "destination": "backend/data/vocabulary/categories/services.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/category_glossaries/services.json",
+      "source_entry_index": 2,
+      "source_id": "legacy.services.002",
+      "aliases": [
+        "installation",
+        "installation service",
+        "تركيب"
+      ],
+      "destination": "backend/data/vocabulary/categories/services.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/category_glossaries/services.json",
+      "source_entry_index": 3,
+      "source_id": "legacy.services.003",
+      "aliases": [
+        "nettoyage",
+        "cleaning",
+        "تنظيف"
+      ],
+      "destination": "backend/data/vocabulary/categories/services.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/category_glossaries/services.json",
+      "source_entry_index": 4,
+      "source_id": "legacy.services.004",
+      "aliases": [
+        "réservation",
+        "reservation",
+        "booking",
+        "حجز"
+      ],
+      "destination": "backend/data/vocabulary/categories/services.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/category_glossaries/services.json",
+      "source_entry_index": 5,
+      "source_id": "legacy.services.005",
+      "aliases": [
+        "gratuit",
+        "free",
+        "مجاني",
+        "بلاش"
+      ],
+      "destination": "backend/data/vocabulary/categories/services.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/category_glossaries/services.json",
+      "source_entry_index": 6,
+      "source_id": "legacy.services.006",
+      "aliases": [
+        "sur rendez-vous",
+        "by appointment",
+        "بموعد"
+      ],
+      "destination": "backend/data/vocabulary/categories/services.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/category_glossaries/sport_leisure.json",
+      "source_entry_index": 0,
+      "source_id": "legacy.sport_leisure.000",
+      "aliases": [
+        "football",
+        "soccer",
+        "كرة قدم"
+      ],
+      "destination": "backend/data/vocabulary/categories/sport_leisure.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/category_glossaries/sport_leisure.json",
+      "source_entry_index": 1,
+      "source_id": "legacy.sport_leisure.001",
+      "aliases": [
+        "ballon",
+        "ball",
+        "كرة"
+      ],
+      "destination": "backend/data/vocabulary/categories/sport_leisure.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/category_glossaries/sport_leisure.json",
+      "source_entry_index": 2,
+      "source_id": "legacy.sport_leisure.002",
+      "aliases": [
+        "chaussures de sport",
+        "sports shoes",
+        "حذاء رياضي",
+        "سبادري"
+      ],
+      "destination": "backend/data/vocabulary/categories/sport_leisure.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/category_glossaries/sport_leisure.json",
+      "source_entry_index": 3,
+      "source_id": "legacy.sport_leisure.003",
+      "aliases": [
+        "tenue de sport",
+        "sportswear",
+        "ملابس رياضية"
+      ],
+      "destination": "backend/data/vocabulary/categories/sport_leisure.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/category_glossaries/sport_leisure.json",
+      "source_entry_index": 4,
+      "source_id": "legacy.sport_leisure.004",
+      "aliases": [
+        "abonnement",
+        "membership",
+        "اشتراك"
+      ],
+      "destination": "backend/data/vocabulary/categories/sport_leisure.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/category_glossaries/sport_leisure.json",
+      "source_entry_index": 5,
+      "source_id": "legacy.sport_leisure.005",
+      "aliases": [
+        "vélo",
+        "velo",
+        "bike",
+        "bicycle",
+        "دراجة"
+      ],
+      "destination": "backend/data/vocabulary/categories/sport_leisure.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/category_glossaries/sport_leisure.json",
+      "source_entry_index": 6,
+      "source_id": "legacy.sport_leisure.006",
+      "aliases": [
+        "raquette",
+        "racket",
+        "مضرب"
+      ],
+      "destination": "backend/data/vocabulary/categories/sport_leisure.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/business_categories.json",
+      "source_entry_index": 0,
+      "aliases": [
+        "restaurant",
+        "resto",
+        "restaurant food",
+        "مطعم",
+        "مطاعم",
+        "maṭ3am",
+        "mat3am"
+      ],
+      "destination": "backend/data/business_categories.json",
+      "status": "retained_special_resource"
+    },
+    {
+      "source_file": "backend/data/business_categories.json",
+      "source_entry_index": 1,
+      "aliases": [
+        "café",
+        "cafe",
+        "coffee shop",
+        "coffee",
+        "قهوة",
+        "قهوة عربية",
+        "9ahwa",
+        "kahwa"
+      ],
+      "destination": "backend/data/business_categories.json",
+      "status": "retained_special_resource"
+    },
+    {
+      "source_file": "backend/data/business_categories.json",
+      "source_entry_index": 2,
+      "aliases": [
+        "fast food",
+        "fastfood",
+        "snack",
+        "restauration rapide",
+        "وجبات سريعة",
+        "سناك",
+        "snak"
+      ],
+      "destination": "backend/data/business_categories.json",
+      "status": "retained_special_resource"
+    },
+    {
+      "source_file": "backend/data/business_categories.json",
+      "source_entry_index": 3,
+      "aliases": [
+        "pizzeria",
+        "pizza shop",
+        "pizza restaurant",
+        "pizzeria",
+        "بيتزا",
+        "بيزيريا",
+        "pizza"
+      ],
+      "destination": "backend/data/business_categories.json",
+      "status": "retained_special_resource"
+    },
+    {
+      "source_file": "backend/data/business_categories.json",
+      "source_entry_index": 4,
+      "aliases": [
+        "boulangerie",
+        "bakery",
+        "bread shop",
+        "مخبزة",
+        "مخبز",
+        "5obz",
+        "khobz"
+      ],
+      "destination": "backend/data/business_categories.json",
+      "status": "retained_special_resource"
+    },
+    {
+      "source_file": "backend/data/business_categories.json",
+      "source_entry_index": 5,
+      "aliases": [
+        "pâtisserie",
+        "patisserie",
+        "pastry shop",
+        "cake shop",
+        "حلويات",
+        "محل حلويات",
+        "7lawi"
+      ],
+      "destination": "backend/data/business_categories.json",
+      "status": "retained_special_resource"
+    },
+    {
+      "source_file": "backend/data/business_categories.json",
+      "source_entry_index": 6,
+      "aliases": [
+        "librairie",
+        "bookshop",
+        "book store",
+        "bookstore",
+        "مكتبة",
+        "مكتبة كتب",
+        "librairi"
+      ],
+      "destination": "backend/data/business_categories.json",
+      "status": "retained_special_resource"
+    },
+    {
+      "source_file": "backend/data/business_categories.json",
+      "source_entry_index": 7,
+      "aliases": [
+        "bibliothèque",
+        "bibliotheque",
+        "library",
+        "مكتبة عمومية",
+        "مكتبة مطالعة"
+      ],
+      "destination": "backend/data/business_categories.json",
+      "status": "retained_special_resource"
+    },
+    {
+      "source_file": "backend/data/business_categories.json",
+      "source_entry_index": 8,
+      "aliases": [
+        "clothing store",
+        "clothes shop",
+        "magasin de vêtements",
+        "boutique vêtements",
+        "محل ملابس",
+        "حانوت حوايج",
+        "7weyej"
+      ],
+      "destination": "backend/data/business_categories.json",
+      "status": "retained_special_resource"
+    },
+    {
+      "source_file": "backend/data/business_categories.json",
+      "source_entry_index": 9,
+      "source_id": "legacy.business_categories.009",
+      "aliases": [
+        "shoe store",
+        "shoe shop",
+        "magasin de chaussures",
+        "محل أحذية",
+        "سباط",
+        "sabbat"
+      ],
+      "destination": "backend/data/vocabulary/categories/shoes.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/business_categories.json",
+      "source_entry_index": 10,
+      "aliases": [
+        "supermarket",
+        "supermarché",
+        "supermarché",
+        "grocery store",
+        "سوبر ماركت",
+        "متجر مواد غذائية",
+        "superette"
+      ],
+      "destination": "backend/data/business_categories.json",
+      "status": "retained_special_resource"
+    },
+    {
+      "source_file": "backend/data/business_categories.json",
+      "source_entry_index": 11,
+      "aliases": [
+        "épicerie",
+        "epicerie",
+        "grocery",
+        "convenience store",
+        "حانوت",
+        "بقالة",
+        "7anout"
+      ],
+      "destination": "backend/data/business_categories.json",
+      "status": "retained_special_resource"
+    },
+    {
+      "source_file": "backend/data/business_categories.json",
+      "source_entry_index": 12,
+      "source_id": "legacy.business_categories.012",
+      "aliases": [
+        "pharmacie",
+        "pharmacy",
+        "drugstore",
+        "صيدلية",
+        "صيدلية",
+        "pharmacie"
+      ],
+      "destination": "backend/data/vocabulary/categories/pharmacy.json",
+      "status": "copied_legacy_unreviewed"
+    },
+    {
+      "source_file": "backend/data/business_categories.json",
+      "source_entry_index": 13,
+      "aliases": [
+        "coiffeur",
+        "barber",
+        "barbershop",
+        "hair salon",
+        "salon de coiffure",
+        "حلاق",
+        "حلاقة",
+        "7alle9"
+      ],
+      "destination": "backend/data/business_categories.json",
+      "status": "retained_special_resource"
+    },
+    {
+      "source_file": "backend/data/business_categories.json",
+      "source_entry_index": 14,
+      "aliases": [
+        "salon de beauté",
+        "beauty salon",
+        "beauty center",
+        "centre esthétique",
+        "مركز تجميل",
+        "صالون تجميل"
+      ],
+      "destination": "backend/data/business_categories.json",
+      "status": "retained_special_resource"
+    },
+    {
+      "source_file": "backend/data/business_categories.json",
+      "source_entry_index": 15,
+      "aliases": [
+        "gym",
+        "fitness center",
+        "salle de sport",
+        "fitness",
+        "قاعة رياضة",
+        "قاعة رياضية",
+        "sallet sport"
+      ],
+      "destination": "backend/data/business_categories.json",
+      "status": "retained_special_resource"
+    },
+    {
+      "source_file": "backend/data/business_categories.json",
+      "source_entry_index": 16,
+      "aliases": [
+        "hotel",
+        "hôtel",
+        "hotels",
+        "hotel booking",
+        "فندق",
+        "نزل",
+        "fondok"
+      ],
+      "destination": "backend/data/business_categories.json",
+      "status": "retained_special_resource"
+    },
+    {
+      "source_file": "backend/data/business_categories.json",
+      "source_entry_index": 17,
+      "aliases": [
+        "restaurant de fruits de mer",
+        "seafood restaurant",
+        "poissonnerie",
+        "fish shop",
+        "محل سمك",
+        "حوت",
+        "7out"
+      ],
+      "destination": "backend/data/business_categories.json",
+      "status": "retained_special_resource"
+    },
+    {
+      "source_file": "backend/data/business_categories.json",
+      "source_entry_index": 18,
+      "aliases": [
+        "fleuriste",
+        "flower shop",
+        "florist",
+        "محل زهور",
+        "محل ورد",
+        "ward"
+      ],
+      "destination": "backend/data/business_categories.json",
+      "status": "retained_special_resource"
+    },
+    {
+      "source_file": "backend/data/business_categories.json",
+      "source_entry_index": 19,
+      "aliases": [
+        "bijouterie",
+        "jewelry store",
+        "jewellery shop",
+        "محل مجوهرات",
+        "حانوت ذهب",
+        "dhhab"
+      ],
+      "destination": "backend/data/business_categories.json",
+      "status": "retained_special_resource"
+    },
+    {
+      "source_file": "backend/data/business_categories.json",
+      "source_entry_index": 20,
+      "aliases": [
+        "magasin informatique",
+        "computer store",
+        "electronics shop",
+        "computer shop",
+        "محل إعلامية",
+        "محل إلكترونيات",
+        "informatique"
+      ],
+      "destination": "backend/data/business_categories.json",
+      "status": "retained_special_resource"
+    },
+    {
+      "source_file": "backend/data/business_categories.json",
+      "source_entry_index": 21,
+      "aliases": [
+        "laverie",
+        "laundromat",
+        "laundry",
+        "pressing",
+        "مغسلة",
+        "مصبغة",
+        "maghsla"
+      ],
+      "destination": "backend/data/business_categories.json",
+      "status": "retained_special_resource"
+    },
+    {
+      "source_file": "backend/data/business_categories.json",
+      "source_entry_index": 22,
+      "aliases": [
+        "garage",
+        "auto repair shop",
+        "car repair",
+        "mécanicien",
+        "ميكانيكي",
+        "كراج",
+        "garage"
+      ],
+      "destination": "backend/data/business_categories.json",
+      "status": "retained_special_resource"
+    },
+    {
+      "source_file": "backend/data/business_categories.json",
+      "source_entry_index": 23,
+      "aliases": [
+        "station service",
+        "gas station",
+        "petrol station",
+        "محطة وقود",
+        "محطة بنزين",
+        "station"
+      ],
+      "destination": "backend/data/business_categories.json",
+      "status": "retained_special_resource"
+    },
+    {
+      "source_file": "backend/data/business_categories.json",
+      "source_entry_index": 24,
+      "aliases": [
+        "fournitures scolaires",
+        "stationery shop",
+        "papeterie",
+        "محل أدوات مدرسية",
+        "مكتبة أدوات مدرسية"
+      ],
+      "destination": "backend/data/business_categories.json",
+      "status": "retained_special_resource"
+    },
+    {
+      "source_file": "backend/data/business_categories.json",
+      "source_entry_index": 25,
+      "aliases": [
+        "marché",
+        "market",
+        "marketplace",
+        "souq",
+        "سوق",
+        "سوق الخضرة",
+        "souk"
+      ],
+      "destination": "backend/data/business_categories.json",
+      "status": "retained_special_resource"
+    },
+    {
+      "source_file": "backend/data/relative_date_phrases.json",
+      "source_entry_index": 0,
+      "aliases": [
+        "ce week-end",
+        "ce weekend",
+        "ce week end",
+        "fin de semaine",
+        "weekend",
+        "week-end",
+        "e5ir ssimana",
+        "e5ir simana",
+        "e5ir lssimana",
+        "e5ir lssimena",
+        "e5ir il jom3a",
+        "e5ir ljom3a",
+        "wekand",
+        "ويك اند",
+        "ويك-اند",
+        "ويكند",
+        "عطلة نهاية الأسبوع",
+        "نهاية الأسبوع",
+        "آخر الأسبوع",
+        "اخر الاسبوع",
+        "الويكاند"
+      ],
+      "destination": "backend/data/relative_date_phrases.json",
+      "status": "retained_special_resource"
+    },
+    {
+      "source_file": "backend/data/relative_date_phrases.json",
+      "source_entry_index": 1,
+      "aliases": [
+        "aujourd'hui",
+        "aujourdhui",
+        "ce soir",
+        "ce matin",
+        "lyoum",
+        "lyom",
+        "lyouma",
+        "lyoma",
+        "el youm",
+        "el youma",
+        "ken lyoum",
+        "ken lyom",
+        "ken lyouma",
+        "ken lyoma",
+        "ken el lyoum",
+        "ken el lyom",
+        "ken el lyouma",
+        "ken el lyoma",
+        "اليوم",
+        "الليلة"
+      ],
+      "destination": "backend/data/relative_date_phrases.json",
+      "status": "retained_special_resource"
+    },
+    {
+      "source_file": "backend/data/relative_date_phrases.json",
+      "source_entry_index": 2,
+      "aliases": [
+        "après-demain",
+        "apres-demain",
+        "après demain",
+        "apres demain",
+        "ba3d ghodwa",
+        "ba3d ghodwa",
+        "ba3d ghedwa",
+        "بعد غد",
+        "بعد غدوة"
+      ],
+      "destination": "backend/data/relative_date_phrases.json",
+      "status": "retained_special_resource"
+    },
+    {
+      "source_file": "backend/data/relative_date_phrases.json",
+      "source_entry_index": 3,
+      "aliases": [
+        "demain",
+        "غدوة",
+        "غدا",
+        "غداً",
+        "غدًا",
+        "8odwa",
+        "ghodwa"
+      ],
+      "destination": "backend/data/relative_date_phrases.json",
+      "status": "retained_special_resource"
+    },
+    {
+      "source_file": "backend/data/relative_date_phrases.json",
+      "source_entry_index": 4,
+      "aliases": [
+        "cette semaine",
+        "هذا الأسبوع",
+        "هاذا الأسبوع",
+        "هذه الأسبوع",
+        "هاذي الأسبوع",
+        "هذا السيمانة",
+        "هاذا السيمانة",
+        "هذه السيمانة",
+        "هاذي السيمانة",
+        "hedhi ssimana",
+        "hedha ssimana",
+        "hedha simana",
+        "hedhi simana",
+        "hedhi jom3a",
+        "hedha jom3a"
+      ],
+      "destination": "backend/data/relative_date_phrases.json",
+      "status": "retained_special_resource"
+    },
+    {
+      "source_file": "backend/data/relative_date_phrases.json",
+      "source_entry_index": 5,
+      "aliases": [
+        "semaine prochaine",
+        "la semaine prochaine",
+        "الأسبوع الجاي",
+        "الأسبوع الجاية",
+        "الأسبوع القادم",
+        "الأسبوع المقبل",
+        "السيمانة الجاي",
+        "السيمانة الجاية",
+        "السيمانة القادم",
+        "السيمانة المقبل",
+        "osbo3 el jayi",
+        "osbo3 el jaya",
+        "osbo3 el kadim",
+        "osbo3 el mo9bil"
+      ],
+      "destination": "backend/data/relative_date_phrases.json",
+      "status": "retained_special_resource"
+    },
+    {
+      "source_file": "backend/data/relative_date_phrases.json",
+      "source_entry_index": 6,
+      "aliases": [
+        "jusqu'à dimanche",
+        "jusqu’au dimanche",
+        "dimanche",
+        "نهار الأحد",
+        "نهار الحد",
+        "حتى نهار الأحد",
+        "حتى يوم الأحد",
+        "العرض متواصل حتى نهار الأحد"
+      ],
+      "destination": "backend/data/relative_date_phrases.json",
+      "status": "retained_special_resource"
+    }
+  ],
+  "added_entries": [
+    {
+      "entry_id": "legacy.translation_glossary.070",
+      "destination": "backend/data/vocabulary/common.json",
+      "added_aliases": [
+        "jdid"
+      ],
+      "status": "user_supplied_alias_added"
+    },
+    {
+      "entry_id": "common.barcha",
+      "destination": "backend/data/vocabulary/common.json",
+      "aliases": [
+        "barcha"
+      ],
+      "review_status": "needs_review",
+      "status": "added_from_user_requirement"
+    },
+    {
+      "entry_id": "common.barcha_barcha",
+      "destination": "backend/data/vocabulary/common.json",
+      "aliases": [
+        "barcha barcha"
+      ],
+      "review_status": "needs_review",
+      "status": "added_from_user_requirement"
+    },
+    {
+      "entry_id": "common.blesh",
+      "destination": "backend/data/vocabulary/common.json",
+      "aliases": [
+        "blesh"
+      ],
+      "review_status": "needs_review",
+      "status": "added_from_user_requirement"
+    },
+    {
+      "entry_id": "common.taw",
+      "destination": "backend/data/vocabulary/common.json",
+      "aliases": [
+        "taw"
+      ],
+      "review_status": "needs_review",
+      "status": "added_from_user_requirement"
+    },
+    {
+      "entry_id": "common.jem3a",
+      "destination": "backend/data/vocabulary/common.json",
+      "aliases": [
+        "jem3a"
+      ],
+      "review_status": "needs_review",
+      "status": "added_from_user_requirement"
+    },
+    {
+      "entry_id": "common.nos",
+      "destination": "backend/data/vocabulary/common.json",
+      "aliases": [
+        "nos"
+      ],
+      "review_status": "needs_review",
+      "status": "added_from_user_requirement"
+    },
+    {
+      "entry_id": "common.ghodwa",
+      "destination": "backend/data/vocabulary/common.json",
+      "source": {
+        "file": "backend/data/relative_date_phrases.json",
+        "entry_index": 3
+      },
+      "aliases": [
+        "ghodwa",
+        "غدوة",
+        "8odwa"
+      ],
+      "review_status": "legacy_unreviewed",
+      "status": "derived_from_retained_date_resource"
+    },
+    {
+      "entry_id": "promotion.bogo",
+      "destination": "backend/data/vocabulary/promotions.json",
+      "aliases": [
+        "buy one get one free"
+      ],
+      "review_status": "needs_review",
+      "status": "added_from_user_requirement"
+    },
+    {
+      "entry_id": "promotion.second_50",
+      "destination": "backend/data/vocabulary/promotions.json",
+      "aliases": [
+        "second item at 50%"
+      ],
+      "review_status": "needs_review",
+      "status": "added_from_user_requirement"
+    },
+    {
+      "entry_id": "promotion.percentage_discount",
+      "destination": "backend/data/vocabulary/promotions.json",
+      "aliases": [
+        "percentage discount"
+      ],
+      "review_status": "needs_review",
+      "status": "added_from_user_requirement"
+    },
+    {
+      "entry_id": "promotion.fixed_price",
+      "destination": "backend/data/vocabulary/promotions.json",
+      "aliases": [
+        "fixed-price offer",
+        "fixed price offer"
+      ],
+      "review_status": "needs_review",
+      "status": "added_from_user_requirement"
+    },
+    {
+      "entry_id": "promotion.free_delivery",
+      "destination": "backend/data/vocabulary/promotions.json",
+      "aliases": [
+        "free delivery"
+      ],
+      "review_status": "needs_review",
+      "status": "added_from_user_requirement"
+    },
+    {
+      "entry_id": "promotion.minimum_purchase",
+      "destination": "backend/data/vocabulary/promotions.json",
+      "aliases": [
+        "minimum purchase condition"
+      ],
+      "review_status": "needs_review",
+      "status": "added_from_user_requirement"
+    },
+    {
+      "entry_id": "clothing.mini_robe_context",
+      "destination": "backend/data/vocabulary/categories/mode_accessories.json",
+      "aliases": [
+        "mini robe",
+        "mini-robe",
+        "robe mini"
+      ],
+      "review_status": "needs_review",
+      "status": "added_from_user_requirement"
+    }
+  ]
+}

@@ -1,0 +1,372 @@
+{
+  "schema_version": "1.0",
+  "scope": "category:shoes",
+  "entries": [
+    {
+      "id": "legacy.clothes_glossary.012",
+      "kind": "shoe_product",
+      "aliases": [
+        {
+          "text": "chaussure",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "chaussures",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "shoes",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "sabat",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "سباط",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "أحذية",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "سباط",
+        "latin": null
+      },
+      "ar": "أحذية",
+      "fr": "chaussures",
+      "en": null,
+      "category": "shoes",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/clothes_glossary.json",
+        "entry_index": 12
+      }
+    },
+    {
+      "id": "legacy.clothes_glossary.013",
+      "kind": "shoe_product",
+      "aliases": [
+        {
+          "text": "baskets",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "sneakers",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "trainers",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "سبادري",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "سبادريّة",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "سبادري",
+        "latin": null
+      },
+      "ar": "حذاء رياضي",
+      "fr": "baskets",
+      "en": null,
+      "category": "shoes",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/clothes_glossary.json",
+        "entry_index": 13
+      }
+    },
+    {
+      "id": "legacy.clothes_glossary.014",
+      "kind": "shoe_product",
+      "aliases": [
+        {
+          "text": "sandale",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "sandales",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "sandals",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "صندل",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "صباط صيفي",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "صندالة",
+        "latin": null
+      },
+      "ar": "صنادل",
+      "fr": "sandales",
+      "en": null,
+      "category": "shoes",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/clothes_glossary.json",
+        "entry_index": 14
+      }
+    },
+    {
+      "id": "legacy.clothes_glossary.015",
+      "kind": "shoe_product",
+      "aliases": [
+        {
+          "text": "botte",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "bottes",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "boots",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "بوت",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "جزمة",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "بوت",
+        "latin": null
+      },
+      "ar": "أحذية طويلة",
+      "fr": "bottes",
+      "en": null,
+      "category": "shoes",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/clothes_glossary.json",
+        "entry_index": 15
+      }
+    },
+    {
+      "id": "legacy.clothes_glossary.016",
+      "kind": "shoe_product",
+      "aliases": [
+        {
+          "text": "chaussette",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "chaussettes",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "socks",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "جوارب",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "تقاشر",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "تقاشر",
+        "latin": null
+      },
+      "ar": "جوارب",
+      "fr": "chaussettes",
+      "en": null,
+      "category": "shoes",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/clothes_glossary.json",
+        "entry_index": 16
+      }
+    },
+    {
+      "id": "legacy.fashion_glossary.012",
+      "kind": "shoe_product",
+      "aliases": [
+        {
+          "text": "chaussures",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "shoes",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "سباط",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "سباط",
+        "latin": null
+      },
+      "ar": "أحذية",
+      "fr": "chaussures",
+      "en": null,
+      "category": "shoes",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "frontend/data/fashion_glossary.json",
+        "entry_index": 12
+      }
+    },
+    {
+      "id": "legacy.mode_accessories.012",
+      "kind": "shoe_product",
+      "aliases": [
+        {
+          "text": "chaussures",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "shoes",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "سباط",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "سباط",
+        "latin": null
+      },
+      "ar": "أحذية",
+      "fr": "chaussures",
+      "en": null,
+      "category": "shoes",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/category_glossaries/mode_accessories.json",
+        "entry_index": 12
+      }
+    },
+    {
+      "id": "legacy.business_categories.009",
+      "kind": "business_type",
+      "aliases": [
+        {
+          "text": "shoe store",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "shoe shop",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "magasin de chaussures",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "محل أحذية",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "سباط",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "sabbat",
+          "language": "und",
+          "script": "latin"
+        }
+      ],
+      "derja": {
+        "arabic": null,
+        "latin": "sabbat"
+      },
+      "ar": "محل أحذية",
+      "fr": "magasin de chaussures",
+      "en": null,
+      "category": "shoes",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/business_categories.json",
+        "entry_index": 9
+      }
+    }
+  ]
+}

@@ -1,0 +1,275 @@
+{
+  "schema_version": "1.0",
+  "scope": "category:books_stationery",
+  "entries": [
+    {
+      "id": "legacy.books_stationery.000",
+      "kind": "product_or_category_term",
+      "aliases": [
+        {
+          "text": "livre",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "book",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "كتاب",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "kteb",
+          "language": "und",
+          "script": "latin"
+        }
+      ],
+      "derja": {
+        "arabic": "كتاب",
+        "latin": null
+      },
+      "ar": "كتاب",
+      "fr": "livre",
+      "en": null,
+      "category": "books_stationery",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/category_glossaries/books_stationery.json",
+        "entry_index": 0
+      }
+    },
+    {
+      "id": "legacy.books_stationery.001",
+      "kind": "product_or_category_term",
+      "aliases": [
+        {
+          "text": "roman",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "novel",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "رواية",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "رواية",
+        "latin": null
+      },
+      "ar": "رواية",
+      "fr": "roman",
+      "en": null,
+      "category": "books_stationery",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/category_glossaries/books_stationery.json",
+        "entry_index": 1
+      }
+    },
+    {
+      "id": "legacy.books_stationery.002",
+      "kind": "product_or_category_term",
+      "aliases": [
+        {
+          "text": "cahier",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "notebook",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "كراس",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "كراس",
+        "latin": null
+      },
+      "ar": "كراس",
+      "fr": "cahier",
+      "en": null,
+      "category": "books_stationery",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/category_glossaries/books_stationery.json",
+        "entry_index": 2
+      }
+    },
+    {
+      "id": "legacy.books_stationery.003",
+      "kind": "product_or_category_term",
+      "aliases": [
+        {
+          "text": "stylo",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "pen",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "قلم",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "قلم",
+        "latin": null
+      },
+      "ar": "قلم",
+      "fr": "stylo",
+      "en": null,
+      "category": "books_stationery",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/category_glossaries/books_stationery.json",
+        "entry_index": 3
+      }
+    },
+    {
+      "id": "legacy.books_stationery.004",
+      "kind": "product_or_category_term",
+      "aliases": [
+        {
+          "text": "crayon",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "pencil",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "قلم رصاص",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "قلم رصاص",
+        "latin": null
+      },
+      "ar": "قلم رصاص",
+      "fr": "crayon",
+      "en": null,
+      "category": "books_stationery",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/category_glossaries/books_stationery.json",
+        "entry_index": 4
+      }
+    },
+    {
+      "id": "legacy.books_stationery.005",
+      "kind": "product_or_category_term",
+      "aliases": [
+        {
+          "text": "cartable",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "school bag",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "محفظة",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "محفظة مدرسية",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "محفظة",
+        "latin": null
+      },
+      "ar": "محفظة مدرسية",
+      "fr": "cartable",
+      "en": null,
+      "category": "books_stationery",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/category_glossaries/books_stationery.json",
+        "entry_index": 5
+      }
+    },
+    {
+      "id": "legacy.books_stationery.006",
+      "kind": "product_or_category_term",
+      "aliases": [
+        {
+          "text": "fournitures scolaires",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "school supplies",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "أدوات مدرسية",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "أدوات مدرسية",
+        "latin": null
+      },
+      "ar": "أدوات مدرسية",
+      "fr": "fournitures scolaires",
+      "en": null,
+      "category": "books_stationery",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/category_glossaries/books_stationery.json",
+        "entry_index": 6
+      }
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "schema_version": "1.0",
+  "categories": [
+    {
+      "slug": "restauration",
+      "label": "Restauration",
+      "aliases": [
+        "restaurant",
+        "resto"
+      ]
+    },
+    {
+      "slug": "cafe_tea",
+      "label": "Café & salon de thé",
+      "aliases": [
+        "cafe",
+        "coffee shop"
+      ]
+    },
+    {
+      "slug": "bakery_pastry",
+      "label": "Boulangerie & pâtisserie",
+      "aliases": [
+        "bakery",
+        "patisserie"
+      ]
+    },
+    {
+      "slug": "grocery_food",
+      "label": "Épicerie & alimentation",
+      "aliases": [
+        "grocery",
+        "supermarket"
+      ]
+    },
+    {
+      "slug": "mode_accessories",
+      "label": "Mode & accessoires",
+      "aliases": [
+        "clothing",
+        "fashion"
+      ]
+    },
+    {
+      "slug": "shoes",
+      "label": "Chaussures",
+      "aliases": [
+        "shoe store",
+        "footwear"
+      ]
+    },
+    {
+      "slug": "beauty_wellness",
+      "label": "Beauté & bien-être",
+      "aliases": [
+        "beauty",
+        "wellness"
+      ]
+    },
+    {
+      "slug": "pharmacy",
+      "label": "Pharmacie",
+      "aliases": [
+        "pharmacy",
+        "drugstore"
+      ]
+    },
+    {
+      "slug": "home_decor",
+      "label": "Maison & décoration",
+      "aliases": [
+        "home",
+        "decor"
+      ]
+    },
+    {
+      "slug": "electronics",
+      "label": "Électronique",
+      "aliases": [
+        "electronics",
+        "computer"
+      ]
+    },
+    {
+      "slug": "books_stationery",
+      "label": "Librairie & papeterie",
+      "aliases": [
+        "bookstore",
+        "stationery"
+      ]
+    },
+    {
+      "slug": "services",
+      "label": "Services",
+      "aliases": [
+        "service"
+      ]
+    },
+    {
+      "slug": "sport_leisure",
+      "label": "Sport & loisirs",
+      "aliases": [
+        "sport",
+        "leisure"
+      ]
+    },
+    {
+      "slug": "other",
+      "label": "Autre",
+      "aliases": [
+        "other"
+      ]
+    }
+  ]
+}

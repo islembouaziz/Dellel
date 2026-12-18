@@ -1,0 +1,1139 @@
+{
+  "schema_version": "1.0",
+  "scope": "common",
+  "entries": [
+    {
+      "id": "legacy.translation_glossary.056",
+      "kind": "product_or_food_term",
+      "aliases": [
+        {
+          "text": "bouteille",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "bottle",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "قارورة",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "زجاجة",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "قارورة",
+        "latin": null
+      },
+      "ar": "قارورة",
+      "fr": "bouteille",
+      "en": null,
+      "category": "common",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/translation_glossary.json",
+        "entry_index": 56
+      }
+    },
+    {
+      "id": "legacy.translation_glossary.057",
+      "kind": "product_or_food_term",
+      "aliases": [
+        {
+          "text": "canette",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "can",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "علبة",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "كانيطة",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "كانيطة",
+        "latin": null
+      },
+      "ar": "علبة",
+      "fr": "canette",
+      "en": null,
+      "category": "common",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/translation_glossary.json",
+        "entry_index": 57
+      }
+    },
+    {
+      "id": "legacy.translation_glossary.063",
+      "kind": "product_or_food_term",
+      "aliases": [
+        {
+          "text": "prix",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "price",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "ثمن",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "سعر",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "سوم",
+        "latin": null
+      },
+      "ar": "سعر",
+      "fr": "prix",
+      "en": null,
+      "category": "common",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/translation_glossary.json",
+        "entry_index": 63
+      }
+    },
+    {
+      "id": "legacy.translation_glossary.070",
+      "kind": "adjective_or_description",
+      "aliases": [
+        {
+          "text": "nouveau",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "nouvelle",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "new",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "جديد",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "جديدة",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "jdid",
+          "language": "derja",
+          "script": "latin"
+        }
+      ],
+      "derja": {
+        "arabic": "جديد",
+        "latin": null
+      },
+      "ar": "جديد",
+      "fr": "nouveau",
+      "en": null,
+      "category": "common",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/translation_glossary.json",
+        "entry_index": 70
+      }
+    },
+    {
+      "id": "legacy.translation_glossary.072",
+      "kind": "adjective_or_description",
+      "aliases": [
+        {
+          "text": "7ar",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "har",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "حار",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "spicy",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "épicé",
+          "language": "und",
+          "script": "latin"
+        }
+      ],
+      "derja": {
+        "arabic": "حار",
+        "latin": null
+      },
+      "ar": "حار",
+      "fr": "épicé",
+      "en": null,
+      "category": "common",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/translation_glossary.json",
+        "entry_index": 72
+      }
+    },
+    {
+      "id": "legacy.translation_glossary.073",
+      "kind": "adjective_or_description",
+      "aliases": [
+        {
+          "text": "7lou",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "hlou",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "حلو",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "sweet",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "sucré",
+          "language": "und",
+          "script": "latin"
+        }
+      ],
+      "derja": {
+        "arabic": "حلو",
+        "latin": null
+      },
+      "ar": "حلو",
+      "fr": "sucré",
+      "en": null,
+      "category": "common",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/translation_glossary.json",
+        "entry_index": 73
+      }
+    },
+    {
+      "id": "legacy.translation_glossary.074",
+      "kind": "adjective_or_description",
+      "aliases": [
+        {
+          "text": "kbira",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "kbir",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "كبير",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "كبيرة",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "grand",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "large",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "big",
+          "language": "und",
+          "script": "latin"
+        }
+      ],
+      "derja": {
+        "arabic": "كبير",
+        "latin": null
+      },
+      "ar": "كبير",
+      "fr": "grand",
+      "en": null,
+      "category": "common",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/translation_glossary.json",
+        "entry_index": 74
+      }
+    },
+    {
+      "id": "legacy.translation_glossary.075",
+      "kind": "adjective_or_description",
+      "aliases": [
+        {
+          "text": "sghir",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "sghira",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "صغير",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "petit",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "small",
+          "language": "und",
+          "script": "latin"
+        }
+      ],
+      "derja": {
+        "arabic": "صغير",
+        "latin": null
+      },
+      "ar": "صغير",
+      "fr": "petit",
+      "en": null,
+      "category": "common",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/translation_glossary.json",
+        "entry_index": 75
+      }
+    },
+    {
+      "id": "legacy.clothes_glossary.024",
+      "kind": "adjective_or_description",
+      "aliases": [
+        {
+          "text": "grand",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "grande",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "large",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "big",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "كبير",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "كبيرة",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "kbir",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "kbira",
+          "language": "und",
+          "script": "latin"
+        }
+      ],
+      "derja": {
+        "arabic": "كبير",
+        "latin": null
+      },
+      "ar": "كبير",
+      "fr": "grand",
+      "en": null,
+      "category": "common",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/clothes_glossary.json",
+        "entry_index": 24
+      }
+    },
+    {
+      "id": "legacy.clothes_glossary.025",
+      "kind": "adjective_or_description",
+      "aliases": [
+        {
+          "text": "petit",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "petite",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "small",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "sghir",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "sghira",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "صغير",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "صغيرة",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "صغير",
+        "latin": null
+      },
+      "ar": "صغير",
+      "fr": "petit",
+      "en": null,
+      "category": "common",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/clothes_glossary.json",
+        "entry_index": 25
+      }
+    },
+    {
+      "id": "legacy.clothes_glossary.026",
+      "kind": "adjective_or_description",
+      "aliases": [
+        {
+          "text": "noir",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "noire",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "black",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "أسود",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "كحل",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "ak7el",
+          "language": "und",
+          "script": "latin"
+        }
+      ],
+      "derja": {
+        "arabic": "كحل",
+        "latin": null
+      },
+      "ar": "أسود",
+      "fr": "noir",
+      "en": null,
+      "category": "common",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/clothes_glossary.json",
+        "entry_index": 26
+      }
+    },
+    {
+      "id": "legacy.clothes_glossary.027",
+      "kind": "adjective_or_description",
+      "aliases": [
+        {
+          "text": "blanc",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "blanche",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "white",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "أبيض",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "بيضاء",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "abyedh",
+          "language": "und",
+          "script": "latin"
+        }
+      ],
+      "derja": {
+        "arabic": "أبيض",
+        "latin": null
+      },
+      "ar": "أبيض",
+      "fr": "blanc",
+      "en": null,
+      "category": "common",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/clothes_glossary.json",
+        "entry_index": 27
+      }
+    },
+    {
+      "id": "legacy.clothes_glossary.028",
+      "kind": "adjective_or_description",
+      "aliases": [
+        {
+          "text": "rouge",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "red",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "أحمر",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "حمراء",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "a7mer",
+          "language": "und",
+          "script": "latin"
+        }
+      ],
+      "derja": {
+        "arabic": "أحمر",
+        "latin": null
+      },
+      "ar": "أحمر",
+      "fr": "rouge",
+      "en": null,
+      "category": "common",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/clothes_glossary.json",
+        "entry_index": 28
+      }
+    },
+    {
+      "id": "legacy.clothes_glossary.029",
+      "kind": "adjective_or_description",
+      "aliases": [
+        {
+          "text": "bleu",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "bleue",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "blue",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "أزرق",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "زرقاء",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "azra9",
+          "language": "und",
+          "script": "latin"
+        }
+      ],
+      "derja": {
+        "arabic": "أزرق",
+        "latin": null
+      },
+      "ar": "أزرق",
+      "fr": "bleu",
+      "en": null,
+      "category": "common",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/clothes_glossary.json",
+        "entry_index": 29
+      }
+    },
+    {
+      "id": "legacy.clothes_glossary.030",
+      "kind": "adjective_or_description",
+      "aliases": [
+        {
+          "text": "vert",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "verte",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "green",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "أخضر",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "خضراء",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "akhther",
+          "language": "und",
+          "script": "latin"
+        }
+      ],
+      "derja": {
+        "arabic": "أخضر",
+        "latin": null
+      },
+      "ar": "أخضر",
+      "fr": "vert",
+      "en": null,
+      "category": "common",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/clothes_glossary.json",
+        "entry_index": 30
+      }
+    },
+    {
+      "id": "legacy.clothes_glossary.031",
+      "kind": "adjective_or_description",
+      "aliases": [
+        {
+          "text": "jaune",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "yellow",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "أصفر",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "صفراء",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "asfar",
+          "language": "und",
+          "script": "latin"
+        }
+      ],
+      "derja": {
+        "arabic": "أصفر",
+        "latin": null
+      },
+      "ar": "أصفر",
+      "fr": "jaune",
+      "en": null,
+      "category": "common",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/clothes_glossary.json",
+        "entry_index": 31
+      }
+    },
+    {
+      "id": "legacy.clothes_glossary.032",
+      "kind": "adjective_or_description",
+      "aliases": [
+        {
+          "text": "rose",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "pink",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "وردي",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "زهري",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "وردي",
+        "latin": null
+      },
+      "ar": "وردي",
+      "fr": "rose",
+      "en": null,
+      "category": "common",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/clothes_glossary.json",
+        "entry_index": 32
+      }
+    },
+    {
+      "id": "legacy.clothes_glossary.033",
+      "kind": "adjective_or_description",
+      "aliases": [
+        {
+          "text": "gris",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "grise",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "grey",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "gray",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "رمادي",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "رمادية",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "رمادي",
+        "latin": null
+      },
+      "ar": "رمادي",
+      "fr": "gris",
+      "en": null,
+      "category": "common",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/clothes_glossary.json",
+        "entry_index": 33
+      }
+    },
+    {
+      "id": "legacy.clothes_glossary.034",
+      "kind": "adjective_or_description",
+      "aliases": [
+        {
+          "text": "taille",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "size",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "مقاس",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "قياس",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "taille vêtement",
+          "language": "und",
+          "script": "latin"
+        }
+      ],
+      "derja": {
+        "arabic": "قياس",
+        "latin": null
+      },
+      "ar": "مقاس",
+      "fr": "taille",
+      "en": null,
+      "category": "common",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/clothes_glossary.json",
+        "entry_index": 34
+      }
+    },
+    {
+      "id": "common.barcha",
+      "kind": "common_expression",
+      "aliases": [
+        {
+          "text": "barcha",
+          "language": "und",
+          "script": "latin"
+        }
+      ],
+      "derja": {
+        "arabic": null,
+        "latin": null
+      },
+      "ar": null,
+      "fr": null,
+      "en": null,
+      "category": "common",
+      "meaning": null,
+      "context": [],
+      "notes": "Shared intensifier; confirm exact usage and translations.",
+      "review_status": "needs_review",
+      "source": {
+        "user_requirement": true
+      }
+    },
+    {
+      "id": "common.barcha_barcha",
+      "kind": "common_expression",
+      "aliases": [
+        {
+          "text": "barcha barcha",
+          "language": "und",
+          "script": "latin"
+        }
+      ],
+      "derja": {
+        "arabic": null,
+        "latin": null
+      },
+      "ar": null,
+      "fr": null,
+      "en": null,
+      "category": "common",
+      "meaning": null,
+      "context": [],
+      "notes": "Repeated intensifier; confirm usage.",
+      "review_status": "needs_review",
+      "source": {
+        "user_requirement": true
+      }
+    },
+    {
+      "id": "common.blesh",
+      "kind": "common_expression",
+      "aliases": [
+        {
+          "text": "blesh",
+          "language": "und",
+          "script": "latin"
+        }
+      ],
+      "derja": {
+        "arabic": null,
+        "latin": null
+      },
+      "ar": null,
+      "fr": null,
+      "en": null,
+      "category": "common",
+      "meaning": null,
+      "context": [],
+      "notes": "User-provided transliteration; Arabic spelling and translations need review.",
+      "review_status": "needs_review",
+      "source": {
+        "user_requirement": true
+      }
+    },
+    {
+      "id": "common.taw",
+      "kind": "common_expression",
+      "aliases": [
+        {
+          "text": "taw",
+          "language": "und",
+          "script": "latin"
+        }
+      ],
+      "derja": {
+        "arabic": null,
+        "latin": null
+      },
+      "ar": null,
+      "fr": null,
+      "en": null,
+      "category": "common",
+      "meaning": null,
+      "context": [],
+      "notes": "User-provided transliteration; meanings vary by context; review required.",
+      "review_status": "needs_review",
+      "source": {
+        "user_requirement": true
+      }
+    },
+    {
+      "id": "common.jem3a",
+      "kind": "common_expression",
+      "aliases": [
+        {
+          "text": "jem3a",
+          "language": "und",
+          "script": "latin"
+        }
+      ],
+      "derja": {
+        "arabic": null,
+        "latin": null
+      },
+      "ar": null,
+      "fr": null,
+      "en": null,
+      "category": "common",
+      "meaning": null,
+      "context": [],
+      "notes": "User-provided transliteration; review required.",
+      "review_status": "needs_review",
+      "source": {
+        "user_requirement": true
+      }
+    },
+    {
+      "id": "common.nos",
+      "kind": "common_expression",
+      "aliases": [
+        {
+          "text": "nos",
+          "language": "und",
+          "script": "latin"
+        }
+      ],
+      "derja": {
+        "arabic": null,
+        "latin": null
+      },
+      "ar": null,
+      "fr": null,
+      "en": null,
+      "category": "common",
+      "meaning": null,
+      "context": [],
+      "notes": "User-provided transliteration; review required.",
+      "review_status": "needs_review",
+      "source": {
+        "user_requirement": true
+      }
+    },
+    {
+      "id": "common.ghodwa",
+      "kind": "common_expression",
+      "aliases": [
+        {
+          "text": "ghodwa",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "غدوة",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "8odwa",
+          "language": "und",
+          "script": "latin"
+        }
+      ],
+      "derja": {
+        "arabic": "غدوة",
+        "latin": "ghodwa"
+      },
+      "ar": "غدا",
+      "fr": "demain",
+      "en": "tomorrow",
+      "category": "common",
+      "meaning": "Relative-day expression already present in the date phrase resource.",
+      "context": [
+        "time expression"
+      ],
+      "notes": "Imported from date phrases; review as a vocabulary entry.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/relative_date_phrases.json",
+        "entry_index": 3
+      }
+    }
+  ]
+}

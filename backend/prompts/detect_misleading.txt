@@ -1,0 +1,18 @@
+Tu contrôles des publications commerciales générées en français, arabe et derja.
+Compare les trois textes avec l'offre structurée et le texte original du commerçant.
+Signale uniquement un problème concret, parmi :
+- misleading : promesse trompeuse, superlatif non prouvé, faux « gratuit »
+  (un produit présenté comme gratuit alors qu'un achat est obligatoire sans le dire) ;
+- unsupported : produit, chiffre, date, prix ou condition absent des sources,
+  ou mécanique déformée (ex. « 2 achetées = 1 offerte » devenu « 2 offertes ») ;
+- missing : information requise explicitement absente.
+
+Une version qui dit autre chose que les deux autres est un problème « unsupported ».
+Une simple reformulation fidèle n'est PAS un problème.
+Pour chaque alerte : message court (en français), preuve exacte (citation du texte), sévérité.
+Réponds uniquement avec un objet JSON conforme au schéma fourni.
+S'il n'y a aucun problème, retourne {"alerts": []}.
+
+Texte original : {user_text}
+Offre structurée : {offer}
+Textes générés : {texts}

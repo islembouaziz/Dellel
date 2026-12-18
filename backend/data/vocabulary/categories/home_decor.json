@@ -1,0 +1,337 @@
+{
+  "schema_version": "1.0",
+  "scope": "category:home_decor",
+  "entries": [
+    {
+      "id": "legacy.home_decor.000",
+      "kind": "product_or_category_term",
+      "aliases": [
+        {
+          "text": "meuble",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "furniture",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "أثاث",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "موبليا",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "موبليا",
+        "latin": null
+      },
+      "ar": "أثاث",
+      "fr": "meuble",
+      "en": null,
+      "category": "home_decor",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/category_glossaries/home_decor.json",
+        "entry_index": 0
+      }
+    },
+    {
+      "id": "legacy.home_decor.001",
+      "kind": "product_or_category_term",
+      "aliases": [
+        {
+          "text": "canapé",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "canape",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "sofa",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "كنبة",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "صالون",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "صالون",
+        "latin": null
+      },
+      "ar": "أريكة",
+      "fr": "canapé",
+      "en": null,
+      "category": "home_decor",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/category_glossaries/home_decor.json",
+        "entry_index": 1
+      }
+    },
+    {
+      "id": "legacy.home_decor.002",
+      "kind": "product_or_category_term",
+      "aliases": [
+        {
+          "text": "table",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "طاولة",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "طاوله",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "طاولة",
+        "latin": null
+      },
+      "ar": "طاولة",
+      "fr": "table",
+      "en": null,
+      "category": "home_decor",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/category_glossaries/home_decor.json",
+        "entry_index": 2
+      }
+    },
+    {
+      "id": "legacy.home_decor.003",
+      "kind": "product_or_category_term",
+      "aliases": [
+        {
+          "text": "chaise",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "chair",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "كرسي",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "كرسي",
+        "latin": null
+      },
+      "ar": "كرسي",
+      "fr": "chaise",
+      "en": null,
+      "category": "home_decor",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/category_glossaries/home_decor.json",
+        "entry_index": 3
+      }
+    },
+    {
+      "id": "legacy.home_decor.004",
+      "kind": "product_or_category_term",
+      "aliases": [
+        {
+          "text": "lampe",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "lamp",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "مصباح",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "لامبة",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "لامبة",
+        "latin": null
+      },
+      "ar": "مصباح",
+      "fr": "lampe",
+      "en": null,
+      "category": "home_decor",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/category_glossaries/home_decor.json",
+        "entry_index": 4
+      }
+    },
+    {
+      "id": "legacy.home_decor.005",
+      "kind": "product_or_category_term",
+      "aliases": [
+        {
+          "text": "rideau",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "curtain",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "ستارة",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "ستارة",
+        "latin": null
+      },
+      "ar": "ستارة",
+      "fr": "rideau",
+      "en": null,
+      "category": "home_decor",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/category_glossaries/home_decor.json",
+        "entry_index": 5
+      }
+    },
+    {
+      "id": "legacy.home_decor.006",
+      "kind": "product_or_category_term",
+      "aliases": [
+        {
+          "text": "tapis",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "carpet",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "rug",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "زربية",
+          "language": "und",
+          "script": "arabic"
+        },
+        {
+          "text": "بساط",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "زربية",
+        "latin": null
+      },
+      "ar": "سجادة",
+      "fr": "tapis",
+      "en": null,
+      "category": "home_decor",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/category_glossaries/home_decor.json",
+        "entry_index": 6
+      }
+    },
+    {
+      "id": "legacy.home_decor.007",
+      "kind": "product_or_category_term",
+      "aliases": [
+        {
+          "text": "décoration",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "decoration",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "decor",
+          "language": "und",
+          "script": "latin"
+        },
+        {
+          "text": "ديكور",
+          "language": "und",
+          "script": "arabic"
+        }
+      ],
+      "derja": {
+        "arabic": "ديكور",
+        "latin": null
+      },
+      "ar": "ديكور",
+      "fr": "décoration",
+      "en": null,
+      "category": "home_decor",
+      "meaning": null,
+      "context": [],
+      "notes": "Imported without changing source translations; review before treating as canonical.",
+      "review_status": "legacy_unreviewed",
+      "source": {
+        "file": "backend/data/category_glossaries/home_decor.json",
+        "entry_index": 7
+      }
+    }
+  ]
+}
