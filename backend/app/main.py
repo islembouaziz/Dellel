@@ -3,7 +3,7 @@ from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 
 from .database import Base, engine, ensure_feedback_columns
-from .routes import commerces, health, offers
+from .routes import commerces, health, offers, rules
 
 
 @asynccontextmanager
@@ -31,3 +31,4 @@ app.add_middleware(
 app.include_router(health.router)
 app.include_router(commerces.router)
 app.include_router(offers.router)
+app.include_router(rules.router)

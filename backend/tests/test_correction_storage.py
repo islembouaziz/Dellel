@@ -113,6 +113,12 @@ def test_arabic_indic_digits_and_derja_script_are_normalized():
     assert derja_script("123") is None
 
 
+def test_all_latin_derja_is_latin_and_mixed_requires_both_scripts():
+    assert derja_script("barcha barcha sghir kbira jdid") == "latin"
+    assert derja_script("بَرْشَا barcha") == "mixed"
+    assert derja_script("بَرْشَا") == "arabic"
+
+
 def test_uncertain_validation_never_marks_correction_safe():
     assert assess_correction_fact_status(
         "3 robes b 50 DT nhar jem3a", _facts(), _facts(), "uncertain", [], "derja"
