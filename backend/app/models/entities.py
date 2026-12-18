@@ -187,3 +187,45 @@ class OfferCorrection(Base):
     validation_result = relationship("OfferValidationResult", back_populates="corrections")
     merchant = relationship("Commerce")
     feedback_example = relationship("DerjaFeedbackExample")
+
+
+class RuleCandidate(Base):
+    """Offline, review-only wording rule candidate; never used by generation."""
+
+    __tablename__ = "rule_candidates"
+
+    id = Column(Integer, primary_key=True, index=True)
+    candidate_key = Column(String(64), nullable=False, unique=True, index=True)
+    language = Column(String(10), nullable=False, index=True)
+    derja_script = Column(String(10), nullable=True, index=True)
+    category = Column(String(100), nullable=False, index=True)
+    scope = Column(String(20), nullable=False, index=True)  # merchant | global
+    merchant_id = Column(Integer, ForeignKey("commerce.id"), nullable=True, index=True)
+    original_expr = Column(Text, nullable=False)
+    corrected_expr = Column(Text, nullable=False)
+    left_context_json = Column(Text, nullable=False, default="[]")
+    right_context_json = Column(Text, nullable=False, default="[]")
+    occurrence_count = Column(Integer, nullable=False, default=0)
+    distinct_merchants = Column(Integer, nullable=False, default=0)
+    confidence = Column(Float, nullable=False, default=0.0)
+    status = Column(String(20), nullable=False, default="candidate", index=True)
+    supporting_correction_ids_json = Column(Text, nullable=False, default="[]")
+    created_at = Column(DateTime(timezone=True), nullable=False, default=_utcnow)
+    updated_at = Column(DateTime(timezone=True), nullable=False, default=_utcnow)
+    reviewer = Column(String(200), nullable=True)
+    reviewed_at = Column(DateTime(timezone=True), nullable=True)
+
+
+class RuleReviewLog(Base):
+    """Append-only audit trail for human decisions on candidate rules."""
+
+    __tablename__ = "rule_review_log"
+
+    id = Column(Integer, primary_key=True, index=True)
+    candidate_id = Column(Integer, ForeignKey("rule_candidates.id"), nullable=False, index=True)
+    action = Column(String(20), nullable=False)  # approved | rejected | disabled
+    reviewer = Column(String(200), nullable=True)
+    note = Column(Text, nullable=True)
+    created_at = Column(DateTime(timezone=True), nullable=False, default=_utcnow)
+
+    candidate = relationship("RuleCandidate")

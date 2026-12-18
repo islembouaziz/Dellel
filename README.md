@@ -10,6 +10,8 @@ Projet réalisé pour le test PFE IA-02 de ByMap. Toutes les données de démons
 - [Interactive technical presentation (English, 12 slides)](docs/PRESENTATION_TECHNIQUE.html)
 - Vérification complète sur la machine Ollama : scripts/verify_ai.ps1
 
+
+
 ## Parcours
 
 1. Le commerçant choisit ou crée sa fiche : nom, catégorie et ville.
