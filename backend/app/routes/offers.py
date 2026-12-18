@@ -6,7 +6,7 @@ from ..database import get_db
 from ..models import Commerce, DerjaFeedbackExample, Offer, OfferCorrection
 from ..schemas import OfferCorrectionOut, OfferGenerateRequest, OfferOut, OfferUpdateRequest
 from ..services import offer_service
-
+from ..services.llm_service import GenerationUnavailable
 router = APIRouter(prefix="/offers", tags=["offers"])
 
 
@@ -22,6 +22,8 @@ def generate_offer(payload: OfferGenerateRequest, db: Session = Depends(get_db))
             user_text=payload.user_text,
             ref_date=payload.ref_date,
         )
+    except GenerationUnavailable as exc:
+        raise HTTPException(status_code=503, detail=str(exc)) from exc
     except ValueError as exc:
         raise HTTPException(status_code=502, detail=str(exc)) from exc
     except Exception as exc:
@@ -30,7 +32,6 @@ def generate_offer(payload: OfferGenerateRequest, db: Session = Depends(get_db))
             detail=f"Erreur lors de la génération LLM (Ollama) : {exc}",
         ) from exc
     return offer_service.serialize_offer(offer)
-
 
 @router.get("", response_model=list[OfferOut])
 def list_offers(

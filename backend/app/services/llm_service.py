@@ -71,7 +71,14 @@ def _correct_weekday_deadline(texts: OfferTexts, offer: ExtractedOffer) -> Offer
     return OfferTexts.model_validate(translated)
 
 
-def _call(prompt: str, schema: dict | None, temperature: float, num_predict: int) -> tuple[str, float]:
+REPEAT_LIMIT_MSG = "token repeat limit reached"
+
+
+class GenerationUnavailable(Exception):
+    """The local model could not produce a usable answer."""
+
+
+def _call_once(prompt: str, schema: dict | None, temperature: float, num_predict: int) -> tuple[str, float]:
     t0 = time.perf_counter()
     r = ollama.generate(
         model=MODEL,
@@ -82,6 +89,22 @@ def _call(prompt: str, schema: dict | None, temperature: float, num_predict: int
     )
     return r["response"], time.perf_counter() - t0
 
+
+def _call(prompt: str, schema: dict | None, temperature: float, num_predict: int,
+          retries: int = 2) -> tuple[str, float]:
+    last_exc: Exception | None = None
+    for attempt in range(retries + 1):
+        # On retries, raise the temperature slightly to break the repetition loop.
+        temp = temperature if attempt == 0 else min(temperature + 0.1 * attempt + 0.1, 0.5)
+        try:
+            return _call_once(prompt, schema, temp, num_predict)
+        except Exception as exc:
+            if REPEAT_LIMIT_MSG not in str(exc).casefold():
+                raise
+            last_exc = exc
+    raise GenerationUnavailable(
+        "La génération a échoué (le modèle s'est bloqué). Veuillez réessayer."
+    ) from last_exc
 
 def build_immutable_facts(offer: ExtractedOffer, commerce: dict) -> dict:
     """Create the generation payload from grounded facts, excluding resolved source wording."""
