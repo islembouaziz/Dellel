@@ -10,9 +10,15 @@ RÈGLES OBLIGATOIRES :
    si plusieurs interprétations sont possibles; ne choisis pas à la place du commerçant.
 3. Les produits sont des faits séparés, chacun avec son propre source_span.
    Ne convertis pas quantité d'achat en produit/quantité de produit.
-4. Mécanique promotionnelle est typée: percent_off, buy_x_get_y, fixed_price,
-   free_item, minimum_purchase, other ou none. N'infère jamais la mécanique.
-   Cite l'expression entière dans source_span et conserve-la dans original_expression.
+4. La mécanique promotionnelle est typée: percent_off, buy_x_get_y, fixed_price,
+   free_item, minimum_purchase, bundle_price, other ou none. N'infère jamais la
+   mécanique. Cite l'expression entière dans source_span et conserve-la dans
+   original_expression.
+   bundle_price = une quantité vendue ensemble pour UN prix total
+   (bundle_quantity + bundle_price). Utilise-le seulement si le texte lie
+   clairement la quantité et le prix du groupe ("3 X pour/b 50", "lot de 5 à 12").
+   Si le prix peut être unitaire OU pour le groupe, mets mechanic.status="ambiguous"
+   et ne choisis pas. Dans un bundle_price, laisse price inconnu.
 5. price est le prix unitaire/final seulement quand le texte l'indique clairement.
    Ne transforme pas le pourcentage en prix ni le prix en remise.
 6. Pour une date relative, copie l'expression exacte dans date_phrase.value et
@@ -36,6 +42,8 @@ JSON : {"title":{"value":"Café crème + croissant","source_span":"Café crème 
 
 Texte : تخفيض 20% على القهوة اليوم
 JSON : {"title":{"value":"القهوة","source_span":"القهوة","status":"known"},"products":[{"value":"القهوة","source_span":"القهوة","status":"known"}],"price":{"value":null,"source_span":null,"status":"unknown"},"mechanic":{"value":{"kind":"percent_off","percent":20,"original_expression":"20%"},"source_span":"20%","status":"known"},"start_date":{"value":null,"source_span":null,"status":"unknown"},"end_date":{"value":null,"source_span":null,"status":"unknown"},"date_phrase":{"value":"اليوم","source_span":"اليوم","status":"known"},"conditions":[]}
+Texte : 2 chemises b 30 DT jusqu'à samedi
+JSON : {"title":{"value":"chemises","source_span":"chemises","status":"known"},"products":[{"value":"chemises","source_span":"chemises","status":"known"}],"price":{"value":null,"source_span":null,"status":"unknown"},"mechanic":{"value":{"kind":"bundle_price","bundle_quantity":2,"bundle_price":30,"original_expression":"2 chemises b 30 DT"},"source_span":"2 chemises b 30 DT","status":"known"},"start_date":{"value":null,"source_span":null,"status":"unknown"},"end_date":{"value":null,"source_span":null,"status":"unknown"},"date_phrase":{"value":"jusqu'à samedi","source_span":"jusqu'à samedi","status":"known"},"conditions":[]}
 
 À TOI
 

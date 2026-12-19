@@ -12,7 +12,7 @@ from ..schemas import (
 )
 from .vocabulary_loader import VocabularyLoader, prompt_entries
 
-MODEL = os.getenv("BYMAP_OLLAMA_MODEL", "qwen2.5:3b-instruct-q4_K_M")
+MODEL = os.getenv("BYMAP_OLLAMA_MODEL", "qwen2.5:7b-instruct-q4_K_M")
 PROMPT_VERSION = "v2.4"
 PROMPTS = Path(__file__).resolve().parent.parent.parent / "prompts"
 DATA_DIR = Path(__file__).resolve().parent.parent.parent / "data"
@@ -120,6 +120,8 @@ def build_immutable_facts(offer: ExtractedOffer, commerce: dict) -> dict:
     }
     if ledger is not None:
         if ledger.mechanic.status == "known" and ledger.mechanic.value:
+            if ledger.mechanic.value.kind == "bundle_price":
+                facts["price"] = None
             facts["promotion_mechanic"] = ledger.mechanic.value.model_dump(exclude_none=True)
         if not (offer.start_date and offer.end_date) and ledger.date_phrase.status in {"known", "ambiguous"}:
             facts["unresolved_date_phrase"] = {
@@ -190,7 +192,19 @@ def _legacy_ledger(offer: ExtractedOffer, user_text: str) -> OfferFactLedger:
         conditions=[fact(value) for value in [offer.conditions] if value],
     )
 
-
+def _clean_texts(texts: OfferTexts) -> OfferTexts | None:
+    """Unwrap a nested JSON answer, or reject it so the caller retries."""
+    values = [texts.fr, texts.ar, texts.derja]
+    if not any(v.lstrip().startswith("{") or '"derja"' in v for v in values):
+        return texts
+    for v in values:
+        try:
+            data = json.loads(v)
+            if isinstance(data, dict) and {"fr", "ar", "derja"} <= data.keys():
+                return OfferTexts.model_validate(data)
+        except (ValueError, ValidationError):
+            continue
+    return None  # malformed nested output: reject
 def generate_texts(
     offer: ExtractedOffer,
     commerce: dict,
@@ -222,6 +236,9 @@ def generate_texts(
         last_raw = raw
         try:
             texts = OfferTexts.model_validate_json(raw)
+            texts = _clean_texts(texts)
+            if texts is None:
+                continue
             texts = _correct_weekday_deadline(texts, offer)
             return texts, raw, total_dt
         except ValidationError:

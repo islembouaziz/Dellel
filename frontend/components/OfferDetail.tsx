@@ -13,6 +13,7 @@ import { useI18n } from "../i18n";
 import type { TranslationKey } from "../i18n/translations";
 import { AlertItem, Offer, OfferTexts, OfferUpdatePayload } from "../services/types";
 import { CorrectionChange, diffCorrection, textDirection } from "../services/correctionUtils";
+import { TokenEditor } from "./TokenEditor";
 
 interface Props {
   offer: Offer;
@@ -60,6 +61,7 @@ export const OfferDetail: React.FC<Props> = ({ offer, onSave, onApprove, onDelet
   const [textDerja, setTextDerja] = useState(offer.texts?.derja ?? "");
   const [language, setLanguage] = useState<Language>("fr");
   const [showOriginalRuleText, setShowOriginalRuleText] = useState(false);
+  const [editMode, setEditMode] = useState<"words" | "text">("words");
   const [savedDiff, setSavedDiff] = useState<Array<CorrectionChange & { language: Language }> | null>(null);
 
   useEffect(() => {
@@ -79,6 +81,9 @@ export const OfferDetail: React.FC<Props> = ({ offer, onSave, onApprove, onDelet
   const isApproved = offer.status === "approved";
   const isMissing = (field: string) => offer.missing_fields.includes(field);
   const canApprove = !isApproved && offer.missing_fields.length === 0 && !busy;
+  const textsReady = offer.missing_fields.length === 0
+  && offer.alerts.every((a) => a.severity !== "high")
+  && (!offer.validation_result || offer.validation_result.status === "passed");
   const completion = Math.round(((5 - offer.missing_fields.length) / 5) * 100);
 
   const activeText = language === "fr" ? textFr : language === "ar" ? textAr : textDerja;
@@ -204,7 +209,7 @@ export const OfferDetail: React.FC<Props> = ({ offer, onSave, onApprove, onDelet
           {offer.texts && (
             <View style={styles.card}>
               <View style={styles.sectionHeader}>
-                <View><Text style={styles.sectionKicker}>{t("det.readyKicker")}</Text><Text style={styles.sectionTitle}>{t("det.campaignTexts")}</Text></View>
+                <View><Text style={styles.sectionKicker}>{textsReady ? t("det.readyKicker") : t("det.reviewKicker")}</Text><Text style={styles.sectionTitle}>{t("det.campaignTexts")}</Text></View>
                 <Text style={styles.languageCount}>{t("det.threeLangs")}</Text>
               </View>
               <Text style={styles.sectionDescription}>{t("det.reviewTexts")}</Text>
@@ -216,15 +221,34 @@ export const OfferDetail: React.FC<Props> = ({ offer, onSave, onApprove, onDelet
                   </TouchableOpacity>
                 ))}
               </View>
-              <TextInput
-                {...textDirectionProps}
-                style={[styles.publicationInput, activeDirection === "rtl" ? styles.rtlInput : styles.ltrInput, isApproved && styles.inputLocked]}
-                value={displayedText}
-                onChangeText={updateActiveText}
-                multiline
-                editable={!isApproved && !showOriginalRuleText}
-                textAlignVertical="top"
-              />
+              {!isApproved && (
+  <View style={{ flexDirection: "row", gap: 8, marginBottom: 8 }}>
+    <TouchableOpacity onPress={() => setEditMode("words")}>
+      <Text style={{ fontSize: 10, fontWeight: "800", color: editMode === "words" ? "#116B5B" : "#899591" }}>Mots</Text>
+    </TouchableOpacity>
+    <TouchableOpacity onPress={() => setEditMode("text")}>
+      <Text style={{ fontSize: 10, fontWeight: "800", color: editMode === "text" ? "#116B5B" : "#899591" }}>Texte libre</Text>
+    </TouchableOpacity>
+  </View>
+)}
+{editMode === "words" && !isApproved && !showOriginalRuleText ? (
+  <TokenEditor
+    key={language}
+    value={displayedText}
+    onChange={updateActiveText}
+    direction={activeDirection}
+  />
+) : (
+  <TextInput
+    {...textDirectionProps}
+    style={[styles.publicationInput, activeDirection === "rtl" ? styles.rtlInput : styles.ltrInput, isApproved && styles.inputLocked]}
+    value={displayedText}
+    onChangeText={updateActiveText}
+    multiline
+    editable={!isApproved && !showOriginalRuleText}
+    textAlignVertical="top"
+  />
+)}
               {activeRuleAdjusted && originalRuleText && (
                 <View style={styles.ruleNotice}>
                   <Text style={styles.ruleNoticeText}>{t("det.ruleAdjusted")}</Text>

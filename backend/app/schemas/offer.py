@@ -20,7 +20,7 @@ class EvidenceFact(BaseModel, Generic[T]):
 class PromotionMechanic(BaseModel):
     kind: Literal[
         "percent_off", "buy_x_get_y", "fixed_price", "free_item",
-        "minimum_purchase", "other", "none",
+        "minimum_purchase", "bundle_price", "other", "none",
     ] = "none"
     percent: Optional[float] = None
     buy_quantity: Optional[int] = None
@@ -28,6 +28,8 @@ class PromotionMechanic(BaseModel):
     fixed_price: Optional[float] = None
     free_item: Optional[str] = None
     minimum_purchase: Optional[float] = None
+    bundle_quantity: Optional[int] = None   # N items ...
+    bundle_price: Optional[float] = None    # ... for this total price
     original_expression: Optional[str] = None
 
 
@@ -80,7 +82,8 @@ class OfferFactLedger(BaseModel):
             cited = mechanic_fact.source_span or ""
             payload = mechanic_fact.value
             values = [payload.percent, payload.buy_quantity, payload.get_quantity,
-                      payload.fixed_price, payload.minimum_purchase]
+                      payload.fixed_price, payload.minimum_purchase,
+                      payload.bundle_quantity, payload.bundle_price]
             cited_numbers = set(re.findall(r"\d+(?:[.,]\d+)?", cited.translate(digit_map)))
             for value in values:
                 expected = f"{value:g}" if isinstance(value, float) else str(value) if value is not None else None
@@ -107,10 +110,14 @@ class OfferFactLedger(BaseModel):
                 discount = mechanic.free_item or "article offert"
             elif not discount and mechanic.kind == "minimum_purchase" and mechanic.minimum_purchase is not None:
                 discount = f"achat minimum {mechanic.minimum_purchase:g}"
+            elif not discount and mechanic.kind == "bundle_price" \
+                    and mechanic.bundle_quantity and mechanic.bundle_price is not None:
+                discount = f"{mechanic.bundle_quantity} pour {mechanic.bundle_price:g} DT"
         return ExtractedOffer(
             title=self.title.value if self.title.status == "known" else None,
             products=[fact.value for fact in self.products if fact.status == "known" and fact.value],
-            price=self.price.value if self.price.status == "known" else None,
+            price=(self.price.value if self.price.status == "known"
+                   else (mechanic.bundle_price if mechanic and mechanic.kind == "bundle_price" else None)),
             discount=discount,
             start_date=self.start_date.value if self.start_date.status == "known" else None,
             end_date=self.end_date.value if self.end_date.status == "known" else None,
